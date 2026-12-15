@@ -1,0 +1,21 @@
+{
+  "overlap_rows": 54671,
+  "n": 24078,
+  "n_high_wetbulb": 3470,
+  "noaa_wetbulb_p90_c": 24.858853451286024,
+  "HC3": {
+    "coef_mw_per_sd": -407.2437181920601,
+    "se": 70.65602763114624,
+    "ci_low": -545.7269876397736,
+    "ci_high": -268.76044874434655,
+    "p": 8.22649774312812e-09
+  },
+  "date_cluster": {
+    "coef_mw_per_sd": -407.2437181920601,
+    "se": 105.5423761378643,
+    "ci_low": -614.1029742650537,
+    "ci_high": -200.38446211906648,
+    "p": 0.00011404766394585629
+  },
+  "interpretation": "NOAA median wind/wet-bulb remeasurement; outcome remains EIA residual stress, so independent measurement rather than fully independent outcome"
+}

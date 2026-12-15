@@ -1,0 +1,1799 @@
+{
+  "panel": "/home/sys4/extreme_weather_power_system_codex56_20261129_234715/repo/results/reproduced/prepared/study_panel.csv",
+  "n_rows": 54689,
+  "time_start": "2019-06-01 00:00:00+00:00",
+  "time_end": "2025-08-27 23:00:00+00:00",
+  "training_cut_date": "2023-02-27",
+  "training_dates_n": 1368,
+  "component_contrasts": [
+    {
+      "spec": "P90_P20_main",
+      "wb_quantile": 0.9,
+      "wind_quantile": 0.2,
+      "horizon_hours": 1,
+      "wetbulb_cut_c": 24.25162413239937,
+      "event_n": 33,
+      "nonevent_n": 2976,
+      "delta_demand": {
+        "n_event": 33,
+        "n_nonevent": 2976,
+        "welch": {
+          "event_mean": -1950.060606060606,
+          "nonevent_mean": -1866.5477150537633,
+          "difference_event_minus_nonevent": -83.51289100684266,
+          "t": -0.6501545694393376,
+          "p_two_sided": 0.5201154745951837
+        },
+        "hc3_month_hour": {
+          "coefficient": -96.0794247639141,
+          "se_hc3": 111.03950879724611,
+          "ci_low": -313.71286286753497,
+          "ci_high": 121.55401333970677,
+          "p_two_sided": 0.38688928342223106,
+          "n": 3009
+        },
+        "cell_adjusted_date_bootstrap": {
+          "n_boot": 3000,
+          "requested_n_boot": 3000,
+          "estimate": -95.2841523742178,
+          "ci_low": -364.58574219674904,
+          "ci_high": 188.49482048066145,
+          "p_two_sided": 0.48133333333333334,
+          "pass": false
+        }
+      },
+      "delta_wind": {
+        "n_event": 33,
+        "n_nonevent": 2976,
+        "welch": {
+          "event_mean": 759.3333333333334,
+          "nonevent_mean": 690.9331317204301,
+          "difference_event_minus_nonevent": 68.40020161290329,
+          "t": 0.5705207047057353,
+          "p_two_sided": 0.5721111223899318
+        },
+        "hc3_month_hour": {
+          "coefficient": 7.534815443369746,
+          "se_hc3": 119.31799592012176,
+          "ci_low": -226.32415926756602,
+          "ci_high": 241.39379015430552,
+          "p_two_sided": 0.9496478336231993,
+          "n": 3009
+        },
+        "cell_adjusted_date_bootstrap": {
+          "n_boot": 3000,
+          "requested_n_boot": 3000,
+          "estimate": 7.472447972933396,
+          "ci_low": -226.83051719125777,
+          "ci_high": 269.9503840058565,
+          "p_two_sided": 0.9593333333333334,
+          "pass": false
+        }
+      },
+      "delta_solar": {
+        "n_event": 33,
+        "n_nonevent": 2976,
+        "welch": {
+          "event_mean": -1508.5757575757575,
+          "nonevent_mean": -2586.126008064516,
+          "difference_event_minus_nonevent": 1077.5502504887586,
+          "t": 3.9463247750452815,
+          "p_two_sided": 0.00038314640722620887
+        },
+        "hc3_month_hour": {
+          "coefficient": 1138.615977644132,
+          "se_hc3": 281.92300332320707,
+          "ci_low": 586.0570447172802,
+          "ci_high": 1691.174910570984,
+          "p_two_sided": 5.3737248902609614e-05,
+          "n": 3009
+        },
+        "cell_adjusted_date_bootstrap": {
+          "n_boot": 3000,
+          "requested_n_boot": 3000,
+          "estimate": 1129.1913807367441,
+          "ci_low": 406.7850692745586,
+          "ci_high": 1786.864939583798,
+          "p_two_sided": 0.006666666666666667,
+          "pass": true
+        }
+      },
+      "signed_residual_ramp": {
+        "n_event": 33,
+        "n_nonevent": 2976,
+        "welch": {
+          "event_mean": -1200.8181818181818,
+          "nonevent_mean": 28.64516129032258,
+          "difference_event_minus_nonevent": -1229.4633431085044,
+          "t": -4.534756141439477,
+          "p_two_sided": 6.929256714807655e-05
+        },
+        "hc3_month_hour": {
+          "coefficient": -1242.230217851415,
+          "se_hc3": 287.7743278873645,
+          "ci_low": -1806.2575361858699,
+          "ci_high": -678.2028995169602,
+          "p_two_sided": 1.5839219743617432e-05,
+          "n": 3009
+        },
+        "cell_adjusted_date_bootstrap": {
+          "n_boot": 3000,
+          "requested_n_boot": 3000,
+          "estimate": -1231.9479810838948,
+          "ci_low": -1893.8464621256887,
+          "ci_high": -500.588598865122,
+          "p_two_sided": 0.0013333333333333333,
+          "pass": false
+        }
+      },
+      "stress": {
+        "n_event": 33,
+        "n_nonevent": 2976,
+        "welch": {
+          "event_mean": 1200.8181818181818,
+          "nonevent_mean": -28.64516129032258,
+          "difference_event_minus_nonevent": 1229.4633431085044,
+          "t": 4.534756141439477,
+          "p_two_sided": 6.929256714807655e-05
+        },
+        "hc3_month_hour": {
+          "coefficient": 1242.230217851415,
+          "se_hc3": 287.7743278873645,
+          "ci_low": 678.2028995169602,
+          "ci_high": 1806.2575361858699,
+          "p_two_sided": 1.5839219743617432e-05,
+          "n": 3009
+        },
+        "cell_adjusted_date_bootstrap": {
+          "n_boot": 3000,
+          "requested_n_boot": 3000,
+          "estimate": 1231.9479810838948,
+          "ci_low": 500.58859886512204,
+          "ci_high": 1893.846462125689,
+          "p_two_sided": 0.0013333333333333333,
+          "pass": true
+        }
+      },
+      "identity_check_difference_mw": 0.0
+    },
+    {
+      "spec": "P90_P20_main",
+      "wb_quantile": 0.9,
+      "wind_quantile": 0.2,
+      "horizon_hours": 3,
+      "wetbulb_cut_c": 24.25162413239937,
+      "event_n": 33,
+      "nonevent_n": 2965,
+      "delta_demand": {
+        "n_event": 33,
+        "n_nonevent": 2965,
+        "welch": {
+          "event_mean": -7001.212121212121,
+          "nonevent_mean": -6525.764249578415,
+          "difference_event_minus_nonevent": -475.4478716337062,
+          "t": -1.935371536694557,
+          "p_two_sided": 0.061488012062564906
+        },
+        "hc3_month_hour": {
+          "coefficient": -322.5147581556843,
+          "se_hc3": 207.7776693597871,
+          "ci_low": -729.7515068925386,
+          "ci_high": 84.7219905811699,
+          "p_two_sided": 0.12061177460656146,
+          "n": 2998
+        },
+        "cell_adjusted_date_bootstrap": {
+          "n_boot": 3000,
+          "requested_n_boot": 3000,
+          "estimate": -319.8430352231014,
+          "ci_low": -858.843327596517,
+          "ci_high": 250.4355094752823,
+          "p_two_sided": 0.266,
+          "pass": false
+        }
+      },
+      "delta_wind": {
+        "n_event": 33,
+        "n_nonevent": 2965,
+        "welch": {
+          "event_mean": 2446.060606060606,
+          "nonevent_mean": 2410.925126475548,
+          "difference_event_minus_nonevent": 35.135479585057965,
+          "t": 0.11803650641761759,
+          "p_two_sided": 0.9067306837289817
+        },
+        "hc3_month_hour": {
+          "coefficient": 109.01850604176745,
+          "se_hc3": 311.4252105727734,
+          "ci_low": -501.36369055867084,
+          "ci_high": 719.4007026422057,
+          "p_two_sided": 0.7262912671477275,
+          "n": 2998
+        },
+        "cell_adjusted_date_bootstrap": {
+          "n_boot": 3000,
+          "requested_n_boot": 3000,
+          "estimate": 108.11539312893302,
+          "ci_low": -659.4959240238347,
+          "ci_high": 951.8086104680084,
+          "p_two_sided": 0.8013333333333333,
+          "pass": false
+        }
+      },
+      "delta_solar": {
+        "n_event": 33,
+        "n_nonevent": 2965,
+        "welch": {
+          "event_mean": -4394.969696969697,
+          "nonevent_mean": -5419.09173693086,
+          "difference_event_minus_nonevent": 1024.122039961163,
+          "t": 1.3842546163034304,
+          "p_two_sided": 0.1755749559236035
+        },
+        "hc3_month_hour": {
+          "coefficient": 2088.7972082220203,
+          "se_hc3": 698.5241235862027,
+          "ci_low": 719.7150836606575,
+          "ci_high": 3457.8793327833832,
+          "p_two_sided": 0.002787028933574713,
+          "n": 2998
+        },
+        "cell_adjusted_date_bootstrap": {
+          "n_boot": 3000,
+          "requested_n_boot": 3000,
+          "estimate": 2071.493543004936,
+          "ci_low": 109.42311955749747,
+          "ci_high": 3663.7876870504333,
+          "p_two_sided": 0.04066666666666666,
+          "pass": true
+        }
+      },
+      "signed_residual_ramp": {
+        "n_event": 33,
+        "n_nonevent": 2965,
+        "welch": {
+          "event_mean": -5052.30303030303,
+          "nonevent_mean": -3517.597639123103,
+          "difference_event_minus_nonevent": -1534.7053911799271,
+          "t": -2.0953813159065584,
+          "p_two_sided": 0.04376147861523693
+        },
+        "hc3_month_hour": {
+          "coefficient": -2520.330472419468,
+          "se_hc3": 647.7837264752969,
+          "ci_low": -3789.963246082196,
+          "ci_high": -1250.6976987567407,
+          "p_two_sided": 9.995651473337579e-05,
+          "n": 2998
+        },
+        "cell_adjusted_date_bootstrap": {
+          "n_boot": 3000,
+          "requested_n_boot": 3000,
+          "estimate": -2499.451971356971,
+          "ci_low": -4109.214950809851,
+          "ci_high": -758.0912753370202,
+          "p_two_sided": 0.006666666666666667,
+          "pass": false
+        }
+      },
+      "stress": {
+        "n_event": 33,
+        "n_nonevent": 2965,
+        "welch": {
+          "event_mean": 5052.30303030303,
+          "nonevent_mean": 3517.597639123103,
+          "difference_event_minus_nonevent": 1534.7053911799271,
+          "t": 2.0953813159065584,
+          "p_two_sided": 0.04376147861523693
+        },
+        "hc3_month_hour": {
+          "coefficient": 2520.330472419468,
+          "se_hc3": 647.7837264752969,
+          "ci_low": 1250.6976987567407,
+          "ci_high": 3789.963246082196,
+          "p_two_sided": 9.995651473337579e-05,
+          "n": 2998
+        },
+        "cell_adjusted_date_bootstrap": {
+          "n_boot": 3000,
+          "requested_n_boot": 3000,
+          "estimate": 2499.451971356971,
+          "ci_low": 758.0912753370209,
+          "ci_high": 4109.214950809852,
+          "p_two_sided": 0.006666666666666667,
+          "pass": true
+        }
+      },
+      "identity_check_difference_mw": 0.0
+    },
+    {
+      "spec": "P90_P20_main",
+      "wb_quantile": 0.9,
+      "wind_quantile": 0.2,
+      "horizon_hours": 4,
+      "wetbulb_cut_c": 24.25162413239937,
+      "event_n": 33,
+      "nonevent_n": 2959,
+      "delta_demand": {
+        "n_event": 33,
+        "n_nonevent": 2959,
+        "welch": {
+          "event_mean": -10107.969696969696,
+          "nonevent_mean": -9551.23656640757,
+          "difference_event_minus_nonevent": -556.7331305621265,
+          "t": -1.4626705354191796,
+          "p_two_sided": 0.153022237633068
+        },
+        "hc3_month_hour": {
+          "coefficient": -471.4395418844256,
+          "se_hc3": 259.68144971334726,
+          "ci_low": -980.4058307757354,
+          "ci_high": 37.52674700688419,
+          "p_two_sided": 0.06945427820513851,
+          "n": 2992
+        },
+        "cell_adjusted_date_bootstrap": {
+          "n_boot": 3000,
+          "requested_n_boot": 3000,
+          "estimate": -467.524090287225,
+          "ci_low": -1164.218687282788,
+          "ci_high": 244.2268640168245,
+          "p_two_sided": 0.20866666666666667,
+          "pass": false
+        }
+      },
+      "delta_wind": {
+        "n_event": 33,
+        "n_nonevent": 2959,
+        "welch": {
+          "event_mean": 3363.5757575757575,
+          "nonevent_mean": 3242.0841500506926,
+          "difference_event_minus_nonevent": 121.49160752506486,
+          "t": 0.28325164449155615,
+          "p_two_sided": 0.7787240691860674
+        },
+        "hc3_month_hour": {
+          "coefficient": 90.62680981351912,
+          "se_hc3": 432.19883791379334,
+          "ci_low": -756.4673466575803,
+          "ci_high": 937.7209662846185,
+          "p_two_sided": 0.8339113727369748,
+          "n": 2992
+        },
+        "cell_adjusted_date_bootstrap": {
+          "n_boot": 3000,
+          "requested_n_boot": 3000,
+          "estimate": 89.87412605301782,
+          "ci_low": -973.337453359619,
+          "ci_high": 1360.5256530456147,
+          "p_two_sided": 0.8846666666666667,
+          "pass": false
+        }
+      },
+      "delta_solar": {
+        "n_event": 33,
+        "n_nonevent": 2959,
+        "welch": {
+          "event_mean": -4528.272727272727,
+          "nonevent_mean": -5488.32781345049,
+          "difference_event_minus_nonevent": 960.0550861777629,
+          "t": 1.2577703552285273,
+          "p_two_sided": 0.21731391923437157
+        },
+        "hc3_month_hour": {
+          "coefficient": 2071.924965715925,
+          "se_hc3": 711.2631653820204,
+          "ci_low": 677.8747780372087,
+          "ci_high": 3465.975153394641,
+          "p_two_sided": 0.003579498379862376,
+          "n": 2992
+        },
+        "cell_adjusted_date_bootstrap": {
+          "n_boot": 3000,
+          "requested_n_boot": 3000,
+          "estimate": 2054.7169863346576,
+          "ci_low": 112.82174540277572,
+          "ci_high": 3659.2198187826652,
+          "p_two_sided": 0.043333333333333335,
+          "pass": true
+        }
+      },
+      "signed_residual_ramp": {
+        "n_event": 33,
+        "n_nonevent": 2959,
+        "welch": {
+          "event_mean": -8943.272727272728,
+          "nonevent_mean": -7304.992903007773,
+          "difference_event_minus_nonevent": -1638.279824264955,
+          "t": -2.0593751305023082,
+          "p_two_sided": 0.04727431261164087
+        },
+        "hc3_month_hour": {
+          "coefficient": -2633.9913174138674,
+          "se_hc3": 653.6300298296441,
+          "ci_low": -3915.082635093811,
+          "ci_high": -1352.8999997339238,
+          "p_two_sided": 5.582686423138493e-05,
+          "n": 2992
+        },
+        "cell_adjusted_date_bootstrap": {
+          "n_boot": 3000,
+          "requested_n_boot": 3000,
+          "estimate": -2612.1152026749005,
+          "ci_low": -4298.595751586241,
+          "ci_high": -894.9509293799797,
+          "p_two_sided": 0.004,
+          "pass": false
+        }
+      },
+      "stress": {
+        "n_event": 33,
+        "n_nonevent": 2959,
+        "welch": {
+          "event_mean": 8943.272727272728,
+          "nonevent_mean": 7304.992903007773,
+          "difference_event_minus_nonevent": 1638.279824264955,
+          "t": 2.0593751305023082,
+          "p_two_sided": 0.04727431261164087
+        },
+        "hc3_month_hour": {
+          "coefficient": 2633.9913174138674,
+          "se_hc3": 653.6300298296441,
+          "ci_low": 1352.8999997339238,
+          "ci_high": 3915.082635093811,
+          "p_two_sided": 5.582686423138493e-05,
+          "n": 2992
+        },
+        "cell_adjusted_date_bootstrap": {
+          "n_boot": 3000,
+          "requested_n_boot": 3000,
+          "estimate": 2612.1152026749005,
+          "ci_low": 894.9509293799797,
+          "ci_high": 4298.595751586242,
+          "p_two_sided": 0.004,
+          "pass": true
+        }
+      },
+      "identity_check_difference_mw": 9.094947017729282e-13
+    },
+    {
+      "spec": "P80_P20_threshold",
+      "wb_quantile": 0.8,
+      "wind_quantile": 0.2,
+      "horizon_hours": 3,
+      "wetbulb_cut_c": 23.90558156338567,
+      "event_n": 62,
+      "nonevent_n": 2936,
+      "delta_demand": {
+        "n_event": 62,
+        "n_nonevent": 2936,
+        "welch": {
+          "event_mean": -6790.935483870968,
+          "nonevent_mean": -6525.508514986376,
+          "difference_event_minus_nonevent": -265.4269688845916,
+          "t": -1.4945367824516786,
+          "p_two_sided": 0.13982005569497916
+        },
+        "hc3_month_hour": {
+          "coefficient": -38.442829115148754,
+          "se_hc3": 144.46891010823808,
+          "ci_low": -321.5966898130499,
+          "ci_high": 244.7110315827524,
+          "p_two_sided": 0.7901640493846465,
+          "n": 2998
+        },
+        "cell_adjusted_date_bootstrap": {
+          "n_boot": 3000,
+          "requested_n_boot": 3000,
+          "estimate": -37.80910665407885,
+          "ci_low": -432.8213844957272,
+          "ci_high": 345.6115704848018,
+          "p_two_sided": 0.8326666666666667,
+          "pass": false
+        }
+      },
+      "delta_wind": {
+        "n_event": 62,
+        "n_nonevent": 2936,
+        "welch": {
+          "event_mean": 2473.1935483870966,
+          "nonevent_mean": 2410.0051089918256,
+          "difference_event_minus_nonevent": 63.18843939527096,
+          "t": 0.25643443215825606,
+          "p_two_sided": 0.7983993597988623
+        },
+        "hc3_month_hour": {
+          "coefficient": 127.57182756278443,
+          "se_hc3": 251.28909378779613,
+          "ci_low": -364.9457459690038,
+          "ci_high": 620.0894010945726,
+          "p_two_sided": 0.6116850884956812,
+          "n": 2998
+        },
+        "cell_adjusted_date_bootstrap": {
+          "n_boot": 3000,
+          "requested_n_boot": 3000,
+          "estimate": 125.46883112920229,
+          "ci_low": -587.8855604287327,
+          "ci_high": 908.425774877442,
+          "p_two_sided": 0.7066666666666667,
+          "pass": false
+        }
+      },
+      "delta_solar": {
+        "n_event": 62,
+        "n_nonevent": 2936,
+        "welch": {
+          "event_mean": -3367.8870967741937,
+          "nonevent_mean": -5450.896457765668,
+          "difference_event_minus_nonevent": 2083.0093609914743,
+          "t": 4.558894745185703,
+          "p_two_sided": 2.277627020979446e-05
+        },
+        "hc3_month_hour": {
+          "coefficient": 3118.9663912991823,
+          "se_hc3": 457.2354262589594,
+          "ci_low": 2222.801423375802,
+          "ci_high": 4015.1313592225624,
+          "p_two_sided": 9.0184079814289e-12,
+          "n": 2998
+        },
+        "cell_adjusted_date_bootstrap": {
+          "n_boot": 3000,
+          "requested_n_boot": 3000,
+          "estimate": 3067.5508450717775,
+          "ci_low": 1796.0425389527268,
+          "ci_high": 4112.533246624387,
+          "p_two_sided": 0.0006666666666666666,
+          "pass": true
+        }
+      },
+      "signed_residual_ramp": {
+        "n_event": 62,
+        "n_nonevent": 2936,
+        "welch": {
+          "event_mean": -5896.241935483871,
+          "nonevent_mean": -3484.617166212534,
+          "difference_event_minus_nonevent": -2411.6247692713373,
+          "t": -4.728934786240438,
+          "p_two_sided": 1.1938210037106924e-05
+        },
+        "hc3_month_hour": {
+          "coefficient": -3284.9810479771186,
+          "se_hc3": 451.25491099651714,
+          "ci_low": -4169.42442137712,
+          "ci_high": -2400.5376745771173,
+          "p_two_sided": 3.346695633521424e-13,
+          "n": 2998
+        },
+        "cell_adjusted_date_bootstrap": {
+          "n_boot": 3000,
+          "requested_n_boot": 3000,
+          "estimate": -3230.828782855059,
+          "ci_low": -4375.867899858063,
+          "ci_high": -2058.631609664532,
+          "p_two_sided": 0.0,
+          "pass": false
+        }
+      },
+      "stress": {
+        "n_event": 62,
+        "n_nonevent": 2936,
+        "welch": {
+          "event_mean": 5896.241935483871,
+          "nonevent_mean": 3484.617166212534,
+          "difference_event_minus_nonevent": 2411.6247692713373,
+          "t": 4.728934786240438,
+          "p_two_sided": 1.1938210037106924e-05
+        },
+        "hc3_month_hour": {
+          "coefficient": 3284.9810479771186,
+          "se_hc3": 451.25491099651714,
+          "ci_low": 2400.5376745771173,
+          "ci_high": 4169.42442137712,
+          "p_two_sided": 3.346695633521424e-13,
+          "n": 2998
+        },
+        "cell_adjusted_date_bootstrap": {
+          "n_boot": 3000,
+          "requested_n_boot": 3000,
+          "estimate": 3230.828782855059,
+          "ci_low": 2058.631609664532,
+          "ci_high": 4375.867899858063,
+          "p_two_sided": 0.0,
+          "pass": true
+        }
+      },
+      "identity_check_difference_mw": 4.547473508864641e-13
+    },
+    {
+      "spec": "P90_P30_threshold",
+      "wb_quantile": 0.9,
+      "wind_quantile": 0.3,
+      "horizon_hours": 3,
+      "wetbulb_cut_c": 24.25162413239937,
+      "event_n": 52,
+      "nonevent_n": 2946,
+      "delta_demand": {
+        "n_event": 52,
+        "n_nonevent": 2946,
+        "welch": {
+          "event_mean": -6876.057692307692,
+          "nonevent_mean": -6524.906992532247,
+          "difference_event_minus_nonevent": -351.150699775445,
+          "t": -1.690756387474456,
+          "p_two_sided": 0.09666586789726994
+        },
+        "hc3_month_hour": {
+          "coefficient": -161.00371372631122,
+          "se_hc3": 165.05407821830994,
+          "ci_low": -484.5037625356557,
+          "ci_high": 162.49633508303327,
+          "p_two_sided": 0.3293319458932017,
+          "n": 2998
+        },
+        "cell_adjusted_date_bootstrap": {
+          "n_boot": 3000,
+          "requested_n_boot": 3000,
+          "estimate": -159.0225159338533,
+          "ci_low": -596.7152157845375,
+          "ci_high": 277.71806459451943,
+          "p_two_sided": 0.49333333333333335,
+          "pass": false
+        }
+      },
+      "delta_wind": {
+        "n_event": 52,
+        "n_nonevent": 2946,
+        "welch": {
+          "event_mean": 2800.9423076923076,
+          "nonevent_mean": 2404.4344874405974,
+          "difference_event_minus_nonevent": 396.5078202517102,
+          "t": 1.5448710556874337,
+          "p_two_sided": 0.12804145254283789
+        },
+        "hc3_month_hour": {
+          "coefficient": 469.4296061256612,
+          "se_hc3": 261.6325881507666,
+          "ci_low": -43.360843831842146,
+          "ci_high": 982.2200560831645,
+          "p_two_sided": 0.07277611958433179,
+          "n": 2998
+        },
+        "cell_adjusted_date_bootstrap": {
+          "n_boot": 3000,
+          "requested_n_boot": 3000,
+          "estimate": 463.6531375097967,
+          "ci_low": -257.7350581341055,
+          "ci_high": 1205.5957596071926,
+          "p_two_sided": 0.20933333333333334,
+          "pass": false
+        }
+      },
+      "delta_solar": {
+        "n_event": 52,
+        "n_nonevent": 2946,
+        "welch": {
+          "event_mean": -3997.1923076923076,
+          "nonevent_mean": -5432.717922606925,
+          "difference_event_minus_nonevent": 1435.525614914617,
+          "t": 2.4971194851436804,
+          "p_two_sided": 0.015621944979131556
+        },
+        "hc3_month_hour": {
+          "coefficient": 2432.920006018174,
+          "se_hc3": 575.4953055224782,
+          "ci_low": 1304.9699339222416,
+          "ci_high": 3560.870078114106,
+          "p_two_sided": 2.3627736230495093e-05,
+          "n": 2998
+        },
+        "cell_adjusted_date_bootstrap": {
+          "n_boot": 3000,
+          "requested_n_boot": 3000,
+          "estimate": 2402.9822136925472,
+          "ci_low": 808.8098842670706,
+          "ci_high": 3853.3235679103223,
+          "p_two_sided": 0.0033333333333333335,
+          "pass": true
+        }
+      },
+      "signed_residual_ramp": {
+        "n_event": 52,
+        "n_nonevent": 2946,
+        "welch": {
+          "event_mean": -5679.807692307692,
+          "nonevent_mean": -3496.62355736592,
+          "difference_event_minus_nonevent": -2183.1841349417723,
+          "t": -3.7791328981939984,
+          "p_two_sided": 0.00038856554061155824
+        },
+        "hc3_month_hour": {
+          "coefficient": -3063.3533258701445,
+          "se_hc3": 514.4332662146446,
+          "ci_low": -4071.624000100154,
+          "ci_high": -2055.0826516401353,
+          "p_two_sided": 2.6037114942605457e-09,
+          "n": 2998
+        },
+        "cell_adjusted_date_bootstrap": {
+          "n_boot": 3000,
+          "requested_n_boot": 3000,
+          "estimate": -3025.6578671361976,
+          "ci_low": -4300.231249224998,
+          "ci_high": -1677.3756878799145,
+          "p_two_sided": 0.0,
+          "pass": false
+        }
+      },
+      "stress": {
+        "n_event": 52,
+        "n_nonevent": 2946,
+        "welch": {
+          "event_mean": 5679.807692307692,
+          "nonevent_mean": 3496.62355736592,
+          "difference_event_minus_nonevent": 2183.1841349417723,
+          "t": 3.7791328981939984,
+          "p_two_sided": 0.00038856554061155824
+        },
+        "hc3_month_hour": {
+          "coefficient": 3063.3533258701445,
+          "se_hc3": 514.4332662146446,
+          "ci_low": 2055.0826516401353,
+          "ci_high": 4071.624000100154,
+          "p_two_sided": 2.6037114942605457e-09,
+          "n": 2998
+        },
+        "cell_adjusted_date_bootstrap": {
+          "n_boot": 3000,
+          "requested_n_boot": 3000,
+          "estimate": 3025.6578671361976,
+          "ci_low": 1677.3756878799154,
+          "ci_high": 4300.231249224998,
+          "p_two_sided": 0.0,
+          "pass": true
+        }
+      },
+      "identity_check_difference_mw": 0.0
+    },
+    {
+      "spec": "P95_P20_threshold",
+      "wb_quantile": 0.95,
+      "wind_quantile": 0.2,
+      "horizon_hours": 3,
+      "wetbulb_cut_c": 24.48810721043959,
+      "event_n": 16,
+      "nonevent_n": 2982,
+      "delta_demand": {
+        "n_event": 16,
+        "n_nonevent": 2982,
+        "welch": {
+          "event_mean": -6901.25,
+          "nonevent_mean": -6529.0110663983905,
+          "difference_event_minus_nonevent": -372.23893360160946,
+          "t": -1.1631062438009985,
+          "p_two_sided": 0.2625632474950084
+        },
+        "hc3_month_hour": {
+          "coefficient": -163.63665119901748,
+          "se_hc3": 312.7975994867562,
+          "ci_low": -776.7086806436441,
+          "ci_high": 449.4353782456092,
+          "p_two_sided": 0.600877465450739,
+          "n": 2998
+        },
+        "cell_adjusted_date_bootstrap": {
+          "n_boot": 3000,
+          "requested_n_boot": 3000,
+          "estimate": -162.57084567623292,
+          "ci_low": -943.4049508156332,
+          "ci_high": 523.7760153917983,
+          "p_two_sided": 0.6413333333333333,
+          "pass": false
+        }
+      },
+      "delta_wind": {
+        "n_event": 16,
+        "n_nonevent": 2982,
+        "welch": {
+          "event_mean": 2700.75,
+          "nonevent_mean": 2409.758886653253,
+          "difference_event_minus_nonevent": 290.99111334674717,
+          "t": 0.7018515275853208,
+          "p_two_sided": 0.49317820744517527
+        },
+        "hc3_month_hour": {
+          "coefficient": 321.69291709605324,
+          "se_hc3": 439.0818561462999,
+          "ci_low": -538.8917072156917,
+          "ci_high": 1182.277541407798,
+          "p_two_sided": 0.46377248944064253,
+          "n": 2998
+        },
+        "cell_adjusted_date_bootstrap": {
+          "n_boot": 3000,
+          "requested_n_boot": 3000,
+          "estimate": 319.5976524644992,
+          "ci_low": -635.2734707285939,
+          "ci_high": 1395.071776446877,
+          "p_two_sided": 0.556,
+          "pass": false
+        }
+      },
+      "delta_solar": {
+        "n_event": 16,
+        "n_nonevent": 2982,
+        "welch": {
+          "event_mean": -3779.375,
+          "nonevent_mean": -5416.556338028169,
+          "difference_event_minus_nonevent": 1637.1813380281692,
+          "t": 1.7557827184878454,
+          "p_two_sided": 0.09913741203766029
+        },
+        "hc3_month_hour": {
+          "coefficient": 2501.656023621886,
+          "se_hc3": 866.1394594443404,
+          "ci_low": 804.0538775219882,
+          "ci_high": 4199.258169721784,
+          "p_two_sided": 0.003873509863648676,
+          "n": 2998
+        },
+        "cell_adjusted_date_bootstrap": {
+          "n_boot": 3000,
+          "requested_n_boot": 3000,
+          "estimate": 2485.3621262183474,
+          "ci_low": 456.7877579001282,
+          "ci_high": 4170.025747020739,
+          "p_two_sided": 0.017333333333333333,
+          "pass": true
+        }
+      },
+      "signed_residual_ramp": {
+        "n_event": 16,
+        "n_nonevent": 2982,
+        "welch": {
+          "event_mean": -5822.625,
+          "nonevent_mean": -3522.213615023474,
+          "difference_event_minus_nonevent": -2300.411384976526,
+          "t": -2.3724134941957,
+          "p_two_sided": 0.031085256802871084
+        },
+        "hc3_month_hour": {
+          "coefficient": -2986.9855919169518,
+          "se_hc3": 772.9233877330641,
+          "ci_low": -4501.8875946824455,
+          "ci_high": -1472.0835891514582,
+          "p_two_sided": 0.00011130332651799111,
+          "n": 2998
+        },
+        "cell_adjusted_date_bootstrap": {
+          "n_boot": 3000,
+          "requested_n_boot": 3000,
+          "estimate": -2967.53062435908,
+          "ci_low": -4760.173789216474,
+          "ci_high": -1365.7293399377547,
+          "p_two_sided": 0.0,
+          "pass": false
+        }
+      },
+      "stress": {
+        "n_event": 16,
+        "n_nonevent": 2982,
+        "welch": {
+          "event_mean": 5822.625,
+          "nonevent_mean": 3522.213615023474,
+          "difference_event_minus_nonevent": 2300.411384976526,
+          "t": 2.3724134941957,
+          "p_two_sided": 0.031085256802871084
+        },
+        "hc3_month_hour": {
+          "coefficient": 2986.9855919169518,
+          "se_hc3": 772.9233877330641,
+          "ci_low": 1472.0835891514582,
+          "ci_high": 4501.8875946824455,
+          "p_two_sided": 0.00011130332651799111,
+          "n": 2998
+        },
+        "cell_adjusted_date_bootstrap": {
+          "n_boot": 3000,
+          "requested_n_boot": 3000,
+          "estimate": 2967.53062435908,
+          "ci_low": 1365.7293399377554,
+          "ci_high": 4760.173789216475,
+          "p_two_sided": 0.0,
+          "pass": true
+        }
+      },
+      "identity_check_difference_mw": 0.0
+    }
+  ],
+  "wind_equivalence": [
+    {
+      "spec": "P90_P20",
+      "wb_quantile": 0.9,
+      "wind_quantile": 0.2,
+      "wetbulb_cut_c": 24.25162413239937,
+      "practical_equivalence_margin_mw_per_h": 500.0,
+      "wind_collapse_prediction": "difference <= -500 MW/h",
+      "equivalence_criterion": "95% cell-adjusted date-block CI entirely within [-500, 500]",
+      "n_event": 33,
+      "n_nonevent": 2959,
+      "welch": {
+        "event_mean": 805.1936026936028,
+        "nonevent_mean": 767.1866715481957,
+        "difference_event_minus_nonevent": 38.006931145407066,
+        "t": 0.3762339593744959,
+        "p_two_sided": 0.7090979637501167
+      },
+      "hc3_month_hour": {
+        "coefficient": 24.48513579221401,
+        "se_hc3": 100.4081701694742,
+        "ci_low": -172.31126149352446,
+        "ci_high": 221.28153307795247,
+        "p_two_sided": 0.8073423393742658,
+        "n": 2992
+      },
+      "cell_adjusted_date_bootstrap": {
+        "n_boot": 3000,
+        "requested_n_boot": 3000,
+        "estimate": 24.28177914618015,
+        "ci_low": -208.01060798450285,
+        "ci_high": 321.87173161456224,
+        "p_two_sided": 0.8306666666666667,
+        "pass": false
+      },
+      "equivalent_to_zero_at_margin": true
+    },
+    {
+      "spec": "P80_P20",
+      "wb_quantile": 0.8,
+      "wind_quantile": 0.2,
+      "wetbulb_cut_c": 23.90558156338567,
+      "practical_equivalence_margin_mw_per_h": 500.0,
+      "wind_collapse_prediction": "difference <= -500 MW/h",
+      "equivalence_criterion": "95% cell-adjusted date-block CI entirely within [-500, 500]",
+      "n_event": 62,
+      "n_nonevent": 2930,
+      "welch": {
+        "event_mean": 788.5990143369175,
+        "nonevent_mean": 767.161642017444,
+        "difference_event_minus_nonevent": 21.437372319473525,
+        "t": 0.270624413213478,
+        "p_two_sided": 0.7875162907085864
+      },
+      "hc3_month_hour": {
+        "coefficient": 9.112135619164121,
+        "se_hc3": 80.27078123837691,
+        "ci_low": -148.2157046189481,
+        "ci_high": 166.43997585727635,
+        "p_two_sided": 0.9096203173193171,
+        "n": 2992
+      },
+      "cell_adjusted_date_bootstrap": {
+        "n_boot": 3000,
+        "requested_n_boot": 3000,
+        "estimate": 8.96145286189497,
+        "ci_low": -215.0440073120034,
+        "ci_high": 237.2224560185873,
+        "p_two_sided": 0.95,
+        "pass": false
+      },
+      "equivalent_to_zero_at_margin": true
+    },
+    {
+      "spec": "P90_P30",
+      "wb_quantile": 0.9,
+      "wind_quantile": 0.3,
+      "wetbulb_cut_c": 24.25162413239937,
+      "practical_equivalence_margin_mw_per_h": 500.0,
+      "wind_collapse_prediction": "difference <= -500 MW/h",
+      "equivalence_criterion": "95% cell-adjusted date-block CI entirely within [-500, 500]",
+      "n_event": 52,
+      "n_nonevent": 2940,
+      "welch": {
+        "event_mean": 917.3776709401708,
+        "nonevent_mean": 764.9568405139834,
+        "difference_event_minus_nonevent": 152.42083042618742,
+        "t": 1.8725415696659249,
+        "p_two_sided": 0.06640978786671387
+      },
+      "hc3_month_hour": {
+        "coefficient": 143.26363679516675,
+        "se_hc3": 81.32631541372965,
+        "ci_low": -16.133012411088032,
+        "ci_high": 302.6602860014215,
+        "p_two_sided": 0.07813856805203143,
+        "n": 2992
+      },
+      "cell_adjusted_date_bootstrap": {
+        "n_boot": 3000,
+        "requested_n_boot": 3000,
+        "estimate": 141.49781176985073,
+        "ci_low": -80.65703911517808,
+        "ci_high": 380.0329645822746,
+        "p_two_sided": 0.22133333333333333,
+        "pass": false
+      },
+      "equivalent_to_zero_at_margin": true
+    },
+    {
+      "spec": "P90_P10",
+      "wb_quantile": 0.9,
+      "wind_quantile": 0.1,
+      "wetbulb_cut_c": 24.25162413239937,
+      "practical_equivalence_margin_mw_per_h": 500.0,
+      "wind_collapse_prediction": "difference <= -500 MW/h",
+      "equivalence_criterion": "95% cell-adjusted date-block CI entirely within [-500, 500]",
+      "n_event": 14,
+      "n_nonevent": 2978,
+      "welch": {
+        "event_mean": 773.5515873015873,
+        "nonevent_mean": 767.5779139616448,
+        "difference_event_minus_nonevent": 5.973673339942593,
+        "t": 0.04384137291011656,
+        "p_two_sided": 0.9656784168239261
+      },
+      "hc3_month_hour": {
+        "coefficient": 11.17226848895561,
+        "se_hc3": 140.60715086153849,
+        "ci_low": -264.4126831684498,
+        "ci_high": 286.7572201463611,
+        "p_two_sided": 0.9366688716695828,
+        "n": 2992
+      },
+      "cell_adjusted_date_bootstrap": {
+        "n_boot": 3000,
+        "requested_n_boot": 3000,
+        "estimate": 11.112026535819142,
+        "ci_low": -273.7312171158365,
+        "ci_high": 336.2007919851472,
+        "p_two_sided": 0.958,
+        "pass": false
+      },
+      "equivalent_to_zero_at_margin": true
+    },
+    {
+      "spec": "P95_P20",
+      "wb_quantile": 0.95,
+      "wind_quantile": 0.2,
+      "wetbulb_cut_c": 24.48810721043959,
+      "practical_equivalence_margin_mw_per_h": 500.0,
+      "wind_collapse_prediction": "difference <= -500 MW/h",
+      "equivalence_criterion": "95% cell-adjusted date-block CI entirely within [-500, 500]",
+      "n_event": 16,
+      "n_nonevent": 2976,
+      "welch": {
+        "event_mean": 909.6197916666667,
+        "nonevent_mean": 766.8423499103943,
+        "difference_event_minus_nonevent": 142.77744175627242,
+        "t": 0.9997429106809055,
+        "p_two_sided": 0.3328875357519366
+      },
+      "hc3_month_hour": {
+        "coefficient": 118.27376934831454,
+        "se_hc3": 150.0836286924177,
+        "ci_low": -175.88473755790642,
+        "ci_high": 412.4322762545355,
+        "p_two_sided": 0.4306660345375708,
+        "n": 2992
+      },
+      "cell_adjusted_date_bootstrap": {
+        "n_boot": 3000,
+        "requested_n_boot": 3000,
+        "estimate": 117.50158737261852,
+        "ci_low": -227.2540305702394,
+        "ci_high": 480.6637045435344,
+        "p_two_sided": 0.4886666666666667,
+        "pass": false
+      },
+      "equivalent_to_zero_at_margin": true
+    }
+  ],
+  "demand_persistence_refutation": [
+    {
+      "spec": "P90_P20_h1",
+      "wb_quantile": 0.9,
+      "wind_quantile": 0.2,
+      "horizon_hours": 1,
+      "event_n": 33,
+      "meaningful_positive_threshold_mw": 306.94,
+      "prediction": "event demand ramp is at least +20% of registered stress contrast (>=306.94 MW)",
+      "hc3": {
+        "coefficient": -96.0794247639141,
+        "se_hc3": 111.03950879724611,
+        "ci_low": -313.71286286753497,
+        "ci_high": 121.55401333970677,
+        "p_two_sided": 0.38688928342223106,
+        "n": 3009
+      },
+      "cell_adjusted_date_block": {
+        "n_boot": 3000,
+        "requested_n_boot": 3000,
+        "estimate": -95.2841523742178,
+        "ci_low": -365.88505173960993,
+        "ci_high": 182.14115554526427,
+        "p_two_sided": 0.5133333333333333,
+        "pass": false
+      },
+      "upper_below_meaningful_threshold_hc3": true,
+      "upper_below_meaningful_threshold_block": true,
+      "interpretation": "rejects a large positive demand-persistence path only; not a zero-effect test"
+    },
+    {
+      "spec": "P90_P20_h3",
+      "wb_quantile": 0.9,
+      "wind_quantile": 0.2,
+      "horizon_hours": 3,
+      "event_n": 33,
+      "meaningful_positive_threshold_mw": 306.94,
+      "prediction": "event demand ramp is at least +20% of registered stress contrast (>=306.94 MW)",
+      "hc3": {
+        "coefficient": -322.5147581556843,
+        "se_hc3": 207.7776693597871,
+        "ci_low": -729.7515068925386,
+        "ci_high": 84.7219905811699,
+        "p_two_sided": 0.12061177460656146,
+        "n": 2998
+      },
+      "cell_adjusted_date_block": {
+        "n_boot": 3000,
+        "requested_n_boot": 3000,
+        "estimate": -319.8430352231014,
+        "ci_low": -850.4804167691365,
+        "ci_high": 242.22376380288,
+        "p_two_sided": 0.26666666666666666,
+        "pass": false
+      },
+      "upper_below_meaningful_threshold_hc3": true,
+      "upper_below_meaningful_threshold_block": true,
+      "interpretation": "rejects a large positive demand-persistence path only; not a zero-effect test"
+    },
+    {
+      "spec": "P90_P20_h4",
+      "wb_quantile": 0.9,
+      "wind_quantile": 0.2,
+      "horizon_hours": 4,
+      "event_n": 33,
+      "meaningful_positive_threshold_mw": 306.94,
+      "prediction": "event demand ramp is at least +20% of registered stress contrast (>=306.94 MW)",
+      "hc3": {
+        "coefficient": -471.4395418844256,
+        "se_hc3": 259.68144971334726,
+        "ci_low": -980.4058307757354,
+        "ci_high": 37.52674700688419,
+        "p_two_sided": 0.06945427820513851,
+        "n": 2992
+      },
+      "cell_adjusted_date_block": {
+        "n_boot": 3000,
+        "requested_n_boot": 3000,
+        "estimate": -467.524090287225,
+        "ci_low": -1134.2513706589596,
+        "ci_high": 253.95650748705597,
+        "p_two_sided": 0.204,
+        "pass": false
+      },
+      "upper_below_meaningful_threshold_hc3": true,
+      "upper_below_meaningful_threshold_block": true,
+      "interpretation": "rejects a large positive demand-persistence path only; not a zero-effect test"
+    },
+    {
+      "spec": "P80_P20_h3",
+      "wb_quantile": 0.8,
+      "wind_quantile": 0.2,
+      "horizon_hours": 3,
+      "event_n": 62,
+      "meaningful_positive_threshold_mw": 306.94,
+      "prediction": "event demand ramp is at least +20% of registered stress contrast (>=306.94 MW)",
+      "hc3": {
+        "coefficient": -38.442829115148754,
+        "se_hc3": 144.46891010823808,
+        "ci_low": -321.5966898130499,
+        "ci_high": 244.7110315827524,
+        "p_two_sided": 0.7901640493846465,
+        "n": 2998
+      },
+      "cell_adjusted_date_block": {
+        "n_boot": 3000,
+        "requested_n_boot": 3000,
+        "estimate": -37.80910665407885,
+        "ci_low": -424.1340197099792,
+        "ci_high": 355.3505872266181,
+        "p_two_sided": 0.848,
+        "pass": false
+      },
+      "upper_below_meaningful_threshold_hc3": true,
+      "upper_below_meaningful_threshold_block": false,
+      "interpretation": "rejects a large positive demand-persistence path only; not a zero-effect test"
+    },
+    {
+      "spec": "P90_P30_h3",
+      "wb_quantile": 0.9,
+      "wind_quantile": 0.3,
+      "horizon_hours": 3,
+      "event_n": 52,
+      "meaningful_positive_threshold_mw": 306.94,
+      "prediction": "event demand ramp is at least +20% of registered stress contrast (>=306.94 MW)",
+      "hc3": {
+        "coefficient": -161.00371372631122,
+        "se_hc3": 165.05407821830994,
+        "ci_low": -484.5037625356557,
+        "ci_high": 162.49633508303327,
+        "p_two_sided": 0.3293319458932017,
+        "n": 2998
+      },
+      "cell_adjusted_date_block": {
+        "n_boot": 3000,
+        "requested_n_boot": 3000,
+        "estimate": -159.0225159338533,
+        "ci_low": -600.5843371898344,
+        "ci_high": 302.87599691016504,
+        "p_two_sided": 0.5186666666666667,
+        "pass": false
+      },
+      "upper_below_meaningful_threshold_hc3": true,
+      "upper_below_meaningful_threshold_block": true,
+      "interpretation": "rejects a large positive demand-persistence path only; not a zero-effect test"
+    },
+    {
+      "spec": "P95_P20_h3",
+      "wb_quantile": 0.95,
+      "wind_quantile": 0.2,
+      "horizon_hours": 3,
+      "event_n": 16,
+      "meaningful_positive_threshold_mw": 306.94,
+      "prediction": "event demand ramp is at least +20% of registered stress contrast (>=306.94 MW)",
+      "hc3": {
+        "coefficient": -163.63665119901748,
+        "se_hc3": 312.7975994867562,
+        "ci_low": -776.7086806436441,
+        "ci_high": 449.4353782456092,
+        "p_two_sided": 0.600877465450739,
+        "n": 2998
+      },
+      "cell_adjusted_date_block": {
+        "n_boot": 3000,
+        "requested_n_boot": 3000,
+        "estimate": -162.57084567623292,
+        "ci_low": -957.0042993076141,
+        "ci_high": 531.5874994999659,
+        "p_two_sided": 0.65,
+        "pass": false
+      },
+      "upper_below_meaningful_threshold_hc3": false,
+      "upper_below_meaningful_threshold_block": false,
+      "interpretation": "rejects a large positive demand-persistence path only; not a zero-effect test"
+    }
+  ],
+  "moderation": [
+    {
+      "n": 24093,
+      "n_high_wetbulb": 1893,
+      "moderator_mean": 3.4413055659320135,
+      "moderator_sd": 1.310266399295882,
+      "interaction_coefficient_mw_per_sd": -350.35324540285313,
+      "se_hc3": 79.38722537269673,
+      "ci_low": -505.9493479659031,
+      "ci_high": -194.75714283980318,
+      "p_two_sided": 1.018446789084247e-05,
+      "high_wetbulb_coefficient": 262.61250559209003,
+      "outcome": "stress",
+      "horizon_hours": 3,
+      "moderator": "wind_speed_median_8station",
+      "warm_only": true,
+      "interpretation": "negative interaction = wind-speed reserve lowers heat-related stress",
+      "analysis": "heat_wind_moderation",
+      "role": "main"
+    },
+    {
+      "n": 24119,
+      "n_high_wetbulb": 1896,
+      "moderator_mean": 3.539379845764749,
+      "moderator_sd": 1.2040095131781219,
+      "interaction_coefficient_mw_per_sd": -104.57717200315614,
+      "se_hc3": 30.812411051491456,
+      "ci_low": -164.96838794092332,
+      "ci_high": -44.18595606538894,
+      "p_two_sided": 0.0006888092604568742,
+      "high_wetbulb_coefficient": 3.291858541142974,
+      "outcome": "stress",
+      "horizon_hours": 1,
+      "moderator": "wind_speed_mean_8station",
+      "warm_only": true,
+      "interpretation": "negative interaction = wind-speed reserve lowers heat-related stress",
+      "analysis": "heat_wind_moderation",
+      "role": "robustness"
+    },
+    {
+      "n": 24093,
+      "n_high_wetbulb": 1893,
+      "moderator_mean": 3.539046351637405,
+      "moderator_sd": 1.2040350864348504,
+      "interaction_coefficient_mw_per_sd": -231.73220984583423,
+      "se_hc3": 83.28579955504514,
+      "ci_low": -394.9693773973448,
+      "ci_high": -68.4950422943237,
+      "p_two_sided": 0.005396288114370412,
+      "high_wetbulb_coefficient": 224.38104564948577,
+      "outcome": "stress",
+      "horizon_hours": 3,
+      "moderator": "wind_speed_mean_8station",
+      "warm_only": true,
+      "interpretation": "negative interaction = wind-speed reserve lowers heat-related stress",
+      "analysis": "heat_wind_moderation",
+      "role": "robustness"
+    },
+    {
+      "n": 24080,
+      "n_high_wetbulb": 1891,
+      "moderator_mean": 3.53875155730897,
+      "moderator_sd": 1.203891476412418,
+      "interaction_coefficient_mw_per_sd": -236.1144482881955,
+      "se_hc3": 105.76596876967535,
+      "ci_low": -443.4119378667473,
+      "ci_high": -28.81695870964367,
+      "p_two_sided": 0.02558697727176452,
+      "high_wetbulb_coefficient": 382.90451276070746,
+      "outcome": "stress",
+      "horizon_hours": 4,
+      "moderator": "wind_speed_mean_8station",
+      "warm_only": true,
+      "interpretation": "negative interaction = wind-speed reserve lowers heat-related stress",
+      "analysis": "heat_wind_moderation",
+      "role": "robustness"
+    },
+    {
+      "n": 24119,
+      "n_high_wetbulb": 1896,
+      "moderator_mean": 2.168697955968324,
+      "moderator_sd": 1.0455916857967265,
+      "interaction_coefficient_mw_per_sd": -131.14978567333063,
+      "se_hc3": 29.751667616138818,
+      "ci_low": -189.46198268096936,
+      "ci_high": -72.8375886656919,
+      "p_two_sided": 1.0425778393900642e-05,
+      "high_wetbulb_coefficient": -3.4058332697500684,
+      "outcome": "stress",
+      "horizon_hours": 1,
+      "moderator": "wind_speed_p10_8station",
+      "warm_only": true,
+      "interpretation": "negative interaction = wind-speed reserve lowers heat-related stress",
+      "analysis": "heat_wind_moderation",
+      "role": "robustness"
+    },
+    {
+      "n": 24093,
+      "n_high_wetbulb": 1893,
+      "moderator_mean": 2.168423857551986,
+      "moderator_sd": 1.0457140279798753,
+      "interaction_coefficient_mw_per_sd": -273.82026952803574,
+      "se_hc3": 80.72379444828181,
+      "ci_low": -432.03599934208245,
+      "ci_high": -115.60453971398903,
+      "p_two_sided": 0.0006936825889445907,
+      "high_wetbulb_coefficient": 195.06495848241335,
+      "outcome": "stress",
+      "horizon_hours": 3,
+      "moderator": "wind_speed_p10_8station",
+      "warm_only": true,
+      "interpretation": "negative interaction = wind-speed reserve lowers heat-related stress",
+      "analysis": "heat_wind_moderation",
+      "role": "robustness"
+    },
+    {
+      "n": 24080,
+      "n_high_wetbulb": 1891,
+      "moderator_mean": 2.168279734219269,
+      "moderator_sd": 1.0456498455059293,
+      "interaction_coefficient_mw_per_sd": -261.3800137285919,
+      "se_hc3": 102.09285049875466,
+      "ci_low": -461.47832378518314,
+      "ci_high": -61.281703672000674,
+      "p_two_sided": 0.010460634413057241,
+      "high_wetbulb_coefficient": 339.0828477156564,
+      "outcome": "stress",
+      "horizon_hours": 4,
+      "moderator": "wind_speed_p10_8station",
+      "warm_only": true,
+      "interpretation": "negative interaction = wind-speed reserve lowers heat-related stress",
+      "analysis": "heat_wind_moderation",
+      "role": "robustness"
+    },
+    {
+      "n": 24119,
+      "n_high_wetbulb": 1896,
+      "moderator_mean": 3.4415614246030097,
+      "moderator_sd": 1.3101846960789307,
+      "interaction_coefficient_mw_per_sd": -183.14040459787185,
+      "se_hc3": 24.491213267118546,
+      "ci_low": -231.14230053911376,
+      "ci_high": -135.13850865662994,
+      "p_two_sided": 7.557686144223287e-14,
+      "high_wetbulb_coefficient": -94.04189257421788,
+      "outcome": "stress_dw",
+      "horizon_hours": 1,
+      "moderator": "wind_speed_median_8station",
+      "warm_only": true,
+      "interpretation": "negative interaction = wind-speed reserve lowers heat-related stress",
+      "analysis": "heat_wind_moderation",
+      "role": "robustness"
+    },
+    {
+      "n": 24093,
+      "n_high_wetbulb": 1893,
+      "moderator_mean": 3.4413055659320135,
+      "moderator_sd": 1.310266399295882,
+      "interaction_coefficient_mw_per_sd": -471.16852151522886,
+      "se_hc3": 62.05619596592862,
+      "ci_low": -592.7964306260087,
+      "ci_high": -349.54061240444895,
+      "p_two_sided": 3.1352405214155506e-14,
+      "high_wetbulb_coefficient": -39.444510624579266,
+      "outcome": "stress_dw",
+      "horizon_hours": 3,
+      "moderator": "wind_speed_median_8station",
+      "warm_only": true,
+      "interpretation": "negative interaction = wind-speed reserve lowers heat-related stress",
+      "analysis": "heat_wind_moderation",
+      "role": "robustness"
+    },
+    {
+      "n": 24080,
+      "n_high_wetbulb": 1891,
+      "moderator_mean": 3.4409638704318937,
+      "moderator_sd": 1.3101311985505821,
+      "interaction_coefficient_mw_per_sd": -550.385110643253,
+      "se_hc3": 75.89752757450944,
+      "ci_low": -699.1415312049271,
+      "ci_high": -401.6286900815789,
+      "p_two_sided": 4.1161235938580353e-13,
+      "high_wetbulb_coefficient": 74.43101690883503,
+      "outcome": "stress_dw",
+      "horizon_hours": 4,
+      "moderator": "wind_speed_median_8station",
+      "warm_only": true,
+      "interpretation": "negative interaction = wind-speed reserve lowers heat-related stress",
+      "analysis": "heat_wind_moderation",
+      "role": "robustness"
+    },
+    {
+      "n": 24119,
+      "n_high_wetbulb": 1896,
+      "moderator_mean": 3.539379845764749,
+      "moderator_sd": 1.2040095131781219,
+      "interaction_coefficient_mw_per_sd": -170.4168113735147,
+      "se_hc3": 25.878443564743637,
+      "ci_low": -221.13762873636455,
+      "ci_high": -119.69599401066483,
+      "p_two_sided": 4.5402720822999776e-11,
+      "high_wetbulb_coefficient": -99.54627791584635,
+      "outcome": "stress_dw",
+      "horizon_hours": 1,
+      "moderator": "wind_speed_mean_8station",
+      "warm_only": true,
+      "interpretation": "negative interaction = wind-speed reserve lowers heat-related stress",
+      "analysis": "heat_wind_moderation",
+      "role": "robustness"
+    },
+    {
+      "n": 24093,
+      "n_high_wetbulb": 1893,
+      "moderator_mean": 3.539046351637405,
+      "moderator_sd": 1.2040350864348504,
+      "interaction_coefficient_mw_per_sd": -452.8569671312045,
+      "se_hc3": 65.20099764450939,
+      "ci_low": -580.6485742705238,
+      "ci_high": -325.0653599918852,
+      "p_two_sided": 3.769813836422073e-12,
+      "high_wetbulb_coefficient": -41.884463716429124,
+      "outcome": "stress_dw",
+      "horizon_hours": 3,
+      "moderator": "wind_speed_mean_8station",
+      "warm_only": true,
+      "interpretation": "negative interaction = wind-speed reserve lowers heat-related stress",
+      "analysis": "heat_wind_moderation",
+      "role": "robustness"
+    },
+    {
+      "n": 24080,
+      "n_high_wetbulb": 1891,
+      "moderator_mean": 3.53875155730897,
+      "moderator_sd": 1.203891476412418,
+      "interaction_coefficient_mw_per_sd": -536.5069489432085,
+      "se_hc3": 79.71532563830343,
+      "ci_low": -692.7461162101656,
+      "ci_high": -380.2677816762514,
+      "p_two_sided": 1.6932979314182513e-11,
+      "high_wetbulb_coefficient": 78.95712657224115,
+      "outcome": "stress_dw",
+      "horizon_hours": 4,
+      "moderator": "wind_speed_mean_8station",
+      "warm_only": true,
+      "interpretation": "negative interaction = wind-speed reserve lowers heat-related stress",
+      "analysis": "heat_wind_moderation",
+      "role": "robustness"
+    },
+    {
+      "n": 24119,
+      "n_high_wetbulb": 1896,
+      "moderator_mean": 2.168697955968324,
+      "moderator_sd": 1.0455916857967265,
+      "interaction_coefficient_mw_per_sd": -163.04738686119512,
+      "se_hc3": 25.512199388321708,
+      "ci_low": -213.05037882871045,
+      "ci_high": -113.04439489367978,
+      "p_two_sided": 1.6484999572090663e-10,
+      "high_wetbulb_coefficient": -119.30692432128515,
+      "outcome": "stress_dw",
+      "horizon_hours": 1,
+      "moderator": "wind_speed_p10_8station",
+      "warm_only": true,
+      "interpretation": "negative interaction = wind-speed reserve lowers heat-related stress",
+      "analysis": "heat_wind_moderation",
+      "role": "robustness"
+    },
+    {
+      "n": 24093,
+      "n_high_wetbulb": 1893,
+      "moderator_mean": 2.168423857551986,
+      "moderator_sd": 1.0457140279798753,
+      "interaction_coefficient_mw_per_sd": -402.23394824900197,
+      "se_hc3": 63.67648993505425,
+      "ci_low": -527.0375751836356,
+      "ci_high": -277.43032131436837,
+      "p_two_sided": 2.6697251415097944e-10,
+      "high_wetbulb_coefficient": -117.53961852353162,
+      "outcome": "stress_dw",
+      "horizon_hours": 3,
+      "moderator": "wind_speed_p10_8station",
+      "warm_only": true,
+      "interpretation": "negative interaction = wind-speed reserve lowers heat-related stress",
+      "analysis": "heat_wind_moderation",
+      "role": "robustness"
+    },
+    {
+      "n": 24080,
+      "n_high_wetbulb": 1891,
+      "moderator_mean": 2.168279734219269,
+      "moderator_sd": 1.0456498455059293,
+      "interaction_coefficient_mw_per_sd": -457.55454878613654,
+      "se_hc3": 77.42821240940474,
+      "ci_low": -609.3110564958871,
+      "ci_high": -305.79804107638597,
+      "p_two_sided": 3.4334875905368647e-09,
+      "high_wetbulb_coefficient": -25.77069447124893,
+      "outcome": "stress_dw",
+      "horizon_hours": 4,
+      "moderator": "wind_speed_p10_8station",
+      "warm_only": true,
+      "interpretation": "negative interaction = wind-speed reserve lowers heat-related stress",
+      "analysis": "heat_wind_moderation",
+      "role": "robustness"
+    },
+    {
+      "n": 24119,
+      "n_high_wetbulb": 1896,
+      "moderator_mean": 3.4415614246030097,
+      "moderator_sd": 1.3101846960789307,
+      "interaction_coefficient_mw_per_sd": -49.16706655484701,
+      "se_hc3": 13.17195797949269,
+      "ci_low": -74.98362980052767,
+      "ci_high": -23.35050330916636,
+      "p_two_sided": 0.00018943251697208573,
+      "high_wetbulb_coefficient": -68.43242137214085,
+      "outcome": "demand_stress",
+      "horizon_hours": 1,
+      "moderator": "wind_speed_median_8station",
+      "warm_only": true,
+      "interpretation": "negative interaction = wind-speed reserve lowers heat-related stress",
+      "analysis": "heat_wind_moderation",
+      "role": "robustness"
+    },
+    {
+      "n": 24093,
+      "n_high_wetbulb": 1893,
+      "moderator_mean": 3.4413055659320135,
+      "moderator_sd": 1.310266399295882,
+      "interaction_coefficient_mw_per_sd": -189.019306674771,
+      "se_hc3": 32.67204889592155,
+      "ci_low": -253.05534581190886,
+      "ci_high": -124.98326753763313,
+      "p_two_sided": 7.2360602354248175e-09,
+      "high_wetbulb_coefficient": -78.28601572557353,
+      "outcome": "demand_stress",
+      "horizon_hours": 3,
+      "moderator": "wind_speed_median_8station",
+      "warm_only": true,
+      "interpretation": "negative interaction = wind-speed reserve lowers heat-related stress",
+      "analysis": "heat_wind_moderation",
+      "role": "robustness"
+    },
+    {
+      "n": 24080,
+      "n_high_wetbulb": 1891,
+      "moderator_mean": 3.4409638704318937,
+      "moderator_sd": 1.3101311985505821,
+      "interaction_coefficient_mw_per_sd": -251.50385584025202,
+      "se_hc3": 39.435704452824055,
+      "ci_low": -328.796416272753,
+      "ci_high": -174.21129540775104,
+      "p_two_sided": 1.7992309332788709e-10,
+      "high_wetbulb_coefficient": -32.47711465612616,
+      "outcome": "demand_stress",
+      "horizon_hours": 4,
+      "moderator": "wind_speed_median_8station",
+      "warm_only": true,
+      "interpretation": "negative interaction = wind-speed reserve lowers heat-related stress",
+      "analysis": "heat_wind_moderation",
+      "role": "robustness"
+    },
+    {
+      "n": 24119,
+      "n_high_wetbulb": 1896,
+      "moderator_mean": 3.539379845764749,
+      "moderator_sd": 1.2040095131781219,
+      "interaction_coefficient_mw_per_sd": -49.52568398117357,
+      "se_hc3": 14.221217934463017,
+      "ci_low": -77.39875894901618,
+      "ci_high": -21.65260901333096,
+      "p_two_sided": 0.0004967170588527229,
+      "high_wetbulb_coefficient": -70.64717822185638,
+      "outcome": "demand_stress",
+      "horizon_hours": 1,
+      "moderator": "wind_speed_mean_8station",
+      "warm_only": true,
+      "interpretation": "negative interaction = wind-speed reserve lowers heat-related stress",
+      "analysis": "heat_wind_moderation",
+      "role": "robustness"
+    },
+    {
+      "n": 24093,
+      "n_high_wetbulb": 1893,
+      "moderator_mean": 3.539046351637405,
+      "moderator_sd": 1.2040350864348504,
+      "interaction_coefficient_mw_per_sd": -188.72249067156778,
+      "se_hc3": 35.15573744825931,
+      "ci_low": -257.62646992010207,
+      "ci_high": -119.81851142303347,
+      "p_two_sided": 7.953309811624705e-08,
+      "high_wetbulb_coefficient": -84.77249422641272,
+      "outcome": "demand_stress",
+      "horizon_hours": 3,
+      "moderator": "wind_speed_mean_8station",
+      "warm_only": true,
+      "interpretation": "negative interaction = wind-speed reserve lowers heat-related stress",
+      "analysis": "heat_wind_moderation",
+      "role": "robustness"
+    },
+    {
+      "n": 24080,
+      "n_high_wetbulb": 1891,
+      "moderator_mean": 3.53875155730897,
+      "moderator_sd": 1.203891476412418,
+      "interaction_coefficient_mw_per_sd": -249.97631129970188,
+      "se_hc3": 42.382825360072694,
+      "ci_low": -333.04512256849523,
+      "ci_high": -166.90750003090855,
+      "p_two_sided": 3.678073728368756e-09,
+      "high_wetbulb_coefficient": -40.52913093808752,
+      "outcome": "demand_stress",
+      "horizon_hours": 4,
+      "moderator": "wind_speed_mean_8station",
+      "warm_only": true,
+      "interpretation": "negative interaction = wind-speed reserve lowers heat-related stress",
+      "analysis": "heat_wind_moderation",
+      "role": "robustness"
+    },
+    {
+      "n": 24119,
+      "n_high_wetbulb": 1896,
+      "moderator_mean": 2.168697955968324,
+      "moderator_sd": 1.0455916857967265,
+      "interaction_coefficient_mw_per_sd": -48.89219162922892,
+      "se_hc3": 13.390544191579405,
+      "ci_low": -75.13717597811657,
+      "ci_high": -22.64720728034127,
+      "p_two_sided": 0.00026096954675795776,
+      "high_wetbulb_coefficient": -68.30667815708381,
+      "outcome": "demand_stress",
+      "horizon_hours": 1,
+      "moderator": "wind_speed_p10_8station",
+      "warm_only": true,
+      "interpretation": "negative interaction = wind-speed reserve lowers heat-related stress",
+      "analysis": "heat_wind_moderation",
+      "role": "robustness"
+    },
+    {
+      "n": 24093,
+      "n_high_wetbulb": 1893,
+      "moderator_mean": 2.168423857551986,
+      "moderator_sd": 1.0457140279798753,
+      "interaction_coefficient_mw_per_sd": -160.64299756011695,
+      "se_hc3": 33.63791609708086,
+      "ci_low": -226.57210162537558,
+      "ci_high": -94.71389349485833,
+      "p_two_sided": 1.7912549864325027e-06,
+      "high_wetbulb_coefficient": -87.92851516746448,
+      "outcome": "demand_stress",
+      "horizon_hours": 3,
+      "moderator": "wind_speed_p10_8station",
+      "warm_only": true,
+      "interpretation": "negative interaction = wind-speed reserve lowers heat-related stress",
+      "analysis": "heat_wind_moderation",
+      "role": "robustness"
+    },
+    {
+      "n": 24080,
+      "n_high_wetbulb": 1891,
+      "moderator_mean": 2.168279734219269,
+      "moderator_sd": 1.0456498455059293,
+      "interaction_coefficient_mw_per_sd": -201.72427336070064,
+      "se_hc3": 40.922686547558406,
+      "ci_low": -281.9312651445369,
+      "ci_high": -121.51728157686439,
+      "p_two_sided": 8.248272445339657e-07,
+      "high_wetbulb_coefficient": -48.60124931886873,
+      "outcome": "demand_stress",
+      "horizon_hours": 4,
+      "moderator": "wind_speed_p10_8station",
+      "warm_only": true,
+      "interpretation": "negative interaction = wind-speed reserve lowers heat-related stress",
+      "analysis": "heat_wind_moderation",
+      "role": "robustness"
+    },
+    {
+      "analysis": "heat_wind_moderation",
+      "role": "evening_boundary",
+      "n": 3009,
+      "n_high_wetbulb": 280,
+      "outcome": "stress",
+      "horizon_hours": 1,
+      "moderator": "wind_speed_median_8station",
+      "warm_only": false,
+      "interaction_coefficient_mw_per_sd": -480.19901297602934,
+      "se_hc3": 131.2004659715503,
+      "ci_low": -737.3472010351409,
+      "ci_high": -223.05082491691786,
+      "p_two_sided": 0.0002521754332875524,
+      "interpretation": "negative interaction = wind-speed reserve lowers heat-related stress"
+    },
+    {
+      "analysis": "heat_wind_moderation",
+      "role": "evening_boundary",
+      "n": 2998,
+      "n_high_wetbulb": 277,
+      "outcome": "stress",
+      "horizon_hours": 3,
+      "moderator": "wind_speed_median_8station",
+      "warm_only": false,
+      "interaction_coefficient_mw_per_sd": -442.79243119933824,
+      "se_hc3": 315.81378994368237,
+      "ci_low": -1061.7760853100535,
+      "ci_high": 176.19122291137705,
+      "p_two_sided": 0.16089492056391974,
+      "interpretation": "negative interaction = wind-speed reserve lowers heat-related stress"
+    },
+    {
+      "analysis": "heat_wind_moderation",
+      "role": "evening_boundary",
+      "n": 2992,
+      "n_high_wetbulb": 277,
+      "outcome": "stress",
+      "horizon_hours": 4,
+      "moderator": "wind_speed_median_8station",
+      "warm_only": false,
+      "interaction_coefficient_mw_per_sd": -276.482298578876,
+      "se_hc3": 322.44320253063876,
+      "ci_low": -908.4593625986823,
+      "ci_high": 355.49476544093034,
+      "p_two_sided": 0.391190454810167,
+      "interpretation": "negative interaction = wind-speed reserve lowers heat-related stress"
+    }
+  ],
+  "a_priori_notes": {
+    "wind_equivalence_margin_mw_per_h": 500,
+    "wind_margin_rationale": "A 500 MW/h forward-wind difference is a practical sub-1% system-demand change and materially smaller than the 1.5 GW three-hour RQ1 stress contrast.",
+    "moderation_exposure": "high wet-bulb indicator uses the frozen training P90; wind speed is the median of eight station fields and is measured at t, before the forward ramp.",
+    "causal_scope": "These are observational path/decomposition and moderation estimates; they do not by themselves identify a causal intervention effect."
+  }
+}

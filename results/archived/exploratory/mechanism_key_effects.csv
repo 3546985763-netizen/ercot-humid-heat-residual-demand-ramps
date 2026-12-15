@@ -1,0 +1,8 @@
+section,label,horizon,estimate,ci_low,ci_high,p,n_event,source
+formation_component_main,delta_demand,3,-319.8430352231014,-850.4804167691365,242.22376380288,0.266,33,component_contrasts.csv
+formation_component_main,delta_wind,3,108.1,-659.5,951.8,0.8013,33,component_contrasts.csv
+formation_component_main,delta_solar,3,2071.5,109.4,3663.8,0.0407,33,component_contrasts.csv
+formation_component_main,stress,3,2499.5,758.1,4109.2,0.0067,33,component_contrasts.csv
+mitigation_moderation,wind_speed_median,1,-145.41571671719674,-232.7890380692261,-58.04239536516738,0.001106,1896,moderation_cluster.json
+mitigation_moderation,wind_speed_median,3,-350.3532454028395,-637.2920263527335,-63.41446445294554,0.016706,1893,moderation_cluster.json
+mitigation_moderation,wind_speed_median,4,-382.9293217237199,-767.5731505490639,1.7145071016241786,0.05103,1891,moderation_cluster.json

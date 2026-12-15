@@ -1,0 +1,10 @@
+row_id,window,path,estimate,ci_low,ci_high,p_text
+short_demand,Short,Demand change,-95.284,-364.586,188.494,0.4813
+short_wind,Short,Wind change,7.472,-226.831,269.950,0.9593
+short_solar,Short,Solar change,1129.191,406.785,1786.865,0.0067
+main_demand,Main,Demand change,-319.843,-858.843,250.436,0.2660
+main_wind,Main,Wind change,108.115,-659.496,951.809,0.8013
+main_solar,Main,Solar change,2071.494,109.423,3663.787,0.0407
+long_demand,Long,Demand change,-467.524,-1164.219,244.227,0.2087
+long_wind,Long,Wind change,89.874,-973.337,1360.526,0.8847
+long_solar,Long,Solar change,2054.717,112.822,3659.219,0.0433

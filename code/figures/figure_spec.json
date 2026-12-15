@@ -1,0 +1,670 @@
+{
+  "schema_version": 1,
+  "revision": 1,
+  "project": {
+    "title": "Wet-heat and low-wind evening residual stress in ERCOT",
+    "question": "How does the wet-heat and low-wind compound state relate to ERCOT evening residual-demand stress, its pathways, spatial contributions and observable moderation?",
+    "synthetic": false
+  },
+  "style_profile": "code/figures/style-profile.json",
+  "sources": [
+    {
+      "id": "src_rq_docs",
+      "kind": "file",
+      "path": "results/archived/research_records/RQ_result.md",
+      "verified": true
+    },
+    {
+      "id": "src_story",
+      "kind": "file",
+      "path": "results/archived/research_records/story.md",
+      "verified": true
+    },
+    {
+      "id": "src_main_effects",
+      "kind": "file",
+      "path": "results/archived/observational/main_effects/main_effects.json",
+      "verified": true
+    },
+    {
+      "id": "src_robustness",
+      "kind": "file",
+      "path": "results/archived/observational/robustness/robustness.json",
+      "verified": true
+    },
+    {
+      "id": "src_weather_validation",
+      "kind": "file",
+      "path": "results/archived/observational/independent_validation_weather_panel.json",
+      "verified": true
+    },
+    {
+      "id": "src_ercot_validation",
+      "kind": "file",
+      "path": "results/archived/observational/independent_validation_ercot.json",
+      "verified": true
+    },
+    {
+      "id": "src_zone_contrasts",
+      "kind": "file",
+      "path": "results/archived/observational/deepening/component_contrasts.csv",
+      "verified": true
+    },
+    {
+      "id": "src_mechanism_results",
+      "kind": "file",
+      "path": "results/archived/observational/deepening/mechanism_results.json",
+      "verified": true
+    },
+    {
+      "id": "src_moderation",
+      "kind": "file",
+      "path": "results/archived/observational/deepening/moderation_cluster.json",
+      "verified": true
+    },
+    {
+      "id": "src_moderation_table",
+      "kind": "file",
+      "path": "results/archived/observational/deepening/moderation_results.csv",
+      "verified": true
+    },
+    {
+      "id": "src_moderation_noaa",
+      "kind": "file",
+      "path": "results/archived/observational/deepening/moderation_noaa_validation.json",
+      "verified": true
+    },
+    {
+      "id": "src_mechanism_noaa",
+      "kind": "file",
+      "path": "results/archived/observational/deepening/mechanism_noaa_validation.json",
+      "verified": true
+    },
+    {
+      "id": "src_mitigation",
+      "kind": "file",
+      "path": "results/archived/observational/deepening/mitigation_followup.json",
+      "verified": true
+    },
+    {
+      "id": "src_research_result",
+      "kind": "file",
+      "path": "results/archived/research_records/research_result.md",
+      "verified": true
+    },
+    {
+      "id": "src_deepening",
+      "kind": "file",
+      "path": "results/archived/research_records/deep_research_result.md",
+      "verified": true
+    },
+    {
+      "id": "src_recipe",
+      "kind": "file",
+      "path": "code/figures/figure_recipe.py",
+      "verified": true
+    }
+  ],
+  "datasets": [
+    {
+      "id": "ds_rq2_main",
+      "source_id": "src_main_effects",
+      "path": "results/archived/exploratory/early_figure_inputs/rq2_main.csv",
+      "row_key": "row_id",
+      "columns": {
+        "row_id": "string",
+        "raw_difference": "number",
+        "hc3_estimate": "number",
+        "hc3_low": "number",
+        "hc3_high": "number",
+        "block_estimate": "number",
+        "block_low": "number",
+        "block_high": "number",
+        "event_mean": "number",
+        "control_mean": "number"
+      },
+      "units": {
+        "row_id": "identifier",
+        "raw_difference": "MW",
+        "hc3_estimate": "MW",
+        "hc3_low": "MW",
+        "hc3_high": "MW",
+        "block_estimate": "MW",
+        "block_low": "MW",
+        "block_high": "MW",
+        "event_mean": "MW",
+        "control_mean": "MW"
+      },
+      "conditions": "Warm-season evening panel, 2,998 complete records, 33 compound-state events and 2,965 non-events. Stress is the negative of signed residual-demand ramp.",
+      "uncertainty": "HC3 95% interval and condition-adjusted date-block 95% interval are reported in the source. Raw mean contrast has no interval in the source."
+    },
+    {
+      "id": "ds_rq2_robustness",
+      "source_id": "src_robustness",
+      "path": "results/archived/exploratory/early_figure_inputs/rq2_robustness.csv",
+      "row_key": "row_id",
+      "columns": {
+        "row_id": "string",
+        "label": "string",
+        "estimate": "number",
+        "ci_low": "number",
+        "ci_high": "number",
+        "event_n": "number",
+        "status": "string",
+        "p_text": "string"
+      },
+      "units": {
+        "row_id": "identifier",
+        "label": "label",
+        "estimate": "MW",
+        "ci_low": "MW",
+        "ci_high": "MW",
+        "event_n": "count",
+        "status": "categorical",
+        "p_text": "reported p-value text"
+      },
+      "conditions": "Reported robustness specifications for stress differences, including alternative thresholds, windows, weather-state timing, solar subtraction and precipitation handling.",
+      "uncertainty": "Condition-adjusted date-block 95% intervals. Sparse-event and not-supported specifications are retained with their reported status."
+    },
+    {
+      "id": "ds_rq2_validation",
+      "source_id": "src_weather_validation",
+      "path": "results/paper/figure_inputs/rq2_validation.csv",
+      "row_key": "row_id",
+      "columns": {
+        "row_id": "string",
+        "metric": "string",
+        "value": "number",
+        "unit": "string",
+        "threshold": "number"
+      },
+      "units": {
+        "row_id": "identifier",
+        "metric": "label",
+        "value": "dimensionless",
+        "unit": "label",
+        "threshold": "dimensionless"
+      },
+      "conditions": "436,943 overlapping station-hours comparing NOAA Global Hourly with Open-Meteo ERA5 at representative ERCOT stations.",
+      "uncertainty": "No interval was reported. Values are alternative-measurement agreement metrics and prespecified checks."
+    },
+    {
+      "id": "ds_rq3_main",
+      "source_id": "src_main_effects",
+      "path": "results/paper/figure_inputs/rq3_main.csv",
+      "row_key": "row_id",
+      "columns": {
+        "row_id": "string",
+        "zone": "string",
+        "difference": "number",
+        "welch_p": "number",
+        "share": "number"
+      },
+      "units": {
+        "row_id": "identifier",
+        "zone": "label",
+        "difference": "MW",
+        "welch_p": "dimensionless",
+        "share": "percent"
+      },
+      "conditions": "Eight-zone decomposition of the same 2,998-record evening panel, comparing 33 compound-state events with 2,965 non-events.",
+      "uncertainty": "The source reports zone-wise Welch p values but no interval for each zone contribution. These p values are shown as diagnostics, not a definitive regional ranking."
+    },
+    {
+      "id": "ds_rq3_robustness",
+      "source_id": "src_zone_contrasts",
+      "path": "results/paper/figure_inputs/rq3_robustness.csv",
+      "row_key": "row_id",
+      "columns": {
+        "row_id": "string",
+        "removed_zone": "string",
+        "estimate": "number",
+        "ci_low": "number",
+        "ci_high": "number",
+        "p_text": "string"
+      },
+      "units": {
+        "row_id": "identifier",
+        "removed_zone": "label",
+        "estimate": "MW",
+        "ci_low": "MW",
+        "ci_high": "MW",
+        "p_text": "reported p-value text"
+      },
+      "conditions": "Leave-one-zone-out recomputation of the system stress association for each of eight ERCOT weather zones.",
+      "uncertainty": "Condition-adjusted date-block 95% intervals from the reported leave-one-zone-out analysis."
+    },
+    {
+      "id": "ds_rq4_main",
+      "source_id": "src_zone_contrasts",
+      "path": "results/paper/figure_inputs/rq4_main.csv",
+      "row_key": "row_id",
+      "columns": {
+        "row_id": "string",
+        "window": "string",
+        "path": "string",
+        "estimate": "number",
+        "ci_low": "number",
+        "ci_high": "number",
+        "p_text": "string"
+      },
+      "units": {
+        "row_id": "identifier",
+        "window": "label",
+        "path": "label",
+        "estimate": "MW",
+        "ci_low": "MW",
+        "ci_high": "MW",
+        "p_text": "reported p-value text"
+      },
+      "conditions": "Exact residual-demand component contrasts for future demand, wind and solar changes across shorter, main and longer forward windows. Each setting uses the reported 2,998-record panel and 33 events.",
+      "uncertainty": "Condition-adjusted date-block 95% intervals. The decomposition is an observed conditional path contrast, not a causal mediation estimate."
+    },
+    {
+      "id": "ds_rq5_main",
+      "source_id": "src_moderation",
+      "path": "results/paper/figure_inputs/rq5_main.csv",
+      "row_key": "row_id",
+      "columns": {
+        "row_id": "string",
+        "wind_summary": "string",
+        "hc3_estimate": "number",
+        "hc3_low": "number",
+        "hc3_high": "number",
+        "cluster_low": "number",
+        "cluster_high": "number",
+        "hc3_p": "string",
+        "cluster_p": "string"
+      },
+      "units": {
+        "row_id": "identifier",
+        "wind_summary": "label",
+        "hc3_estimate": "MW per SD",
+        "hc3_low": "MW per SD",
+        "hc3_high": "MW per SD",
+        "cluster_low": "MW per SD",
+        "cluster_high": "MW per SD",
+        "hc3_p": "reported p-value text",
+        "cluster_p": "reported p-value text"
+      },
+      "conditions": "Warm-season moderation panel with 24,093 hourly records, 1,893 high-wet-bulb records and 1,007 dates. Main three-hour stress outcome with month and local-hour fixed effects.",
+      "uncertainty": "HC3 and date-clustered 95% intervals. Interaction is the change in future stress per one standard deviation of contemporaneous spatial wind speed within the high-wet-bulb state."
+    },
+    {
+      "id": "ds_rq5_robustness",
+      "source_id": "src_moderation_table",
+      "path": "results/paper/figure_inputs/rq5_robustness.csv",
+      "row_key": "row_id",
+      "columns": {
+        "row_id": "string",
+        "window": "string",
+        "wind_summary": "string",
+        "estimate": "number",
+        "ci_low": "number",
+        "ci_high": "number"
+      },
+      "units": {
+        "row_id": "identifier",
+        "window": "label",
+        "wind_summary": "label",
+        "estimate": "MW per SD",
+        "ci_low": "MW per SD",
+        "ci_high": "MW per SD"
+      },
+      "conditions": "Stress moderation specifications across shorter, main and longer forward windows and three spatial wind summaries.",
+      "uncertainty": "Date-clustered 95% intervals as reported in the robustness table."
+    },
+    {
+      "id": "ds_rq5_validation",
+      "source_id": "src_moderation_noaa",
+      "path": "results/paper/figure_inputs/rq5_validation.csv",
+      "row_key": "row_id",
+      "columns": {
+        "row_id": "string",
+        "estimate": "number",
+        "ci_low": "number",
+        "ci_high": "number",
+        "cluster_low": "number",
+        "cluster_high": "number",
+        "p_text": "string"
+      },
+      "units": {
+        "row_id": "identifier",
+        "estimate": "MW per SD",
+        "ci_low": "MW per SD",
+        "ci_high": "MW per SD",
+        "cluster_low": "MW per SD",
+        "cluster_high": "MW per SD",
+        "p_text": "reported p-value text"
+      },
+      "conditions": "NOAA Global Hourly replacement of wet-bulb and wind-speed measurements, retaining the EIA residual-stress outcome. 24,078 observations and 3,470 high-wet-bulb records.",
+      "uncertainty": "HC3 and date-clustered 95% intervals. This is independent weather measurement validation, not an independent outcome replication."
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_rq2_main",
+      "text": "The compound high-wet-bulb and low-wind state is associated with a larger evening residual-demand stress contrast.",
+      "status": "supported",
+      "evidence_ids": [
+        "src_main_effects",
+        "ds_rq2_main"
+      ],
+      "scope": "ERCOT warm-season evening observations under the reported month-hour conditional specification.",
+      "limitations": "The association is conditional and observational. It is not a causal weather effect."
+    },
+    {
+      "id": "claim_rq2_robust",
+      "text": "The positive stress direction persists in the prespecified successful robustness specifications, while solar-free and sparse-event specifications are not supporting evidence.",
+      "status": "supported",
+      "evidence_ids": [
+        "src_robustness",
+        "ds_rq2_robustness"
+      ],
+      "scope": "Reported alternative thresholds, forward windows, state timing and precipitation handling.",
+      "limitations": "Not all alternative specifications pass the prespecified event-count or stability rules."
+    },
+    {
+      "id": "claim_rq2_validation",
+      "text": "NOAA replacement measurements agree closely with the Open-Meteo ERA5 weather panel on the reported agreement metrics.",
+      "status": "supported",
+      "evidence_ids": [
+        "src_weather_validation",
+        "ds_rq2_validation"
+      ],
+      "scope": "Overlapping station-hours at the eight representative stations.",
+      "limitations": "ERA5 assimilates observations and the validation does not independently replicate the outcome analysis."
+    },
+    {
+      "id": "claim_rq3_main",
+      "text": "NORTH_C and COAST have the largest positive directional zone contributions, with mixed directions elsewhere.",
+      "status": "supported",
+      "evidence_ids": [
+        "src_main_effects",
+        "ds_rq3_main"
+      ],
+      "scope": "Eight-zone decomposition of the compound-state stress contrast.",
+      "limitations": "Zone-wise intervals are broad and the reported Welch diagnostics do not establish a causal or definitive regional ranking."
+    },
+    {
+      "id": "claim_rq3_robust",
+      "text": "The positive system stress association remains after removing any single weather zone.",
+      "status": "supported",
+      "evidence_ids": [
+        "src_zone_contrasts",
+        "ds_rq3_robustness"
+      ],
+      "scope": "Leave-one-zone-out conditional block recomputations.",
+      "limitations": "This rules out single-zone necessity in the reported specification but does not identify detailed regional transmission."
+    },
+    {
+      "id": "claim_rq4_paths",
+      "text": "The solar transition path is positive across the reported forward windows, whereas demand and wind path intervals include zero.",
+      "status": "supported",
+      "evidence_ids": [
+        "src_deepening",
+        "src_zone_contrasts",
+        "ds_rq4_main"
+      ],
+      "scope": "Observed conditional component contrasts in the ERCOT evening compound-state panel.",
+      "limitations": "The exact residual-demand decomposition is not causal mediation, and the solar path weakens with year fixed effects in the source analysis."
+    },
+    {
+      "id": "claim_rq5_main",
+      "text": "Higher contemporaneous spatial wind speed is associated with weaker future stress within high-wet-bulb observations.",
+      "status": "supported",
+      "evidence_ids": [
+        "src_moderation",
+        "ds_rq5_main"
+      ],
+      "scope": "Warm-season moderation models using EIA residual stress and month-hour fixed effects.",
+      "limitations": "The moderator is an observable weather condition and not a measured dispatchable reserve, storage action or demand-response intervention."
+    },
+    {
+      "id": "claim_rq5_robust",
+      "text": "The protective wind-speed interaction remains negative across shorter windows and alternate summaries, with wider clustered intervals for longer windows.",
+      "status": "supported",
+      "evidence_ids": [
+        "src_moderation_table",
+        "ds_rq5_robustness"
+      ],
+      "scope": "Reported stress moderation robustness specifications.",
+      "limitations": "Some clustered intervals cross zero, so precision varies by specification."
+    },
+    {
+      "id": "claim_rq5_validation",
+      "text": "The protective interaction remains negative when NOAA weather measurements replace the original wet-bulb and wind-speed measures.",
+      "status": "supported",
+      "evidence_ids": [
+        "src_moderation_noaa",
+        "ds_rq5_validation"
+      ],
+      "scope": "NOAA remeasurement with the EIA residual-stress outcome retained.",
+      "limitations": "This is a measurement replacement check, not an independent outcome dataset or causal replication."
+    }
+  ],
+  "entities": [],
+  "relations": [],
+  "figures": [
+    {
+      "id": "rq2_validation_weather",
+      "rq_ids": [
+        "RQ2"
+      ],
+      "analysis_type": "validation",
+      "title": "Alternative weather measurement agreement",
+      "kind": "recipe",
+      "dataset_id": "ds_rq2_validation",
+      "claim_ids": [
+        "claim_rq2_validation"
+      ],
+      "entity_ids": [],
+      "relation_ids": [],
+      "reader_question": "Do alternative weather measurements agree with the analysis weather panel?",
+      "reader_task": "Read agreement metrics and compare them with the reported checks.",
+      "evidence_role": "validation",
+      "cannot_infer": "Agreement metrics do not independently reproduce the causal or outcome analysis.",
+      "invariants": "Correlations and Jaccard are dimensionless. Threshold guides are shown only for metrics with prespecified checks.",
+      "caption": "RQ2 independent measurement validation. NOAA Global Hourly and Open-Meteo ERA5 overlap for 436,943 station-hours. Wet-bulb, temperature and dew-point Pearson correlations are 0.987, 0.976 and 0.982. Wind-speed correlation is 0.724. Wet-bulb P90 event Jaccard is 0.614 against the reported 0.60 check. ERA5 assimilates observations, so this is alternative-measurement validation rather than an independent outcome replication.",
+      "representation": "quantitative",
+      "mapping": {
+        "recipe_source_id": "src_recipe"
+      },
+      "visual": {
+        "width_mm": 180,
+        "height_mm": 102,
+        "font_size": 8,
+        "export_dpi": 300
+      }
+    },
+    {
+      "id": "rq3_zone_contributions",
+      "rq_ids": [
+        "RQ3"
+      ],
+      "analysis_type": "main",
+      "title": "Weather-zone stress contributions",
+      "kind": "recipe",
+      "dataset_id": "ds_rq3_main",
+      "claim_ids": [
+        "claim_rq3_main"
+      ],
+      "entity_ids": [],
+      "relation_ids": [],
+      "reader_question": "Which ERCOT weather zones contribute directionally to the stress difference?",
+      "reader_task": "Compare signed zone contributions and retain the reported zone-wise diagnostics.",
+      "evidence_role": "main_analysis",
+      "cannot_infer": "The directional ranking is exploratory and does not prove a causal regional ordering.",
+      "invariants": "Contributions are demand-side changes only. System wind and solar are not assigned to zones.",
+      "caption": "RQ3 main analysis. Bars show event minus non-event stress contributions for the eight ERCOT weather zones in the 2,998-record evening panel. NORTH_C contributes +322.952 MW and COAST +144.165 MW, while other zones are smaller or mixed in direction. The displayed Welch p values are zone-wise diagnostics. Event and non-event counts are 33 and 2,965.",
+      "representation": "quantitative",
+      "mapping": {
+        "recipe_source_id": "src_recipe"
+      },
+      "visual": {
+        "width_mm": 180,
+        "height_mm": 112,
+        "font_size": 8,
+        "export_dpi": 300
+      }
+    },
+    {
+      "id": "rq3_leave_one_out",
+      "rq_ids": [
+        "RQ3"
+      ],
+      "analysis_type": "robustness",
+      "title": "Leave-one-zone-out stress estimates",
+      "kind": "recipe",
+      "dataset_id": "ds_rq3_robustness",
+      "claim_ids": [
+        "claim_rq3_robust"
+      ],
+      "entity_ids": [],
+      "relation_ids": [],
+      "reader_question": "Does the system stress direction depend on one weather zone?",
+      "reader_task": "Compare the leave-one-zone-out conditional block intervals with zero.",
+      "evidence_role": "robustness",
+      "cannot_infer": "The analysis cannot identify detailed regional transmission or prove that zones act independently.",
+      "invariants": "Each estimate removes only the named zone demand change and retains the reported conditional block inference.",
+      "caption": "RQ3 robustness analysis. Each row removes one weather zone demand-change contribution and recomputes the system stress association. Condition-adjusted date-block estimates range from 2,339.107 to 2,527.167 MW, and every 95% interval remains above zero. This supports a multi-zone contribution rather than single-zone necessity.",
+      "representation": "quantitative",
+      "mapping": {
+        "recipe_source_id": "src_recipe"
+      },
+      "visual": {
+        "width_mm": 180,
+        "height_mm": 112,
+        "font_size": 8,
+        "export_dpi": 300
+      }
+    },
+    {
+      "id": "rq4_component_paths",
+      "rq_ids": [
+        "RQ4"
+      ],
+      "analysis_type": "main",
+      "title": "Residual-stress component paths",
+      "kind": "recipe",
+      "dataset_id": "ds_rq4_main",
+      "claim_ids": [
+        "claim_rq4_paths"
+      ],
+      "entity_ids": [],
+      "relation_ids": [],
+      "reader_question": "Which component paths align with the compound-state stress contrast?",
+      "reader_task": "Compare demand, wind and solar path contrasts across forward windows and their intervals.",
+      "evidence_role": "main_analysis",
+      "cannot_infer": "These path contrasts are not causal mediation effects. The near-zero full-model attenuation is algebraic under the residual-demand identity.",
+      "invariants": "Positive values use the stress sign convention. The same path definitions and conditional block intervals are used across windows.",
+      "caption": "RQ4 main mechanism analysis. Condition-adjusted date-block contrasts compare future demand, wind and solar changes between compound-state and non-event observations. Solar change is positive across the shorter, main and longer windows, with estimates 1,129.191, 2,071.494 and 2,054.717 MW. Demand and wind intervals include zero in every window. The reported decomposition attributes approximately 83% of the adjusted stress contrast to the solar path, 13% to demand and 4% to wind, but these shares are algebraic path contributions rather than causal mediation effects.",
+      "representation": "quantitative",
+      "mapping": {
+        "recipe_source_id": "src_recipe"
+      },
+      "visual": {
+        "width_mm": 180,
+        "height_mm": 138,
+        "font_size": 8,
+        "export_dpi": 300
+      }
+    },
+    {
+      "id": "rq5_wind_moderation",
+      "rq_ids": [
+        "RQ5"
+      ],
+      "analysis_type": "main",
+      "title": "Spatial wind moderation of residual stress",
+      "kind": "recipe",
+      "dataset_id": "ds_rq5_main",
+      "claim_ids": [
+        "claim_rq5_main"
+      ],
+      "entity_ids": [],
+      "relation_ids": [],
+      "reader_question": "Is higher contemporaneous spatial wind speed associated with weaker stress under high wet-bulb conditions?",
+      "reader_task": "Compare HC3 and date-clustered interaction estimates for three wind summaries.",
+      "evidence_role": "main_analysis",
+      "cannot_infer": "The moderator is not a measured storage, demand-response or dispatch intervention.",
+      "invariants": "Interaction units are MW stress per one standard deviation of spatial wind speed. Negative values indicate weaker future stress at higher wind speed.",
+      "caption": "RQ5 main mitigation analysis. In the 24,093-record warm-season panel, the high-wet-bulb by spatial-wind interaction is negative for median, mean and lower-quantile wind summaries. HC3 estimates are −350.353, −231.732 and −273.820 MW per SD. Date-clustered intervals are wider, with the median summary remaining below zero while the mean and lower-quantile intervals cross zero.",
+      "representation": "quantitative",
+      "mapping": {
+        "recipe_source_id": "src_recipe"
+      },
+      "visual": {
+        "width_mm": 180,
+        "height_mm": 108,
+        "font_size": 8,
+        "export_dpi": 300
+      }
+    },
+    {
+      "id": "rq5_wind_robustness",
+      "rq_ids": [
+        "RQ5"
+      ],
+      "analysis_type": "robustness",
+      "title": "Wind moderation robustness",
+      "kind": "recipe",
+      "dataset_id": "ds_rq5_robustness",
+      "claim_ids": [
+        "claim_rq5_robust"
+      ],
+      "entity_ids": [],
+      "relation_ids": [],
+      "reader_question": "Does the protective wind interaction persist across windows and summaries?",
+      "reader_task": "Compare date-clustered intervals across the reported forward windows and wind summaries.",
+      "evidence_role": "robustness",
+      "cannot_infer": "Intervals crossing zero do not establish absence of moderation.",
+      "invariants": "All rows use the stress outcome and date-clustered 95% intervals from the reported robustness table.",
+      "caption": "RQ5 robustness analysis. Date-clustered interaction estimates remain negative for all shorter-window specifications and for the main-window median summary. Longer windows and alternate summaries have wider intervals that cross zero. The pattern supports a protective direction with precision limited by the sparse compound-state setting.",
+      "representation": "quantitative",
+      "mapping": {
+        "recipe_source_id": "src_recipe"
+      },
+      "visual": {
+        "width_mm": 180,
+        "height_mm": 126,
+        "font_size": 8,
+        "export_dpi": 300
+      }
+    },
+    {
+      "id": "rq5_noaa_validation",
+      "rq_ids": [
+        "RQ5"
+      ],
+      "analysis_type": "validation",
+      "title": "NOAA weather-measurement validation",
+      "kind": "recipe",
+      "dataset_id": "ds_rq5_validation",
+      "claim_ids": [
+        "claim_rq5_validation"
+      ],
+      "entity_ids": [],
+      "relation_ids": [],
+      "reader_question": "Does the protective wind interaction persist after replacing weather measurements?",
+      "reader_task": "Compare HC3 and date-clustered NOAA-remeasurement intervals with zero.",
+      "evidence_role": "validation",
+      "cannot_infer": "The EIA outcome is unchanged, so this is not an independent outcome replication.",
+      "invariants": "Only the wet-bulb and wind-speed measurements are replaced. Interaction units remain MW per SD.",
+      "caption": "RQ5 independent measurement validation. Replacing the original weather measures with NOAA Global Hourly data gives an HC3 interaction estimate of −407.244 MW per SD with 95% CI [−545.727, −268.760], and a date-clustered interval [−614.103, −200.384]. The residual-stress outcome remains the EIA-derived measure, so this validates measurement replacement rather than a fully independent outcome analysis.",
+      "representation": "quantitative",
+      "mapping": {
+        "recipe_source_id": "src_recipe"
+      },
+      "visual": {
+        "width_mm": 180,
+        "height_mm": 96,
+        "font_size": 8,
+        "export_dpi": 300
+      }
+    }
+  ],
+  "method_innovation_rq_ids": [
+    "RQ1"
+  ]
+}

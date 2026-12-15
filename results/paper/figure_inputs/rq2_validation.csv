@@ -1,0 +1,6 @@
+row_id,metric,value,unit,threshold
+wetbulb_r,Wet-bulb Pearson r,0.987448,correlation,0.90
+temperature_r,Temperature Pearson r,0.975517,correlation,0.90
+dewpoint_r,Dew-point Pearson r,0.982388,correlation,0.90
+wind_r,Wind-speed Pearson r,0.724476,correlation,
+wetbulb_jaccard,Wet-bulb P90 Jaccard,0.613899,Jaccard,0.60

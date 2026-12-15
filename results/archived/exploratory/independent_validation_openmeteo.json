@@ -1,0 +1,33 @@
+{
+  "station": "72243012960",
+  "coordinates": [
+    29.98438,
+    -95.36072
+  ],
+  "retrieved_at_utc": "2026-11-29T18:03:08.856108+00:00",
+  "noaa_url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-hourly&stations=72243012960&startDate=2024-07-01&endDate=2024-07-02&format=json",
+  "open_meteo_url": "https://archive-api.open-meteo.com/v1/archive?latitude=29.98438&longitude=-95.36072&start_date=2024-07-01&end_date=2024-07-02&hourly=temperature_2m%2Cdew_point_2m%2Cwind_speed_10m%2Cprecipitation&timezone=UTC",
+  "temperature": {
+    "n": 48,
+    "mae": 1.0885416666666667,
+    "pearson_r": 0.9566896583431413
+  },
+  "dewpoint": {
+    "n": 48,
+    "mae": 0.847916666666667,
+    "pearson_r": 0.7490911610000325
+  },
+  "wetbulb": {
+    "n": 48,
+    "mae": 0.5447307033880003,
+    "pearson_r": 0.38152671512304215
+  },
+  "event_rule": "within each source, top 10% of 48 hourly wet-bulb values",
+  "wetbulb_p90_thresholds_c": {
+    "noaa": 24.955005171282167,
+    "era5": 24.454842798396434
+  },
+  "wetbulb_p90_jaccard": 0.8333333333333334,
+  "pass_rule": "wetbulb MAE <= 1.5 C, temperature r >= 0.90, P90 Jaccard >= 0.70",
+  "pass": true
+}

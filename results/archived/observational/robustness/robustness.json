@@ -1,0 +1,703 @@
+{
+  "main_reference": "P90_P20_3h_DWS",
+  "rows": [
+    {
+      "wetbulb_quantile": 0.8,
+      "wind_quantile": 0.2,
+      "wetbulb_cut_c": 23.90558156338567,
+      "wind_cut_default_mw": 5038.0,
+      "weather_lag_hours": 0,
+      "threshold_rule": "training-period month x local-hour wind quantile; warm months 5-9, local hours 18-20",
+      "horizon_hours": 3,
+      "residual_definition": "dws",
+      "n_rows": 2998,
+      "n_event": 62,
+      "n_nonevent": 2936,
+      "signed_ramp": {
+        "descriptive_welch": {
+          "event_mean": -5896.241935483871,
+          "nonevent_mean": -3484.617166212534,
+          "difference_event_minus_nonevent": -2411.6247692713373,
+          "t": -4.728934786240438,
+          "p_two_sided": 1.1938210037106924e-05
+        },
+        "hc3_month_hour": {
+          "coefficient": -3284.9810479771186,
+          "se_hc3": 451.25491099651714,
+          "ci_low": -4169.42442137712,
+          "ci_high": -2400.5376745771173,
+          "p_two_sided": 3.346695633521424e-13,
+          "n": 2998
+        },
+        "date_block_bootstrap": {
+          "n_boot": 1000,
+          "requested_n_boot": 1000,
+          "estimate": -2411.6247692713373,
+          "ci_low": -3731.5079823073784,
+          "ci_high": -1117.2449411201649,
+          "p_two_sided": 0.0,
+          "pass": false
+        },
+        "cell_adjusted_date_block_bootstrap": {
+          "n_boot": 1000,
+          "requested_n_boot": 1000,
+          "estimate": -3230.828782855059,
+          "ci_low": -4383.883725300536,
+          "ci_high": -2140.894150589001,
+          "p_two_sided": 0.0,
+          "pass": false
+        }
+      },
+      "stress": {
+        "descriptive_welch": {
+          "event_mean": 5896.241935483871,
+          "nonevent_mean": 3484.617166212534,
+          "difference_event_minus_nonevent": 2411.6247692713373,
+          "t": 4.728934786240438,
+          "p_two_sided": 1.1938210037106924e-05
+        },
+        "hc3_month_hour": {
+          "coefficient": 3284.9810479771186,
+          "se_hc3": 451.25491099651714,
+          "ci_low": 2400.5376745771173,
+          "ci_high": 4169.42442137712,
+          "p_two_sided": 3.346695633521424e-13,
+          "n": 2998
+        },
+        "date_block_bootstrap": {
+          "n_boot": 1000,
+          "requested_n_boot": 1000,
+          "estimate": 2411.6247692713373,
+          "ci_low": 1117.2449411201646,
+          "ci_high": 3731.5079823073784,
+          "p_two_sided": 0.0,
+          "pass": true
+        },
+        "cell_adjusted_date_block_bootstrap": {
+          "n_boot": 1000,
+          "requested_n_boot": 1000,
+          "estimate": 3230.828782855059,
+          "ci_low": 2140.894150589001,
+          "ci_high": 4383.883725300536,
+          "p_two_sided": 0.0,
+          "pass": true
+        }
+      },
+      "pass": true,
+      "failure_reason": null,
+      "name": "P80_P20",
+      "excluded_dates_n": 0
+    },
+    {
+      "wetbulb_quantile": 0.95,
+      "wind_quantile": 0.2,
+      "wetbulb_cut_c": 24.48810721043959,
+      "wind_cut_default_mw": 5038.0,
+      "weather_lag_hours": 0,
+      "threshold_rule": "training-period month x local-hour wind quantile; warm months 5-9, local hours 18-20",
+      "horizon_hours": 3,
+      "residual_definition": "dws",
+      "n_rows": 2998,
+      "n_event": 16,
+      "n_nonevent": 2982,
+      "signed_ramp": {
+        "descriptive_welch": {
+          "event_mean": -5822.625,
+          "nonevent_mean": -3522.213615023474,
+          "difference_event_minus_nonevent": -2300.411384976526,
+          "t": -2.3724134941957,
+          "p_two_sided": 0.031085256802871084
+        },
+        "hc3_month_hour": {
+          "coefficient": -2986.9855919169518,
+          "se_hc3": 772.9233877330641,
+          "ci_low": -4501.8875946824455,
+          "ci_high": -1472.0835891514582,
+          "p_two_sided": 0.00011130332651799111,
+          "n": 2998
+        },
+        "date_block_bootstrap": {
+          "n_boot": 1000,
+          "requested_n_boot": 1000,
+          "estimate": -2300.411384976526,
+          "ci_low": -4497.051283269598,
+          "ci_high": 18.109471308219337,
+          "p_two_sided": 0.054,
+          "pass": false
+        },
+        "cell_adjusted_date_block_bootstrap": {
+          "n_boot": 1000,
+          "requested_n_boot": 1000,
+          "estimate": -2967.53062435908,
+          "ci_low": -4922.3058510918445,
+          "ci_high": -1313.069641199328,
+          "p_two_sided": 0.0,
+          "pass": false
+        }
+      },
+      "stress": {
+        "descriptive_welch": {
+          "event_mean": 5822.625,
+          "nonevent_mean": 3522.213615023474,
+          "difference_event_minus_nonevent": 2300.411384976526,
+          "t": 2.3724134941957,
+          "p_two_sided": 0.031085256802871084
+        },
+        "hc3_month_hour": {
+          "coefficient": 2986.9855919169518,
+          "se_hc3": 772.9233877330641,
+          "ci_low": 1472.0835891514582,
+          "ci_high": 4501.8875946824455,
+          "p_two_sided": 0.00011130332651799111,
+          "n": 2998
+        },
+        "date_block_bootstrap": {
+          "n_boot": 1000,
+          "requested_n_boot": 1000,
+          "estimate": 2300.411384976526,
+          "ci_low": -18.109471308219582,
+          "ci_high": 4497.051283269598,
+          "p_two_sided": 0.054,
+          "pass": false
+        },
+        "cell_adjusted_date_block_bootstrap": {
+          "n_boot": 1000,
+          "requested_n_boot": 1000,
+          "estimate": 2967.53062435908,
+          "ci_low": 1313.069641199328,
+          "ci_high": 4922.3058510918445,
+          "p_two_sided": 0.0,
+          "pass": true
+        }
+      },
+      "pass": false,
+      "failure_reason": "event_n<20 or stress contrast not positive/significant after month-hour adjustment",
+      "name": "P95_P20",
+      "excluded_dates_n": 0
+    },
+    {
+      "wetbulb_quantile": 0.9,
+      "wind_quantile": 0.2,
+      "wetbulb_cut_c": 24.25162413239937,
+      "wind_cut_default_mw": 5038.0,
+      "weather_lag_hours": 0,
+      "threshold_rule": "training-period month x local-hour wind quantile; warm months 5-9, local hours 18-20",
+      "horizon_hours": 1,
+      "residual_definition": "dws",
+      "n_rows": 3009,
+      "n_event": 33,
+      "n_nonevent": 2976,
+      "signed_ramp": {
+        "descriptive_welch": {
+          "event_mean": -1200.8181818181818,
+          "nonevent_mean": 28.64516129032258,
+          "difference_event_minus_nonevent": -1229.4633431085044,
+          "t": -4.534756141439477,
+          "p_two_sided": 6.929256714807655e-05
+        },
+        "hc3_month_hour": {
+          "coefficient": -1242.230217851415,
+          "se_hc3": 287.7743278873645,
+          "ci_low": -1806.2575361858699,
+          "ci_high": -678.2028995169602,
+          "p_two_sided": 1.5839219743617432e-05,
+          "n": 3009
+        },
+        "date_block_bootstrap": {
+          "n_boot": 1000,
+          "requested_n_boot": 1000,
+          "estimate": -1229.4633431085044,
+          "ci_low": -1904.7338677524222,
+          "ci_high": -474.1270283279548,
+          "p_two_sided": 0.0,
+          "pass": false
+        },
+        "cell_adjusted_date_block_bootstrap": {
+          "n_boot": 1000,
+          "requested_n_boot": 1000,
+          "estimate": -1231.9479810838948,
+          "ci_low": -1921.0720927000293,
+          "ci_high": -424.9744403199045,
+          "p_two_sided": 0.008,
+          "pass": false
+        }
+      },
+      "stress": {
+        "descriptive_welch": {
+          "event_mean": 1200.8181818181818,
+          "nonevent_mean": -28.64516129032258,
+          "difference_event_minus_nonevent": 1229.4633431085044,
+          "t": 4.534756141439477,
+          "p_two_sided": 6.929256714807655e-05
+        },
+        "hc3_month_hour": {
+          "coefficient": 1242.230217851415,
+          "se_hc3": 287.7743278873645,
+          "ci_low": 678.2028995169602,
+          "ci_high": 1806.2575361858699,
+          "p_two_sided": 1.5839219743617432e-05,
+          "n": 3009
+        },
+        "date_block_bootstrap": {
+          "n_boot": 1000,
+          "requested_n_boot": 1000,
+          "estimate": 1229.4633431085044,
+          "ci_low": 474.1270283279547,
+          "ci_high": 1904.7338677524222,
+          "p_two_sided": 0.0,
+          "pass": true
+        },
+        "cell_adjusted_date_block_bootstrap": {
+          "n_boot": 1000,
+          "requested_n_boot": 1000,
+          "estimate": 1231.9479810838948,
+          "ci_low": 424.97444031990443,
+          "ci_high": 1921.072092700029,
+          "p_two_sided": 0.008,
+          "pass": true
+        }
+      },
+      "pass": true,
+      "failure_reason": null,
+      "name": "horizon_1h",
+      "excluded_dates_n": 0
+    },
+    {
+      "wetbulb_quantile": 0.9,
+      "wind_quantile": 0.2,
+      "wetbulb_cut_c": 24.25162413239937,
+      "wind_cut_default_mw": 5038.0,
+      "weather_lag_hours": 0,
+      "threshold_rule": "training-period month x local-hour wind quantile; warm months 5-9, local hours 18-20",
+      "horizon_hours": 4,
+      "residual_definition": "dws",
+      "n_rows": 2992,
+      "n_event": 33,
+      "n_nonevent": 2959,
+      "signed_ramp": {
+        "descriptive_welch": {
+          "event_mean": -8943.272727272728,
+          "nonevent_mean": -7304.992903007773,
+          "difference_event_minus_nonevent": -1638.279824264955,
+          "t": -2.0593751305023082,
+          "p_two_sided": 0.04727431261164087
+        },
+        "hc3_month_hour": {
+          "coefficient": -2633.9913174138674,
+          "se_hc3": 653.6300298296441,
+          "ci_low": -3915.082635093811,
+          "ci_high": -1352.8999997339238,
+          "p_two_sided": 5.582686423138493e-05,
+          "n": 2992
+        },
+        "date_block_bootstrap": {
+          "n_boot": 1000,
+          "requested_n_boot": 1000,
+          "estimate": -1638.279824264955,
+          "ci_low": -3595.7010887134397,
+          "ci_high": 292.80440417256045,
+          "p_two_sided": 0.1,
+          "pass": false
+        },
+        "cell_adjusted_date_block_bootstrap": {
+          "n_boot": 1000,
+          "requested_n_boot": 1000,
+          "estimate": -2612.1152026749005,
+          "ci_low": -4226.1834552654855,
+          "ci_high": -1058.2303640361586,
+          "p_two_sided": 0.006,
+          "pass": false
+        }
+      },
+      "stress": {
+        "descriptive_welch": {
+          "event_mean": 8943.272727272728,
+          "nonevent_mean": 7304.992903007773,
+          "difference_event_minus_nonevent": 1638.279824264955,
+          "t": 2.0593751305023082,
+          "p_two_sided": 0.04727431261164087
+        },
+        "hc3_month_hour": {
+          "coefficient": 2633.9913174138674,
+          "se_hc3": 653.6300298296441,
+          "ci_low": 1352.8999997339238,
+          "ci_high": 3915.082635093811,
+          "p_two_sided": 5.582686423138493e-05,
+          "n": 2992
+        },
+        "date_block_bootstrap": {
+          "n_boot": 1000,
+          "requested_n_boot": 1000,
+          "estimate": 1638.279824264955,
+          "ci_low": -292.8044041725615,
+          "ci_high": 3595.7010887134393,
+          "p_two_sided": 0.1,
+          "pass": false
+        },
+        "cell_adjusted_date_block_bootstrap": {
+          "n_boot": 1000,
+          "requested_n_boot": 1000,
+          "estimate": 2612.1152026749005,
+          "ci_low": 1058.230364036158,
+          "ci_high": 4226.1834552654855,
+          "p_two_sided": 0.006,
+          "pass": true
+        }
+      },
+      "pass": true,
+      "failure_reason": null,
+      "name": "horizon_4h",
+      "excluded_dates_n": 0
+    },
+    {
+      "wetbulb_quantile": 0.9,
+      "wind_quantile": 0.2,
+      "wetbulb_cut_c": 24.25162413239937,
+      "wind_cut_default_mw": 5038.0,
+      "weather_lag_hours": 0,
+      "threshold_rule": "training-period month x local-hour wind quantile; warm months 5-9, local hours 18-20",
+      "horizon_hours": 3,
+      "residual_definition": "dw",
+      "n_rows": 2998,
+      "n_event": 33,
+      "n_nonevent": 2965,
+      "signed_ramp": {
+        "descriptive_welch": {
+          "event_mean": -9447.272727272728,
+          "nonevent_mean": -8936.689376053962,
+          "difference_event_minus_nonevent": -510.58335121876553,
+          "t": -1.6672081142396136,
+          "p_two_sided": 0.10430718858330594
+        },
+        "hc3_month_hour": {
+          "coefficient": -431.53326419744644,
+          "se_hc3": 324.765021764878,
+          "ci_low": -1068.061010294974,
+          "ci_high": 204.99448190008115,
+          "p_two_sided": 0.18392869328103412,
+          "n": 2998
+        },
+        "date_block_bootstrap": {
+          "n_boot": 1000,
+          "requested_n_boot": 1000,
+          "estimate": -510.58335121876553,
+          "ci_low": -1234.5581396599198,
+          "ci_high": 196.10646474011023,
+          "p_two_sided": 0.146,
+          "pass": false
+        },
+        "cell_adjusted_date_block_bootstrap": {
+          "n_boot": 1000,
+          "requested_n_boot": 1000,
+          "estimate": -427.95842835203456,
+          "ci_low": -1319.811474214565,
+          "ci_high": 341.4818318555079,
+          "p_two_sided": 0.288,
+          "pass": false
+        }
+      },
+      "stress": {
+        "descriptive_welch": {
+          "event_mean": 9447.272727272728,
+          "nonevent_mean": 8936.689376053962,
+          "difference_event_minus_nonevent": 510.58335121876553,
+          "t": 1.6672081142396136,
+          "p_two_sided": 0.10430718858330594
+        },
+        "hc3_month_hour": {
+          "coefficient": 431.53326419744644,
+          "se_hc3": 324.765021764878,
+          "ci_low": -204.99448190008115,
+          "ci_high": 1068.061010294974,
+          "p_two_sided": 0.18392869328103412,
+          "n": 2998
+        },
+        "date_block_bootstrap": {
+          "n_boot": 1000,
+          "requested_n_boot": 1000,
+          "estimate": 510.58335121876553,
+          "ci_low": -196.10646474011023,
+          "ci_high": 1234.5581396599198,
+          "p_two_sided": 0.146,
+          "pass": false
+        },
+        "cell_adjusted_date_block_bootstrap": {
+          "n_boot": 1000,
+          "requested_n_boot": 1000,
+          "estimate": 427.95842835203456,
+          "ci_low": -341.48183185550795,
+          "ci_high": 1319.811474214565,
+          "p_two_sided": 0.288,
+          "pass": false
+        }
+      },
+      "pass": false,
+      "failure_reason": "event_n<20 or stress contrast not positive/significant after month-hour adjustment",
+      "name": "D_minus_W",
+      "excluded_dates_n": 0
+    },
+    {
+      "wetbulb_quantile": 0.9,
+      "wind_quantile": 0.2,
+      "wetbulb_cut_c": 24.25162413239937,
+      "wind_cut_default_mw": 5038.0,
+      "weather_lag_hours": -1,
+      "threshold_rule": "training-period month x local-hour wind quantile; warm months 5-9, local hours 18-20",
+      "horizon_hours": 3,
+      "residual_definition": "dws",
+      "n_rows": 2998,
+      "n_event": 16,
+      "n_nonevent": 2982,
+      "signed_ramp": {
+        "descriptive_welch": {
+          "event_mean": -5653.0,
+          "nonevent_mean": -3523.1237424547285,
+          "difference_event_minus_nonevent": -2129.8762575452715,
+          "t": -3.1983577079765078,
+          "p_two_sided": 0.005641189971573467
+        },
+        "hc3_month_hour": {
+          "coefficient": -3115.5314680024544,
+          "se_hc3": 535.0238713384477,
+          "ci_low": -4164.1589866950035,
+          "ci_high": -2066.9039493099053,
+          "p_two_sided": 5.774402094866814e-09,
+          "n": 2998
+        },
+        "date_block_bootstrap": {
+          "n_boot": 1000,
+          "requested_n_boot": 1000,
+          "estimate": -2129.8762575452715,
+          "ci_low": -3821.5603117378478,
+          "ci_high": -331.2375034153732,
+          "p_two_sided": 0.016,
+          "pass": false
+        },
+        "cell_adjusted_date_block_bootstrap": {
+          "n_boot": 1000,
+          "requested_n_boot": 1000,
+          "estimate": -3099.2591552388917,
+          "ci_low": -4305.518188033858,
+          "ci_high": -2059.7218848392326,
+          "p_two_sided": 0.0,
+          "pass": false
+        }
+      },
+      "stress": {
+        "descriptive_welch": {
+          "event_mean": 5653.0,
+          "nonevent_mean": 3523.1237424547285,
+          "difference_event_minus_nonevent": 2129.8762575452715,
+          "t": 3.1983577079765078,
+          "p_two_sided": 0.005641189971573467
+        },
+        "hc3_month_hour": {
+          "coefficient": 3115.5314680024544,
+          "se_hc3": 535.0238713384477,
+          "ci_low": 2066.9039493099053,
+          "ci_high": 4164.1589866950035,
+          "p_two_sided": 5.774402094866814e-09,
+          "n": 2998
+        },
+        "date_block_bootstrap": {
+          "n_boot": 1000,
+          "requested_n_boot": 1000,
+          "estimate": 2129.8762575452715,
+          "ci_low": 331.2375034153731,
+          "ci_high": 3821.5603117378478,
+          "p_two_sided": 0.016,
+          "pass": true
+        },
+        "cell_adjusted_date_block_bootstrap": {
+          "n_boot": 1000,
+          "requested_n_boot": 1000,
+          "estimate": 3099.2591552388917,
+          "ci_low": 2059.721884839232,
+          "ci_high": 4305.518188033858,
+          "p_two_sided": 0.0,
+          "pass": true
+        }
+      },
+      "pass": false,
+      "failure_reason": "event_n<20 or stress contrast not positive/significant after month-hour adjustment",
+      "name": "weather_lag_minus1",
+      "excluded_dates_n": 0
+    },
+    {
+      "wetbulb_quantile": 0.9,
+      "wind_quantile": 0.2,
+      "wetbulb_cut_c": 24.25162413239937,
+      "wind_cut_default_mw": 5038.0,
+      "weather_lag_hours": 1,
+      "threshold_rule": "training-period month x local-hour wind quantile; warm months 5-9, local hours 18-20",
+      "horizon_hours": 3,
+      "residual_definition": "dws",
+      "n_rows": 2998,
+      "n_event": 60,
+      "n_nonevent": 2938,
+      "signed_ramp": {
+        "descriptive_welch": {
+          "event_mean": -5493.466666666666,
+          "nonevent_mean": -3494.484343090538,
+          "difference_event_minus_nonevent": -1998.9823235761282,
+          "t": -3.773861694603716,
+          "p_two_sided": 0.00035125813298235995
+        },
+        "hc3_month_hour": {
+          "coefficient": -3000.362499541166,
+          "se_hc3": 475.8558245453791,
+          "ci_low": -3933.0227774837203,
+          "ci_high": -2067.7022215986117,
+          "p_two_sided": 2.878362250781935e-10,
+          "n": 2998
+        },
+        "date_block_bootstrap": {
+          "n_boot": 1000,
+          "requested_n_boot": 1000,
+          "estimate": -1998.9823235761282,
+          "ci_low": -3317.8569292166935,
+          "ci_high": -596.4085987572868,
+          "p_two_sided": 0.0,
+          "pass": false
+        },
+        "cell_adjusted_date_block_bootstrap": {
+          "n_boot": 1000,
+          "requested_n_boot": 1000,
+          "estimate": -2955.5326342046087,
+          "ci_low": -4113.178494485469,
+          "ci_high": -1617.9761873914101,
+          "p_two_sided": 0.0,
+          "pass": false
+        }
+      },
+      "stress": {
+        "descriptive_welch": {
+          "event_mean": 5493.466666666666,
+          "nonevent_mean": 3494.484343090538,
+          "difference_event_minus_nonevent": 1998.9823235761282,
+          "t": 3.773861694603716,
+          "p_two_sided": 0.00035125813298235995
+        },
+        "hc3_month_hour": {
+          "coefficient": 3000.362499541166,
+          "se_hc3": 475.8558245453791,
+          "ci_low": 2067.7022215986117,
+          "ci_high": 3933.0227774837203,
+          "p_two_sided": 2.878362250781935e-10,
+          "n": 2998
+        },
+        "date_block_bootstrap": {
+          "n_boot": 1000,
+          "requested_n_boot": 1000,
+          "estimate": 1998.9823235761282,
+          "ci_low": 596.4085987572865,
+          "ci_high": 3317.856929216693,
+          "p_two_sided": 0.0,
+          "pass": true
+        },
+        "cell_adjusted_date_block_bootstrap": {
+          "n_boot": 1000,
+          "requested_n_boot": 1000,
+          "estimate": 2955.5326342046087,
+          "ci_low": 1617.9761873914097,
+          "ci_high": 4113.178494485469,
+          "p_two_sided": 0.0,
+          "pass": true
+        }
+      },
+      "pass": true,
+      "failure_reason": null,
+      "name": "weather_lag_plus1",
+      "excluded_dates_n": 0
+    },
+    {
+      "wetbulb_quantile": 0.9,
+      "wind_quantile": 0.2,
+      "wetbulb_cut_c": 24.25162413239937,
+      "wind_cut_default_mw": 5038.0,
+      "weather_lag_hours": 0,
+      "threshold_rule": "training-period month x local-hour wind quantile; warm months 5-9, local hours 18-20",
+      "horizon_hours": 3,
+      "residual_definition": "dws",
+      "n_rows": 2968,
+      "n_event": 33,
+      "n_nonevent": 2935,
+      "signed_ramp": {
+        "descriptive_welch": {
+          "event_mean": -5052.30303030303,
+          "nonevent_mean": -3590.026916524702,
+          "difference_event_minus_nonevent": -1462.2761137783282,
+          "t": -1.996532293929209,
+          "p_two_sided": 0.05404387015756594
+        },
+        "hc3_month_hour": {
+          "coefficient": -2472.4730453581014,
+          "se_hc3": 648.4871331399819,
+          "ci_low": -3743.484470750097,
+          "ci_high": -1201.461619966106,
+          "p_two_sided": 0.00013746879899335048,
+          "n": 2968
+        },
+        "date_block_bootstrap": {
+          "n_boot": 1000,
+          "requested_n_boot": 1000,
+          "estimate": -1462.2761137783282,
+          "ci_low": -3231.3468166110633,
+          "ci_high": 478.564395571539,
+          "p_two_sided": 0.126,
+          "pass": false
+        },
+        "cell_adjusted_date_block_bootstrap": {
+          "n_boot": 1000,
+          "requested_n_boot": 1000,
+          "estimate": -2451.9823909516977,
+          "ci_low": -4122.958541599583,
+          "ci_high": -799.182038692004,
+          "p_two_sided": 0.004,
+          "pass": false
+        }
+      },
+      "stress": {
+        "descriptive_welch": {
+          "event_mean": 5052.30303030303,
+          "nonevent_mean": 3590.026916524702,
+          "difference_event_minus_nonevent": 1462.2761137783282,
+          "t": 1.996532293929209,
+          "p_two_sided": 0.05404387015756594
+        },
+        "hc3_month_hour": {
+          "coefficient": 2472.4730453581014,
+          "se_hc3": 648.4871331399819,
+          "ci_low": 1201.461619966106,
+          "ci_high": 3743.484470750097,
+          "p_two_sided": 0.00013746879899335048,
+          "n": 2968
+        },
+        "date_block_bootstrap": {
+          "n_boot": 1000,
+          "requested_n_boot": 1000,
+          "estimate": 1462.2761137783282,
+          "ci_low": -478.5643955715399,
+          "ci_high": 3231.3468166110633,
+          "p_two_sided": 0.126,
+          "pass": false
+        },
+        "cell_adjusted_date_block_bootstrap": {
+          "n_boot": 1000,
+          "requested_n_boot": 1000,
+          "estimate": 2451.9823909516977,
+          "ci_low": 799.1820386920037,
+          "ci_high": 4122.9585415995825,
+          "p_two_sided": 0.004,
+          "pass": true
+        }
+      },
+      "pass": true,
+      "failure_reason": null,
+      "name": "exclude_p99_precip_dates",
+      "excluded_dates_n": 23
+    }
+  ],
+  "storm_rule": "exclude dates with daily precipitation >= all-period 99th percentile",
+  "pass_rule": "stress contrast positive with event_n>=20, Welch p<0.10 and month-hour-adjusted block-bootstrap CI lower>0; raw bootstrap is retained as conservative diagnostic"
+}

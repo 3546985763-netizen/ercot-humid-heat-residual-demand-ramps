@@ -1,0 +1,2223 @@
+{
+  "passed": true,
+  "figures": {
+    "rq2_validation_weather": {
+      "passed": true,
+      "records": [
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_validation_weather:text:0",
+          "text": "0.614",
+          "role": "note",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#596775",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_validation_weather:text:1",
+          "text": "0.724",
+          "role": "note",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#596775",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_validation_weather:text:2",
+          "text": "0.982",
+          "role": "note",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#596775",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_validation_weather:text:3",
+          "text": "0.976",
+          "role": "note",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#596775",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_validation_weather:text:4",
+          "text": "0.987",
+          "role": "note",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#596775",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_validation_weather:text:5",
+          "text": "测量一致性指标",
+          "role": "axis",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 8.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_validation_weather:text:7",
+          "text": "0.0",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_validation_weather:text:9",
+          "text": "0.2",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_validation_weather:text:11",
+          "text": "0.4",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_validation_weather:text:13",
+          "text": "0.6",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_validation_weather:text:15",
+          "text": "0.8",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_validation_weather:text:17",
+          "text": "1.0",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_validation_weather:text:19",
+          "text": "1.2",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_validation_weather:text:23",
+          "text": "湿球 P90\nJaccard 重叠率",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_validation_weather:text:25",
+          "text": "风速 Pearson r",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_validation_weather:text:27",
+          "text": "露点 Pearson r",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_validation_weather:text:29",
+          "text": "干球气温 Pearson r",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_validation_weather:text:31",
+          "text": "湿球温度 Pearson r",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        }
+      ],
+      "scope": "Actual Matplotlib text attributes and font availability. Math semantic correctness and visual collisions still need review."
+    },
+    "rq3_zone_contributions": {
+      "passed": true,
+      "records": [
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_zone_contributions:text:0",
+          "text": "-44 MW  ·  p=0.097",
+          "role": "note",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#596775",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_zone_contributions:text:1",
+          "text": "-11 MW  ·  p=0.447",
+          "role": "note",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#596775",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_zone_contributions:text:2",
+          "text": "-7 MW  ·  p=0.700",
+          "role": "note",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#596775",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_zone_contributions:text:3",
+          "text": "+1 MW  ·  p=0.944",
+          "role": "note",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#596775",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_zone_contributions:text:4",
+          "text": "+15 MW  ·  p=0.305",
+          "role": "note",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#596775",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_zone_contributions:text:5",
+          "text": "+65 MW  ·  p=0.379",
+          "role": "note",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#596775",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_zone_contributions:text:6",
+          "text": "+144 MW  ·  p=0.133",
+          "role": "note",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#596775",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_zone_contributions:text:7",
+          "text": "+323 MW  ·  p=0.058",
+          "role": "note",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#596775",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_zone_contributions:text:8",
+          "text": "需求贡献差（事件减对照，MW）",
+          "role": "axis",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 8.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_zone_contributions:text:10",
+          "text": "−100",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_zone_contributions:text:12",
+          "text": "0",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_zone_contributions:text:14",
+          "text": "100",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_zone_contributions:text:16",
+          "text": "200",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_zone_contributions:text:18",
+          "text": "300",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_zone_contributions:text:20",
+          "text": "400",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_zone_contributions:text:24",
+          "text": "远西部",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_zone_contributions:text:26",
+          "text": "西部",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_zone_contributions:text:28",
+          "text": "南部",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_zone_contributions:text:30",
+          "text": "东部",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_zone_contributions:text:32",
+          "text": "北部",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_zone_contributions:text:34",
+          "text": "南中部",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_zone_contributions:text:36",
+          "text": "沿海",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_zone_contributions:text:38",
+          "text": "北中部",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        }
+      ],
+      "scope": "Actual Matplotlib text attributes and font availability. Math semantic correctness and visual collisions still need review."
+    },
+    "rq3_leave_one_out": {
+      "passed": true,
+      "records": [
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_leave_one_out:text:0",
+          "text": "下降压力差的条件调整日期区块估计（MW）",
+          "role": "axis",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 8.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_leave_one_out:text:2",
+          "text": "0",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_leave_one_out:text:4",
+          "text": "1000",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_leave_one_out:text:6",
+          "text": "2000",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_leave_one_out:text:8",
+          "text": "3000",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_leave_one_out:text:10",
+          "text": "4000",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_leave_one_out:text:12",
+          "text": "5000",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_leave_one_out:text:16",
+          "text": "移除西部",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_leave_one_out:text:18",
+          "text": "移除南部",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_leave_one_out:text:20",
+          "text": "移除南中部",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_leave_one_out:text:22",
+          "text": "移除北中部",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_leave_one_out:text:24",
+          "text": "移除北部",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_leave_one_out:text:26",
+          "text": "移除远西部",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_leave_one_out:text:28",
+          "text": "移除东部",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_leave_one_out:text:30",
+          "text": "移除沿海",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        }
+      ],
+      "scope": "Actual Matplotlib text attributes and font availability. Math semantic correctness and visual collisions still need review."
+    },
+    "rq4_component_paths": {
+      "passed": true,
+      "records": [
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_component_paths:text:0",
+          "text": "各组成项变化差的条件调整日期区块估计（MW）",
+          "role": "axis",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 8.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_component_paths:text:2",
+          "text": "−2000",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_component_paths:text:4",
+          "text": "−1000",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_component_paths:text:6",
+          "text": "0",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_component_paths:text:8",
+          "text": "1000",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_component_paths:text:10",
+          "text": "2000",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_component_paths:text:12",
+          "text": "3000",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_component_paths:text:14",
+          "text": "4000",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_component_paths:text:18",
+          "text": "4 小时 · 太阳能变化",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_component_paths:text:20",
+          "text": "4 小时 · 风电变化",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_component_paths:text:22",
+          "text": "4 小时 · 需求变化",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_component_paths:text:24",
+          "text": "3 小时 · 太阳能变化",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_component_paths:text:26",
+          "text": "3 小时 · 风电变化",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_component_paths:text:28",
+          "text": "3 小时 · 需求变化",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_component_paths:text:30",
+          "text": "1 小时 · 太阳能变化",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_component_paths:text:32",
+          "text": "1 小时 · 风电变化",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_component_paths:text:34",
+          "text": "1 小时 · 需求变化",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_component_paths:text:40",
+          "text": "太阳能变化",
+          "role": "legend",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_component_paths:text:41",
+          "text": "需求变化",
+          "role": "legend",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_component_paths:text:42",
+          "text": "风电变化",
+          "role": "legend",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        }
+      ],
+      "scope": "Actual Matplotlib text attributes and font availability. Math semantic correctness and visual collisions still need review."
+    },
+    "rq5_wind_moderation": {
+      "passed": true,
+      "records": [
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_wind_moderation:text:0",
+          "text": "高湿球状态与时点风速的交互系数（MW/SD）",
+          "role": "axis",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 8.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_wind_moderation:text:2",
+          "text": "−800",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_wind_moderation:text:4",
+          "text": "−700",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_wind_moderation:text:6",
+          "text": "−600",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_wind_moderation:text:8",
+          "text": "−500",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_wind_moderation:text:10",
+          "text": "−400",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_wind_moderation:text:12",
+          "text": "−300",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_wind_moderation:text:14",
+          "text": "−200",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_wind_moderation:text:16",
+          "text": "−100",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_wind_moderation:text:18",
+          "text": "0",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_wind_moderation:text:20",
+          "text": "100",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_wind_moderation:text:22",
+          "text": "200",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_wind_moderation:text:26",
+          "text": "P10 风速",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_wind_moderation:text:28",
+          "text": "风速均值",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_wind_moderation:text:30",
+          "text": "风速中位数",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_wind_moderation:text:36",
+          "text": "HC3",
+          "role": "legend",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_wind_moderation:text:37",
+          "text": "日期聚类",
+          "role": "legend",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        }
+      ],
+      "scope": "Actual Matplotlib text attributes and font availability. Math semantic correctness and visual collisions still need review."
+    },
+    "rq5_wind_robustness": {
+      "passed": true,
+      "records": [
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_wind_robustness:text:0",
+          "text": "交互系数（日期聚类，MW/SD）",
+          "role": "axis",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 8.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_wind_robustness:text:2",
+          "text": "−1000",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_wind_robustness:text:4",
+          "text": "−800",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_wind_robustness:text:6",
+          "text": "−600",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_wind_robustness:text:8",
+          "text": "−400",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_wind_robustness:text:10",
+          "text": "−200",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_wind_robustness:text:12",
+          "text": "0",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_wind_robustness:text:14",
+          "text": "200",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_wind_robustness:text:16",
+          "text": "400",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_wind_robustness:text:20",
+          "text": "4 小时 · P10 风速",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_wind_robustness:text:22",
+          "text": "4 小时 · 风速均值",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_wind_robustness:text:24",
+          "text": "4 小时 · 风速中位数",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_wind_robustness:text:26",
+          "text": "3 小时 · P10 风速",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_wind_robustness:text:28",
+          "text": "3 小时 · 风速均值",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_wind_robustness:text:30",
+          "text": "3 小时 · 风速中位数",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_wind_robustness:text:32",
+          "text": "1 小时 · P10 风速",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_wind_robustness:text:34",
+          "text": "1 小时 · 风速均值",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_wind_robustness:text:36",
+          "text": "1 小时 · 风速中位数",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_wind_robustness:text:42",
+          "text": "1 小时窗口",
+          "role": "legend",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_wind_robustness:text:43",
+          "text": "3 小时窗口",
+          "role": "legend",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_wind_robustness:text:44",
+          "text": "4 小时窗口",
+          "role": "legend",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        }
+      ],
+      "scope": "Actual Matplotlib text attributes and font availability. Math semantic correctness and visual collisions still need review."
+    },
+    "rq5_noaa_validation": {
+      "passed": true,
+      "records": [
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_noaa_validation:text:0",
+          "text": "NOAA 重测的交互系数（MW/SD）",
+          "role": "axis",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 8.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_noaa_validation:text:2",
+          "text": "−800",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_noaa_validation:text:4",
+          "text": "−700",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_noaa_validation:text:6",
+          "text": "−600",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_noaa_validation:text:8",
+          "text": "−500",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_noaa_validation:text:10",
+          "text": "−400",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_noaa_validation:text:12",
+          "text": "−300",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_noaa_validation:text:14",
+          "text": "−200",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_noaa_validation:text:16",
+          "text": "−100",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_noaa_validation:text:18",
+          "text": "0",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_noaa_validation:text:20",
+          "text": "100",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_noaa_validation:text:22",
+          "text": "200",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_noaa_validation:text:26",
+          "text": "HC3",
+          "role": "tick",
+          "family": [
+            "DejaVu Sans"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "DejaVuSans.ttf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq5_noaa_validation:text:28",
+          "text": "日期聚类",
+          "role": "tick",
+          "family": [
+            "AR PL SungtiL GB"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "gbsn00lp.ttf",
+          "font_file_override": false,
+          "passed": true
+        }
+      ],
+      "scope": "Actual Matplotlib text attributes and font availability. Math semantic correctness and visual collisions still need review."
+    }
+  }
+}

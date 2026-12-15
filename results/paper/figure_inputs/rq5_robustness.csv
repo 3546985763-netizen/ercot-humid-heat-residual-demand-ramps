@@ -1,0 +1,10 @@
+row_id,window,wind_summary,estimate,ci_low,ci_high
+short_median,Short,Median,-145.416,-232.789,-58.042
+short_mean,Short,Mean,-104.577,-198.216,-10.938
+short_low,Short,Lower quantile,-131.150,-222.308,-39.992
+main_median,Main,Median,-350.353,-637.292,-63.414
+main_mean,Main,Mean,-231.732,-538.619,75.155
+main_low,Main,Lower quantile,-273.820,-569.203,21.563
+long_median,Long,Median,-382.929,-767.573,1.715
+long_mean,Long,Mean,-236.114,-643.227,170.999
+long_low,Long,Lower quantile,-261.380,-650.248,127.488

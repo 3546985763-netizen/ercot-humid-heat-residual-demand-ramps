@@ -1,0 +1,9 @@
+row_id,label,estimate,ci_low,ci_high,event_n,status,p_text
+p80,P80 wet-bulb threshold,3284.981,2140.895,4383.883,62,passed,<0.001
+p95,P95 wet-bulb threshold,2986.986,1313.069,4922.306,16,event_sparse,<0.001
+short,Short forward window,1242.230,424.974,1921.072,33,passed,0.008
+long,Long forward window,2633.991,1058.230,4226.183,33,passed,0.006
+no_solar,No solar subtraction,431.533,-341.482,1319.811,33,not_supported,0.288
+lead,Weather state one hour early,3115.531,2059.722,4305.518,16,event_sparse,<0.001
+lag,Weather state one hour late,3000.362,1617.976,4113.178,60,passed,<0.001
+precip,Exclude extreme precipitation dates,2472.473,799.182,4122.959,33,passed,0.004

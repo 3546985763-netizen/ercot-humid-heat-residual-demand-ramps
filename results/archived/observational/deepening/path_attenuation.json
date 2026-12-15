@@ -1,0 +1,39 @@
+{
+  "n": 2998,
+  "n_event": 33,
+  "models": [
+    {
+      "model": "event_only",
+      "event_coef_mw": 2520.330472419468,
+      "se": 647.7837264752969,
+      "ci_low": 1250.6976987567407,
+      "ci_high": 3789.963246082196,
+      "p": 9.995651473337579e-05,
+      "controls": []
+    },
+    {
+      "model": "plus_delta_demand",
+      "event_coef_mw": 2233.643063318194,
+      "se": 615.5580651201678,
+      "ci_low": 1027.1714252895038,
+      "ci_high": 3440.1147013468844,
+      "p": 0.0002849102569926282,
+      "controls": [
+        "delta_demand_mw_3"
+      ]
+    },
+    {
+      "model": "plus_all_components",
+      "event_coef_mw": 8.188005828912992e-12,
+      "se": 3.245271096866272e-12,
+      "ci_low": 1.827391358986302e-12,
+      "ci_high": 1.4548620298839681e-11,
+      "p": 0.01163393509240971,
+      "controls": [
+        "delta_demand_mw_3",
+        "delta_wind_mw_3",
+        "delta_solar_mw_3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "metrics": {
+    "source_url": "https://www.ercot.com/content/cdr/html/20241231_actual_loads_of_weather_zones.html",
+    "eia_endpoint": "https://api.eia.gov/v2/electricity/rto/region-sub-ba-data/data/",
+    "retrieved_at_utc": "2026-11-29T17:57:50.059141+00:00",
+    "n_hours": 3,
+    "n_zone_cells": 24,
+    "timezone_mapping": "America/Chicago CST HE 0100-0300 -> EIA UTC 07:00-09:00",
+    "max_abs_difference_mwh": 0.4899999999997817,
+    "mean_abs_difference_mwh": 0.2325000000000633,
+    "pearson_r": 0.999999997753189,
+    "pass_rule": "max_abs_difference_mwh <= 1.0 and pearson_r >= 0.999",
+    "pass": true
+  },
+  "sample": [
+    {
+      "oper_day": "2024-12-31",
+      "hour_ending": "0100",
+      "utc_period": "2024-12-31T07",
+      "subba": "COAS",
+      "ercot_zone": "COAST",
+      "ercot_official_mwh": 10857.49,
+      "eia_value_mwh": 10857.0,
+      "difference_mwh": -0.49
+    },
+    {
+      "oper_day": "2024-12-31",
+      "hour_ending": "0100",
+      "utc_period": "2024-12-31T07",
+      "subba": "EAST",
+      "ercot_zone": "EAST",
+      "ercot_official_mwh": 1368.56,
+      "eia_value_mwh": 1369.0,
+      "difference_mwh": 0.44
+    },
+    {
+      "oper_day": "2024-12-31",
+      "hour_ending": "0100",
+      "utc_period": "2024-12-31T07",
+      "subba": "FWES",
+      "ercot_zone": "FAR_WEST",
+      "ercot_official_mwh": 7166.67,
+      "eia_value_mwh": 7167.0,
+      "difference_mwh": 0.33
+    },
+    {
+      "oper_day": "2024-12-31",
+      "hour_ending": "0100",
+      "utc_period": "2024-12-31T07",
+      "subba": "NRTH",
+      "ercot_zone": "NORTH",
+      "ercot_official_mwh": 1460.02,
+      "eia_value_mwh": 1460.0,
+      "difference_mwh": -0.02
+    },
+    {
+      "oper_day": "2024-12-31",
+      "hour_ending": "0100",
+      "utc_period": "2024-12-31T07",
+      "subba": "NCEN",
+      "ercot_zone": "NORTH_C",
+      "ercot_official_mwh": 11055.37,
+      "eia_value_mwh": 11055.0,
+      "difference_mwh": -0.37
+    },
+    {
+      "oper_day": "2024-12-31",
+      "hour_ending": "0100",
+      "utc_period": "2024-12-31T07",
+      "subba": "SOUT",
+      "ercot_zone": "SOUTHERN",
+      "ercot_official_mwh": 3310.98,
+      "eia_value_mwh": 3311.0,
+      "difference_mwh": 0.02
+    },
+    {
+      "oper_day": "2024-12-31",
+      "hour_ending": "0100",
+      "utc_period": "2024-12-31T07",
+      "subba": "SCEN",
+      "ercot_zone": "SOUTH_C",
+      "ercot_official_mwh": 6138.6,
+      "eia_value_mwh": 6139.0,
+      "difference_mwh": 0.4
+    },
+    {
+      "oper_day": "2024-12-31",
+      "hour_ending": "0100",
+      "utc_period": "2024-12-31T07",
+      "subba": "WEST",
+      "ercot_zone": "WEST",
+      "ercot_official_mwh": 1195.21,
+      "eia_value_mwh": 1195.0,
+      "difference_mwh": -0.21
+    },
+    {
+      "oper_day": "2024-12-31",
+      "hour_ending": "0200",
+      "utc_period": "2024-12-31T08",
+      "subba": "COAS",
+      "ercot_zone": "COAST",
+      "ercot_official_mwh": 10536.03,
+      "eia_value_mwh": 10536.0,
+      "difference_mwh": -0.03
+    },
+    {
+      "oper_day": "2024-12-31",
+      "hour_ending": "0200",
+      "utc_period": "2024-12-31T08",
+      "subba": "EAST",
+      "ercot_zone": "EAST",
+      "ercot_official_mwh": 1351.39,
+      "eia_value_mwh": 1351.0,
+      "difference_mwh": -0.39
+    },
+    {
+      "oper_day": "2024-12-31",
+      "hour_ending": "0200",
+      "utc_period": "2024-12-31T08",
+      "subba": "FWES",
+      "ercot_zone": "FAR_WEST",
+      "ercot_official_mwh": 7092.09,
+      "eia_value_mwh": 7092.0,
+      "difference_mwh": -0.09
+    },
+    {
+      "oper_day": "2024-12-31",
+      "hour_ending": "0200",
+      "utc_period": "2024-12-31T08",
+      "subba": "NRTH",
+      "ercot_zone": "NORTH",
+      "ercot_official_mwh": 1450.21,
+      "eia_value_mwh": 1450.0,
+      "difference_mwh": -0.21
+    },
+    {
+      "oper_day": "2024-12-31",
+      "hour_ending": "0200",
+      "utc_period": "2024-12-31T08",
+      "subba": "NCEN",
+      "ercot_zone": "NORTH_C",
+      "ercot_official_mwh": 10873.35,
+      "eia_value_mwh": 10873.0,
+      "difference_mwh": -0.35
+    },
+    {
+      "oper_day": "2024-12-31",
+      "hour_ending": "0200",
+      "utc_period": "2024-12-31T08",
+      "subba": "SOUT",
+      "ercot_zone": "SOUTHERN",
+      "ercot_official_mwh": 3353.72,
+      "eia_value_mwh": 3354.0,
+      "difference_mwh": 0.28
+    },
+    {
+      "oper_day": "2024-12-31",
+      "hour_ending": "0200",
+      "utc_period": "2024-12-31T08",
+      "subba": "SCEN",
+      "ercot_zone": "SOUTH_C",
+      "ercot_official_mwh": 6033.83,
+      "eia_value_mwh": 6034.0,
+      "difference_mwh": 0.17
+    },
+    {
+      "oper_day": "2024-12-31",
+      "hour_ending": "0200",
+      "utc_period": "2024-12-31T08",
+      "subba": "WEST",
+      "ercot_zone": "WEST",
+      "ercot_official_mwh": 1092.77,
+      "eia_value_mwh": 1093.0,
+      "difference_mwh": 0.23
+    },
+    {
+      "oper_day": "2024-12-31",
+      "hour_ending": "0300",
+      "utc_period": "2024-12-31T09",
+      "subba": "COAS",
+      "ercot_zone": "COAST",
+      "ercot_official_mwh": 10522.25,
+      "eia_value_mwh": 10522.0,
+      "difference_mwh": -0.25
+    },
+    {
+      "oper_day": "2024-12-31",
+      "hour_ending": "0300",
+      "utc_period": "2024-12-31T09",
+      "subba": "EAST",
+      "ercot_zone": "EAST",
+      "ercot_official_mwh": 1384.87,
+      "eia_value_mwh": 1385.0,
+      "difference_mwh": 0.13
+    },
+    {
+      "oper_day": "2024-12-31",
+      "hour_ending": "0300",
+      "utc_period": "2024-12-31T09",
+      "subba": "FWES",
+      "ercot_zone": "FAR_WEST",
+      "ercot_official_mwh": 7251.01,
+      "eia_value_mwh": 7251.0,
+      "difference_mwh": -0.01
+    },
+    {
+      "oper_day": "2024-12-31",
+      "hour_ending": "0300",
+      "utc_period": "2024-12-31T09",
+      "subba": "NRTH",
+      "ercot_zone": "NORTH",
+      "ercot_official_mwh": 1428.57,
+      "eia_value_mwh": 1429.0,
+      "difference_mwh": 0.43
+    },
+    {
+      "oper_day": "2024-12-31",
+      "hour_ending": "0300",
+      "utc_period": "2024-12-31T09",
+      "subba": "NCEN",
+      "ercot_zone": "NORTH_C",
+      "ercot_official_mwh": 10770.08,
+      "eia_value_mwh": 10770.0,
+      "difference_mwh": -0.08
+    },
+    {
+      "oper_day": "2024-12-31",
+      "hour_ending": "0300",
+      "utc_period": "2024-12-31T09",
+      "subba": "SOUT",
+      "ercot_zone": "SOUTHERN",
+      "ercot_official_mwh": 3248.24,
+      "eia_value_mwh": 3248.0,
+      "difference_mwh": -0.24
+    },
+    {
+      "oper_day": "2024-12-31",
+      "hour_ending": "0300",
+      "utc_period": "2024-12-31T09",
+      "subba": "SCEN",
+      "ercot_zone": "SOUTH_C",
+      "ercot_official_mwh": 5867.4,
+      "eia_value_mwh": 5867.0,
+      "difference_mwh": -0.4
+    },
+    {
+      "oper_day": "2024-12-31",
+      "hour_ending": "0300",
+      "utc_period": "2024-12-31T09",
+      "subba": "WEST",
+      "ercot_zone": "WEST",
+      "ercot_official_mwh": 925.99,
+      "eia_value_mwh": 926.0,
+      "difference_mwh": 0.01
+    }
+  ]
+}

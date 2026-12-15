@@ -1,0 +1,9 @@
+row_id,zone,difference,welch_p,share
+coast,COAST,144.165,0.1327,29.70
+east,EAST,1.086,0.9436,0.22
+far_west,FAR_WEST,-44.378,0.0974,-9.14
+north_c,NORTH_C,322.952,0.0581,66.53
+north,NORTH,14.668,0.3051,3.02
+south_c,SOUTH_C,65.186,0.3788,13.43
+southern,SOUTHERN,-7.387,0.7003,-1.52
+west,WEST,-10.901,0.4466,-2.25

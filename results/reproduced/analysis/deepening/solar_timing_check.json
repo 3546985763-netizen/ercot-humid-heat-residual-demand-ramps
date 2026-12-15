@@ -1,0 +1,76 @@
+[
+  {
+    "measurement_relative_to_origin_hours": -1,
+    "requested_draws": 3000,
+    "seed": 103,
+    "wetbulb_quantile": 0.9,
+    "wind_quantile": 0.2,
+    "wetbulb_cut_c": 24.25162413239937,
+    "wind_cut_default_mw": 5038.0,
+    "weather_lag_hours": 1,
+    "threshold_rule": "training-period month x local-hour wind quantile; warm months 5-9, local hours 18-20",
+    "n_event": 60,
+    "n_nonevent": 2938,
+    "welch": {
+      "event_mean": -4254.066666666667,
+      "nonevent_mean": -5431.380871341048,
+      "difference_event_minus_nonevent": 1177.3142046743815,
+      "t": 2.15056888638074,
+      "p_two_sided": 0.035390241601222096
+    },
+    "hc3_month_hour": {
+      "coefficient": 2257.034596010489,
+      "se_hc3": 549.2692823286194,
+      "ci_low": 1180.4865848322324,
+      "ci_high": 3333.582607188746,
+      "p_two_sided": 3.9710329291332385e-05,
+      "n": 2998
+    },
+    "cell_adjusted_date_bootstrap": {
+      "n_boot": 3000,
+      "requested_n_boot": 3000,
+      "estimate": 2223.311151921786,
+      "ci_low": 695.5955705652648,
+      "ci_high": 3661.585442648967,
+      "p_two_sided": 0.008666666666666666,
+      "pass": true
+    }
+  },
+  {
+    "measurement_relative_to_origin_hours": 1,
+    "requested_draws": 3000,
+    "seed": 103,
+    "wetbulb_quantile": 0.9,
+    "wind_quantile": 0.2,
+    "wetbulb_cut_c": 24.25162413239937,
+    "wind_cut_default_mw": 5038.0,
+    "weather_lag_hours": -1,
+    "threshold_rule": "training-period month x local-hour wind quantile; warm months 5-9, local hours 18-20",
+    "n_event": 16,
+    "n_nonevent": 2982,
+    "welch": {
+      "event_mean": -2538.9375,
+      "nonevent_mean": -5423.211938296446,
+      "difference_event_minus_nonevent": 2884.2744382964456,
+      "t": 6.28831112525151,
+      "p_two_sided": 1.0086394696494873e-05
+    },
+    "hc3_month_hour": {
+      "coefficient": 4012.5101748444804,
+      "se_hc3": 497.70327943147527,
+      "ci_low": 3037.0296721713144,
+      "ci_high": 4987.990677517647,
+      "p_two_sided": 7.502371035669225e-16,
+      "n": 2998
+    },
+    "cell_adjusted_date_bootstrap": {
+      "n_boot": 2998,
+      "requested_n_boot": 3000,
+      "estimate": 3991.5529734158777,
+      "ci_low": 3188.7931716945764,
+      "ci_high": 4721.454076141221,
+      "p_two_sided": 0.0,
+      "pass": true
+    }
+  }
+]

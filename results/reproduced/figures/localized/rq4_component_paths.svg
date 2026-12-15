@@ -1,0 +1,546 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="510.23622pt" height="391.181102pt" viewBox="0 0 510.23622 391.181102" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 391.181102 
+L 510.23622 391.181102 
+L 510.23622 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 89.609615 362.680862 
+L 498.32973 362.680862 
+L 498.32973 3.00024 
+L 89.609615 3.00024 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 126.765989 362.680862 
+L 126.765989 3.00024 
+" clip-path="url(#pa24b3f3624)" style="fill: none; stroke: #dce5e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="ma335b15138" d="M 0 0 
+L 0 3 
+" style="stroke: #172936; stroke-width: 0.7"/>
+      </defs>
+      <g>
+       <use xlink:href="#ma335b15138" x="126.765989" y="362.680862" style="fill: #172936; stroke: #172936; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="rq4_component_paths:text:4">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172936" x="126.765989" y="374.499222" transform="rotate(-0 126.765989 374.499222)">−1000</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 201.078737 362.680862 
+L 201.078737 3.00024 
+" clip-path="url(#pa24b3f3624)" style="fill: none; stroke: #dce5e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#ma335b15138" x="201.078737" y="362.680862" style="fill: #172936; stroke: #172936; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="rq4_component_paths:text:6">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172936" x="201.078737" y="374.499222" transform="rotate(-0 201.078737 374.499222)">0</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 275.391486 362.680862 
+L 275.391486 3.00024 
+" clip-path="url(#pa24b3f3624)" style="fill: none; stroke: #dce5e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#ma335b15138" x="275.391486" y="362.680862" style="fill: #172936; stroke: #172936; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="rq4_component_paths:text:8">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172936" x="275.391486" y="374.499222" transform="rotate(-0 275.391486 374.499222)">1000</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 349.704234 362.680862 
+L 349.704234 3.00024 
+" clip-path="url(#pa24b3f3624)" style="fill: none; stroke: #dce5e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#ma335b15138" x="349.704234" y="362.680862" style="fill: #172936; stroke: #172936; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="rq4_component_paths:text:10">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172936" x="349.704234" y="374.499222" transform="rotate(-0 349.704234 374.499222)">2000</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 424.016982 362.680862 
+L 424.016982 3.00024 
+" clip-path="url(#pa24b3f3624)" style="fill: none; stroke: #dce5e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#ma335b15138" x="424.016982" y="362.680862" style="fill: #172936; stroke: #172936; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="rq4_component_paths:text:12">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172936" x="424.016982" y="374.499222" transform="rotate(-0 424.016982 374.499222)">3000</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 498.32973 362.680862 
+L 498.32973 3.00024 
+" clip-path="url(#pa24b3f3624)" style="fill: none; stroke: #dce5e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#ma335b15138" x="498.32973" y="362.680862" style="fill: #172936; stroke: #172936; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="rq4_component_paths:text:14">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172936" x="498.32973" y="374.499222" transform="rotate(-0 498.32973 374.499222)">4000</text>
+     </g>
+    </g>
+    <g id="rq4_component_paths:text:0">
+     <text style="font-size: 8px; font-family: 'AR PL SungtiL GB'; text-anchor: middle; fill: #172936" x="293.969673" y="387.212112" transform="rotate(-0 293.969673 387.212112)">各组成项变化差的条件调整日期区块估计（MW）</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_13"/>
+     <g id="rq4_component_paths:text:18">
+      <text style="font-size: 7px; font-family: 'AR PL SungtiL GB'; text-anchor: end; fill: #172936" x="86.109615" y="338.972307" transform="rotate(-0 86.109615 338.972307)">4 小时 · 太阳能变化</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_14"/>
+     <g id="rq4_component_paths:text:20">
+      <text style="font-size: 7px; font-family: 'AR PL SungtiL GB'; text-anchor: end; fill: #172936" x="86.109615" y="300.708411" transform="rotate(-0 86.109615 300.708411)">4 小时 · 风电变化</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_15"/>
+     <g id="rq4_component_paths:text:22">
+      <text style="font-size: 7px; font-family: 'AR PL SungtiL GB'; text-anchor: end; fill: #172936" x="86.109615" y="262.444515" transform="rotate(-0 86.109615 262.444515)">4 小时 · 需求变化</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_16"/>
+     <g id="rq4_component_paths:text:24">
+      <text style="font-size: 7px; font-family: 'AR PL SungtiL GB'; text-anchor: end; fill: #172936" x="86.109615" y="224.180619" transform="rotate(-0 86.109615 224.180619)">3 小时 · 太阳能变化</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_17"/>
+     <g id="rq4_component_paths:text:26">
+      <text style="font-size: 7px; font-family: 'AR PL SungtiL GB'; text-anchor: end; fill: #172936" x="86.109615" y="185.916723" transform="rotate(-0 86.109615 185.916723)">3 小时 · 风电变化</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_18"/>
+     <g id="rq4_component_paths:text:28">
+      <text style="font-size: 7px; font-family: 'AR PL SungtiL GB'; text-anchor: end; fill: #172936" x="86.109615" y="147.652827" transform="rotate(-0 86.109615 147.652827)">3 小时 · 需求变化</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_19"/>
+     <g id="rq4_component_paths:text:30">
+      <text style="font-size: 7px; font-family: 'AR PL SungtiL GB'; text-anchor: end; fill: #172936" x="86.109615" y="109.388931" transform="rotate(-0 86.109615 109.388931)">1 小时 · 太阳能变化</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_20"/>
+     <g id="rq4_component_paths:text:32">
+      <text style="font-size: 7px; font-family: 'AR PL SungtiL GB'; text-anchor: end; fill: #172936" x="86.109615" y="71.125035" transform="rotate(-0 86.109615 71.125035)">1 小时 · 风电变化</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_21"/>
+     <g id="rq4_component_paths:text:34">
+      <text style="font-size: 7px; font-family: 'AR PL SungtiL GB'; text-anchor: end; fill: #172936" x="86.109615" y="32.861139" transform="rotate(-0 86.109615 32.861139)">1 小时 · 需求变化</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_22">
+    <path d="M 201.078737 362.680862 
+L 201.078737 3.00024 
+" clip-path="url(#pa24b3f3624)" style="fill: none; stroke: #172936; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 89.609615 362.680862 
+L 89.609615 3.00024 
+" style="fill: none; stroke: #657782; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 89.609615 362.680862 
+L 498.32973 362.680862 
+" style="fill: none; stroke: #657782; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="rq4_component_paths:long_solar:bar0">
+    <path d="M 209.462831 335.896135 
+L 473.005419 335.896135 
+" clip-path="url(#pa24b3f3624)" style="fill: none; stroke: #d27b2c; stroke-width: 1.4"/>
+   </g>
+   <g id="rq4_component_paths:long_solar:cap0">
+    <defs>
+     <path id="m99fbe85977" d="M 0 3.2 
+L 0 -3.2 
+" style="stroke: #d27b2c; stroke-width: 1.1"/>
+    </defs>
+    <g clip-path="url(#pa24b3f3624)">
+     <use xlink:href="#m99fbe85977" x="209.462831" y="335.896135" style="fill: #1f77b4; stroke: #d27b2c; stroke-width: 1.1"/>
+    </g>
+   </g>
+   <g id="rq4_component_paths:long_solar:cap1">
+    <g clip-path="url(#pa24b3f3624)">
+     <use xlink:href="#m99fbe85977" x="473.005419" y="335.896135" style="fill: #1f77b4; stroke: #d27b2c; stroke-width: 1.1"/>
+    </g>
+   </g>
+   <g id="rq4_component_paths:long_wind:bar0">
+    <path d="M 128.747356 297.632239 
+L 302.183138 297.632239 
+" clip-path="url(#pa24b3f3624)" style="fill: none; stroke: #76519a; stroke-width: 1.4"/>
+   </g>
+   <g id="rq4_component_paths:long_wind:cap0">
+    <defs>
+     <path id="m8bcb86d188" d="M 0 3.2 
+L 0 -3.2 
+" style="stroke: #76519a; stroke-width: 1.1"/>
+    </defs>
+    <g clip-path="url(#pa24b3f3624)">
+     <use xlink:href="#m8bcb86d188" x="128.747356" y="297.632239" style="fill: #ff7f0e; stroke: #76519a; stroke-width: 1.1"/>
+    </g>
+   </g>
+   <g id="rq4_component_paths:long_wind:cap1">
+    <g clip-path="url(#pa24b3f3624)">
+     <use xlink:href="#m8bcb86d188" x="302.183138" y="297.632239" style="fill: #ff7f0e; stroke: #76519a; stroke-width: 1.1"/>
+    </g>
+   </g>
+   <g id="rq4_component_paths:long_demand:bar0">
+    <path d="M 114.562447 259.368343 
+L 219.227907 259.368343 
+" clip-path="url(#pa24b3f3624)" style="fill: none; stroke: #345995; stroke-width: 1.4"/>
+   </g>
+   <g id="rq4_component_paths:long_demand:cap0">
+    <defs>
+     <path id="m34e5936fe9" d="M 0 3.2 
+L 0 -3.2 
+" style="stroke: #345995; stroke-width: 1.1"/>
+    </defs>
+    <g clip-path="url(#pa24b3f3624)">
+     <use xlink:href="#m34e5936fe9" x="114.562447" y="259.368343" style="fill: #2ca02c; stroke: #345995; stroke-width: 1.1"/>
+    </g>
+   </g>
+   <g id="rq4_component_paths:long_demand:cap1">
+    <g clip-path="url(#pa24b3f3624)">
+     <use xlink:href="#m34e5936fe9" x="219.227907" y="259.368343" style="fill: #2ca02c; stroke: #345995; stroke-width: 1.1"/>
+    </g>
+   </g>
+   <g id="rq4_component_paths:main_solar:bar0">
+    <path d="M 209.21027 221.104447 
+L 473.344869 221.104447 
+" clip-path="url(#pa24b3f3624)" style="fill: none; stroke: #d27b2c; stroke-width: 1.4"/>
+   </g>
+   <g id="rq4_component_paths:main_solar:cap0">
+    <defs>
+     <path id="m6d09ff7a16" d="M 0 3.2 
+L 0 -3.2 
+" style="stroke: #d27b2c; stroke-width: 1.1"/>
+    </defs>
+    <g clip-path="url(#pa24b3f3624)">
+     <use xlink:href="#m6d09ff7a16" x="209.21027" y="221.104447" style="fill: #d62728; stroke: #d27b2c; stroke-width: 1.1"/>
+    </g>
+   </g>
+   <g id="rq4_component_paths:main_solar:cap1">
+    <g clip-path="url(#pa24b3f3624)">
+     <use xlink:href="#m6d09ff7a16" x="473.344869" y="221.104447" style="fill: #d62728; stroke: #d27b2c; stroke-width: 1.1"/>
+    </g>
+   </g>
+   <g id="rq4_component_paths:main_wind:bar0">
+    <path d="M 152.069783 182.840551 
+L 271.810251 182.840551 
+" clip-path="url(#pa24b3f3624)" style="fill: none; stroke: #76519a; stroke-width: 1.4"/>
+   </g>
+   <g id="rq4_component_paths:main_wind:cap0">
+    <defs>
+     <path id="ma51a21307b" d="M 0 3.2 
+L 0 -3.2 
+" style="stroke: #76519a; stroke-width: 1.1"/>
+    </defs>
+    <g clip-path="url(#pa24b3f3624)">
+     <use xlink:href="#ma51a21307b" x="152.069783" y="182.840551" style="fill: #9467bd; stroke: #76519a; stroke-width: 1.1"/>
+    </g>
+   </g>
+   <g id="rq4_component_paths:main_wind:cap1">
+    <g clip-path="url(#pa24b3f3624)">
+     <use xlink:href="#ma51a21307b" x="271.810251" y="182.840551" style="fill: #9467bd; stroke: #76519a; stroke-width: 1.1"/>
+    </g>
+   </g>
+   <g id="rq4_component_paths:main_demand:bar0">
+    <path d="M 137.255729 144.576655 
+L 219.689288 144.576655 
+" clip-path="url(#pa24b3f3624)" style="fill: none; stroke: #345995; stroke-width: 1.4"/>
+   </g>
+   <g id="rq4_component_paths:main_demand:cap0">
+    <defs>
+     <path id="m7967c3c844" d="M 0 3.2 
+L 0 -3.2 
+" style="stroke: #345995; stroke-width: 1.1"/>
+    </defs>
+    <g clip-path="url(#pa24b3f3624)">
+     <use xlink:href="#m7967c3c844" x="137.255729" y="144.576655" style="fill: #8c564b; stroke: #345995; stroke-width: 1.1"/>
+    </g>
+   </g>
+   <g id="rq4_component_paths:main_demand:cap1">
+    <g clip-path="url(#pa24b3f3624)">
+     <use xlink:href="#m7967c3c844" x="219.689288" y="144.576655" style="fill: #8c564b; stroke: #345995; stroke-width: 1.1"/>
+    </g>
+   </g>
+   <g id="rq4_component_paths:short_solar:bar0">
+    <path d="M 231.308054 106.312759 
+L 333.865582 106.312759 
+" clip-path="url(#pa24b3f3624)" style="fill: none; stroke: #d27b2c; stroke-width: 1.4"/>
+   </g>
+   <g id="rq4_component_paths:short_solar:cap0">
+    <defs>
+     <path id="m2ceebb5a45" d="M 0 3.2 
+L 0 -3.2 
+" style="stroke: #d27b2c; stroke-width: 1.1"/>
+    </defs>
+    <g clip-path="url(#pa24b3f3624)">
+     <use xlink:href="#m2ceebb5a45" x="231.308054" y="106.312759" style="fill: #e377c2; stroke: #d27b2c; stroke-width: 1.1"/>
+    </g>
+   </g>
+   <g id="rq4_component_paths:short_solar:cap1">
+    <g clip-path="url(#pa24b3f3624)">
+     <use xlink:href="#m2ceebb5a45" x="333.865582" y="106.312759" style="fill: #e377c2; stroke: #d27b2c; stroke-width: 1.1"/>
+    </g>
+   </g>
+   <g id="rq4_component_paths:short_wind:bar0">
+    <path d="M 184.222338 68.048863 
+L 221.139492 68.048863 
+" clip-path="url(#pa24b3f3624)" style="fill: none; stroke: #76519a; stroke-width: 1.4"/>
+   </g>
+   <g id="rq4_component_paths:short_wind:cap0">
+    <defs>
+     <path id="mc9927e737b" d="M 0 3.2 
+L 0 -3.2 
+" style="stroke: #76519a; stroke-width: 1.1"/>
+    </defs>
+    <g clip-path="url(#pa24b3f3624)">
+     <use xlink:href="#mc9927e737b" x="184.222338" y="68.048863" style="fill: #7f7f7f; stroke: #76519a; stroke-width: 1.1"/>
+    </g>
+   </g>
+   <g id="rq4_component_paths:short_wind:cap1">
+    <g clip-path="url(#pa24b3f3624)">
+     <use xlink:href="#mc9927e737b" x="221.139492" y="68.048863" style="fill: #7f7f7f; stroke: #76519a; stroke-width: 1.1"/>
+    </g>
+   </g>
+   <g id="rq4_component_paths:short_demand:bar0">
+    <path d="M 173.985369 29.784967 
+L 215.086306 29.784967 
+" clip-path="url(#pa24b3f3624)" style="fill: none; stroke: #345995; stroke-width: 1.4"/>
+   </g>
+   <g id="rq4_component_paths:short_demand:cap0">
+    <defs>
+     <path id="m0bacb6c8c9" d="M 0 3.2 
+L 0 -3.2 
+" style="stroke: #345995; stroke-width: 1.1"/>
+    </defs>
+    <g clip-path="url(#pa24b3f3624)">
+     <use xlink:href="#m0bacb6c8c9" x="173.985369" y="29.784967" style="fill: #bcbd22; stroke: #345995; stroke-width: 1.1"/>
+    </g>
+   </g>
+   <g id="rq4_component_paths:short_demand:cap1">
+    <g clip-path="url(#pa24b3f3624)">
+     <use xlink:href="#m0bacb6c8c9" x="215.086306" y="29.784967" style="fill: #bcbd22; stroke: #345995; stroke-width: 1.1"/>
+    </g>
+   </g>
+   <g id="rq4_component_paths:long_solar">
+    <defs>
+     <path id="maff7f40297" d="M 0 2.6 
+C 0.689528 2.6 1.350908 2.326048 1.838478 1.838478 
+C 2.326048 1.350908 2.6 0.689528 2.6 0 
+C 2.6 -0.689528 2.326048 -1.350908 1.838478 -1.838478 
+C 1.350908 -2.326048 0.689528 -2.6 0 -2.6 
+C -0.689528 -2.6 -1.350908 -2.326048 -1.838478 -1.838478 
+C -2.326048 -1.350908 -2.6 -0.689528 -2.6 0 
+C -2.6 0.689528 -2.326048 1.350908 -1.838478 1.838478 
+C -1.350908 2.326048 -0.689528 2.6 0 2.6 
+z
+" style="stroke: #d27b2c; stroke-width: 1.1"/>
+    </defs>
+    <g clip-path="url(#pa24b3f3624)">
+     <use xlink:href="#maff7f40297" x="353.770404" y="335.896135" style="fill: #d27b2c; stroke: #d27b2c; stroke-width: 1.1"/>
+    </g>
+   </g>
+   <g id="rq4_component_paths:long_wind">
+    <defs>
+     <path id="mc3ad937cb1" d="M 0 2.6 
+C 0.689528 2.6 1.350908 2.326048 1.838478 1.838478 
+C 2.326048 1.350908 2.6 0.689528 2.6 0 
+C 2.6 -0.689528 2.326048 -1.350908 1.838478 -1.838478 
+C 1.350908 -2.326048 0.689528 -2.6 0 -2.6 
+C -0.689528 -2.6 -1.350908 -2.326048 -1.838478 -1.838478 
+C -2.326048 -1.350908 -2.6 -0.689528 -2.6 0 
+C -2.6 0.689528 -2.326048 1.350908 -1.838478 1.838478 
+C -1.350908 2.326048 -0.689528 2.6 0 2.6 
+z
+" style="stroke: #76519a; stroke-width: 1.1"/>
+    </defs>
+    <g clip-path="url(#pa24b3f3624)">
+     <use xlink:href="#mc3ad937cb1" x="207.757531" y="297.632239" style="fill: #76519a; stroke: #76519a; stroke-width: 1.1"/>
+    </g>
+   </g>
+   <g id="rq4_component_paths:long_demand">
+    <defs>
+     <path id="mc6c95d71ed" d="M 0 2.6 
+C 0.689528 2.6 1.350908 2.326048 1.838478 1.838478 
+C 2.326048 1.350908 2.6 0.689528 2.6 0 
+C 2.6 -0.689528 2.326048 -1.350908 1.838478 -1.838478 
+C 1.350908 -2.326048 0.689528 -2.6 0 -2.6 
+C -0.689528 -2.6 -1.350908 -2.326048 -1.838478 -1.838478 
+C -2.326048 -1.350908 -2.6 -0.689528 -2.6 0 
+C -2.6 0.689528 -2.326048 1.350908 -1.838478 1.838478 
+C -1.350908 2.326048 -0.689528 2.6 0 2.6 
+z
+" style="stroke: #345995; stroke-width: 1.1"/>
+    </defs>
+    <g clip-path="url(#pa24b3f3624)">
+     <use xlink:href="#mc6c95d71ed" x="166.335737" y="259.368343" style="fill: #345995; stroke: #345995; stroke-width: 1.1"/>
+    </g>
+   </g>
+   <g id="rq4_component_paths:main_solar">
+    <g clip-path="url(#pa24b3f3624)">
+     <use xlink:href="#maff7f40297" x="355.017116" y="221.104447" style="fill: #d27b2c; stroke: #d27b2c; stroke-width: 1.1"/>
+    </g>
+   </g>
+   <g id="rq4_component_paths:main_wind">
+    <g clip-path="url(#pa24b3f3624)">
+     <use xlink:href="#mc3ad937cb1" x="209.113089" y="182.840551" style="fill: #76519a; stroke: #76519a; stroke-width: 1.1"/>
+    </g>
+   </g>
+   <g id="rq4_component_paths:main_demand">
+    <g clip-path="url(#pa24b3f3624)">
+     <use xlink:href="#mc6c95d71ed" x="177.310322" y="144.576655" style="fill: #345995; stroke: #345995; stroke-width: 1.1"/>
+    </g>
+   </g>
+   <g id="rq4_component_paths:short_solar">
+    <g clip-path="url(#pa24b3f3624)">
+     <use xlink:href="#maff7f40297" x="284.992052" y="106.312759" style="fill: #d27b2c; stroke: #d27b2c; stroke-width: 1.1"/>
+    </g>
+   </g>
+   <g id="rq4_component_paths:short_wind">
+    <g clip-path="url(#pa24b3f3624)">
+     <use xlink:href="#mc3ad937cb1" x="201.634036" y="68.048863" style="fill: #76519a; stroke: #76519a; stroke-width: 1.1"/>
+    </g>
+   </g>
+   <g id="rq4_component_paths:short_demand">
+    <g clip-path="url(#pa24b3f3624)">
+     <use xlink:href="#mc6c95d71ed" x="193.99791" y="29.784967" style="fill: #345995; stroke: #345995; stroke-width: 1.1"/>
+    </g>
+   </g>
+   <g id="legend_1">
+    <g id="line2d_23">
+     <defs>
+      <path id="ma66d3a68cc" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #d27b2c"/>
+     </defs>
+     <g>
+      <use xlink:href="#ma66d3a68cc" x="419.157387" y="12.50024" style="fill: #d27b2c; stroke: #d27b2c"/>
+     </g>
+    </g>
+    <g id="rq4_component_paths:text:40">
+     <text style="font-size: 7px; font-family: 'AR PL SungtiL GB'; text-anchor: start; fill: #172936" x="434.657387" y="16.00024" transform="rotate(-0 434.657387 16.00024)">太阳能变化</text>
+    </g>
+    <g id="line2d_24">
+     <defs>
+      <path id="md83bdf2431" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #345995"/>
+     </defs>
+     <g>
+      <use xlink:href="#md83bdf2431" x="419.157387" y="26.181881" style="fill: #345995; stroke: #345995"/>
+     </g>
+    </g>
+    <g id="rq4_component_paths:text:41">
+     <text style="font-size: 7px; font-family: 'AR PL SungtiL GB'; text-anchor: start; fill: #172936" x="434.657387" y="29.681881" transform="rotate(-0 434.657387 29.681881)">需求变化</text>
+    </g>
+    <g id="line2d_25">
+     <defs>
+      <path id="m6ef6a2d808" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #76519a"/>
+     </defs>
+     <g>
+      <use xlink:href="#m6ef6a2d808" x="419.157387" y="39.863521" style="fill: #76519a; stroke: #76519a"/>
+     </g>
+    </g>
+    <g id="rq4_component_paths:text:42">
+     <text style="font-size: 7px; font-family: 'AR PL SungtiL GB'; text-anchor: start; fill: #172936" x="434.657387" y="43.363521" transform="rotate(-0 434.657387 43.363521)">风电变化</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pa24b3f3624">
+   <rect x="89.609615" y="3.00024" width="408.720115" height="359.680622"/>
+  </clipPath>
+ </defs>
+</svg>

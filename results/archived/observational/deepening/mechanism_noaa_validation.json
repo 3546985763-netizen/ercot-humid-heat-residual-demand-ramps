@@ -1,0 +1,25 @@
+{
+  "source": "NOAA Global Hourly remeasurement aggregated by UTC hour",
+  "overlap_rows": 54671,
+  "wb_cut_noaa_c": 24.17486536209508,
+  "n_rows": 2998,
+  "n_event": 25,
+  "hc3": {
+    "coefficient": 2451.991434872492,
+    "se_hc3": 947.4383468459766,
+    "ci_low": 595.0463974822098,
+    "ci_high": 4308.936472262774,
+    "p_two_sided": 0.009652877113727209,
+    "n": 2998
+  },
+  "cell_date_block": {
+    "n_boot": 3000,
+    "requested_n_boot": 3000,
+    "estimate": 2425.670817820981,
+    "ci_low": -219.12794892105677,
+    "ci_high": 4789.744663694642,
+    "p_two_sided": 0.07533333333333334,
+    "pass": false
+  },
+  "interpretation": "independent weather remeasurement of the F3 exposure; solar and load remain the same EIA series, so this is not a fully independent outcome replication"
+}

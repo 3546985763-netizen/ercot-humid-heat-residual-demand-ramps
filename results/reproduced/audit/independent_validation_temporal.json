@@ -1,0 +1,234 @@
+{
+  "panel": "/home/sys4/extreme_weather_power_system_codex56_20261129_234715/repo/results/reproduced/prepared/study_panel.csv",
+  "predictions": "/home/sys4/extreme_weather_power_system_codex56_20261129_234715/repo/results/archived/method/method_predictions.csv",
+  "split_rule": "sorted panel dates; train < 60th-percentile date, validation 60th--80th, test >= 80th",
+  "test_start_date": "2024-05-29",
+  "test_end_date": "2025-08-27",
+  "n_test_dates": 456,
+  "n_recomputed_targets": 54598,
+  "metrics": [
+    {
+      "model": "ExtraTrees",
+      "n": 10759,
+      "MAE": 2120.9245193402126,
+      "RMSE": 3036.3778188441975,
+      "R2": 0.8144332185470781,
+      "compound_n": 3,
+      "compound_MAE": 1746.7292592592596
+    },
+    {
+      "model": "HistGradientBoosting",
+      "n": 10759,
+      "MAE": 1882.1654551156325,
+      "RMSE": 2672.4268665238187,
+      "R2": 0.8562525089883548,
+      "compound_n": 3,
+      "compound_MAE": 905.6745918912578
+    },
+    {
+      "model": "KNN",
+      "n": 10759,
+      "MAE": 2800.7254074266075,
+      "RMSE": 3792.460163318363,
+      "R2": 0.7105119305667824,
+      "compound_n": 3,
+      "compound_MAE": 7631.430861660996
+    },
+    {
+      "model": "RandomForest",
+      "n": 10759,
+      "MAE": 2160.534249708595,
+      "RMSE": 3091.7520195222464,
+      "R2": 0.8076031660247399,
+      "compound_n": 3,
+      "compound_MAE": 1252.4257577865321
+    },
+    {
+      "model": "Ridge",
+      "n": 10759,
+      "MAE": 1556.2337319845358,
+      "RMSE": 2264.310202789167,
+      "R2": 0.8968045707725295,
+      "compound_n": 3,
+      "compound_MAE": 1572.7477188230898
+    },
+    {
+      "model": "SeasonalNaive",
+      "n": 10759,
+      "MAE": 4005.4782972395205,
+      "RMSE": 5387.2415135993415,
+      "R2": 0.41585386673410474,
+      "compound_n": 3,
+      "compound_MAE": 3542.3333333333335
+    },
+    {
+      "model": "WSGRS",
+      "n": 10759,
+      "MAE": 1274.505102557957,
+      "RMSE": 1886.5200354560402,
+      "R2": 0.9283672772938671,
+      "compound_n": 3,
+      "compound_MAE": 1369.9078611129958
+    },
+    {
+      "model": "WSGRS_hard_gate",
+      "n": 10759,
+      "MAE": 1275.179971129163,
+      "RMSE": 1887.8506305348035,
+      "R2": 0.9282661940719829,
+      "compound_n": 3,
+      "compound_MAE": 1361.313086273642
+    },
+    {
+      "model": "WSGRS_no_gate",
+      "n": 10759,
+      "MAE": 1275.1932061907498,
+      "RMSE": 1887.8666303326677,
+      "R2": 0.9282649781587746,
+      "compound_n": 3,
+      "compound_MAE": 1408.7784288106811
+    },
+    {
+      "model": "WSGRS_no_interaction",
+      "n": 10759,
+      "MAE": 1275.0360169791195,
+      "RMSE": 1887.456343944292,
+      "R2": 0.9282961548365858,
+      "compound_n": 3,
+      "compound_MAE": 1194.886211252476
+    },
+    {
+      "model": "WSGRS_no_lag",
+      "n": 10759,
+      "MAE": 4302.720125208868,
+      "RMSE": 5564.804637168579,
+      "R2": 0.37671243961008094,
+      "compound_n": 3,
+      "compound_MAE": 2970.7854519511543
+    },
+    {
+      "model": "WSGRS_no_residual",
+      "n": 10759,
+      "MAE": 1562.7237021694682,
+      "RMSE": 2267.9874344242958,
+      "R2": 0.8964691205958831,
+      "compound_n": 3,
+      "compound_MAE": 1557.2730825965134
+    }
+  ],
+  "paired_block_bootstrap": [
+    {
+      "comparison": "WSGRS minus ExtraTrees absolute error",
+      "n_rows": 10759,
+      "n_dates": 456,
+      "estimate": 846.6916345916227,
+      "ci_low": 815.6467143941904,
+      "ci_high": 877.297235484839,
+      "p_two_sided": 0.0008326394671107411,
+      "pass": true
+    },
+    {
+      "comparison": "WSGRS minus HistGradientBoosting absolute error",
+      "n_rows": 10759,
+      "n_dates": 456,
+      "estimate": 607.1611593007576,
+      "ci_low": 578.8874329032894,
+      "ci_high": 635.0218397214365,
+      "p_two_sided": 0.0008326394671107411,
+      "pass": true
+    },
+    {
+      "comparison": "WSGRS minus KNN absolute error",
+      "n_rows": 10759,
+      "n_dates": 456,
+      "estimate": 1527.439265482039,
+      "ci_low": 1473.7305575506814,
+      "ci_high": 1578.198578267172,
+      "p_two_sided": 0.0008326394671107411,
+      "pass": true
+    },
+    {
+      "comparison": "WSGRS minus RandomForest absolute error",
+      "n_rows": 10759,
+      "n_dates": 456,
+      "estimate": 886.0294745550215,
+      "ci_low": 853.9442904680212,
+      "ci_high": 917.2493431222218,
+      "p_two_sided": 0.0008326394671107411,
+      "pass": true
+    },
+    {
+      "comparison": "WSGRS minus Ridge absolute error",
+      "n_rows": 10759,
+      "n_dates": 456,
+      "estimate": 283.17890896298724,
+      "ci_low": 265.14652726507313,
+      "ci_high": 300.57966385932036,
+      "p_two_sided": 0.0008326394671107411,
+      "pass": true
+    },
+    {
+      "comparison": "WSGRS minus SeasonalNaive absolute error",
+      "n_rows": 10759,
+      "n_dates": 456,
+      "estimate": 2744.3159551090916,
+      "ci_low": 2612.623511343065,
+      "ci_high": 2884.225666096533,
+      "p_two_sided": 0.0008326394671107411,
+      "pass": true
+    },
+    {
+      "comparison": "WSGRS minus WSGRS_hard_gate absolute error",
+      "n_rows": 10759,
+      "n_dates": 456,
+      "estimate": 0.6867320243774426,
+      "ci_low": 0.24569147397430524,
+      "ci_high": 1.12831000813172,
+      "p_two_sided": 0.0033305578684429643,
+      "pass": true
+    },
+    {
+      "comparison": "WSGRS minus WSGRS_no_gate absolute error",
+      "n_rows": 10759,
+      "n_dates": 456,
+      "estimate": 0.6955527669561523,
+      "ci_low": 0.26353892086607505,
+      "ci_high": 1.144055931654844,
+      "p_two_sided": 0.002497918401332223,
+      "pass": true
+    },
+    {
+      "comparison": "WSGRS minus WSGRS_no_interaction absolute error",
+      "n_rows": 10759,
+      "n_dates": 456,
+      "estimate": 0.5346042489497018,
+      "ci_low": -1.2712196743889055,
+      "ci_high": 2.404730813022821,
+      "p_two_sided": 0.5545378850957535,
+      "pass": false
+    },
+    {
+      "comparison": "WSGRS minus WSGRS_no_lag absolute error",
+      "n_rows": 10759,
+      "n_dates": 456,
+      "estimate": 3025.0420192867928,
+      "ci_low": 2899.6196294829647,
+      "ci_high": 3147.64346059732,
+      "p_two_sided": 0.0008326394671107411,
+      "pass": true
+    },
+    {
+      "comparison": "WSGRS minus WSGRS_no_residual absolute error",
+      "n_rows": 10759,
+      "n_dates": 456,
+      "estimate": 289.6129806359538,
+      "ci_low": 271.29736306250925,
+      "ci_high": 307.0578732039681,
+      "p_two_sided": 0.0008326394671107411,
+      "pass": true
+    }
+  ],
+  "pass_rule": "WSGRS test MAE and RMSE are lower than all six comparators; paired date-block 95% CI for MAE improvement is positive for at least four comparisons",
+  "pass": true,
+  "caveat": "This validates out-of-time predictive discrimination; it is not a causal significance test for the compound-weather effect."
+}

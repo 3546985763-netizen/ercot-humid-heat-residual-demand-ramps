@@ -1,0 +1,34 @@
+{
+  "source": "EIA-930 + EIA fuel-type API + Open-Meteo ERA5",
+  "start_requested": "2019-06-01 00:00:00+00:00",
+  "end_requested": "2025-08-27 23:00:00+00:00",
+  "start_actual": "2019-06-01 00:00:00+00:00",
+  "end_actual": "2025-08-27 23:00:00+00:00",
+  "rows_before_complete_case": 54720,
+  "rows_complete": 54689,
+  "zones": [
+    "COAS",
+    "EAST",
+    "FWES",
+    "NRTH",
+    "NCEN",
+    "SCEN",
+    "SOUT",
+    "WEST"
+  ],
+  "required_fields": [
+    "demand_mw",
+    "wind_mw",
+    "solar_mw",
+    "wetbulb_c",
+    "zone_COAS_demand_mw",
+    "zone_EAST_demand_mw",
+    "zone_FWES_demand_mw",
+    "zone_NRTH_demand_mw",
+    "zone_NCEN_demand_mw",
+    "zone_SCEN_demand_mw",
+    "zone_SOUT_demand_mw",
+    "zone_WEST_demand_mw"
+  ],
+  "subregion_2019_note": "2019-01 through 2019-05 subregion demand is missing in the official file; complete-case panel begins 2019-06."
+}

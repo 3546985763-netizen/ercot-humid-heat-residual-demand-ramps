@@ -1,0 +1,2 @@
+row_id,raw_difference,hc3_estimate,hc3_low,hc3_high,block_estimate,block_low,block_high,event_mean,control_mean
+stress,1534.705,2520.330,1250.698,3789.963,2520.330,694.324,4061.856,5052.303,3517.598

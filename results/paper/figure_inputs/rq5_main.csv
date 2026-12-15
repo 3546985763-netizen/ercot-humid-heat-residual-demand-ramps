@@ -1,0 +1,4 @@
+row_id,wind_summary,hc3_estimate,hc3_low,hc3_high,cluster_low,cluster_high,hc3_p,cluster_p
+median,Median wind speed,-350.353,-505.949,-194.757,-637.292,-63.414,<0.001,0.0167
+mean,Mean wind speed,-231.732,-394.969,-68.495,-538.619,75.155,0.0054,0.1389
+low_quantile,Lower-quantile wind speed,-273.820,-432.036,-115.605,-569.203,21.563,<0.001,0.0692

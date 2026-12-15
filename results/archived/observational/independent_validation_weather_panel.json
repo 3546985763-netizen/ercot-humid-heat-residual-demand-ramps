@@ -1,0 +1,241 @@
+{
+  "source": {
+    "noaa_panel": "/home/sys4/extreme_weather_power_system_codex56_20261129_234715/data/processed/noaa_representative_stations.csv",
+    "era5_panel": "/home/sys4/extreme_weather_power_system_codex56_20261129_234715/data/processed/openmeteo_weather.csv",
+    "noaa_endpoint": "https://www.ncei.noaa.gov/access/services/data/v1",
+    "era5_endpoint": "https://archive-api.open-meteo.com/v1/archive",
+    "comparison": "median NOAA reports by UTC clock hour vs Open-Meteo ERA5 at same station coordinates",
+    "caveat": "ERA5 assimilates observations; this is alternative-measurement validation, not fully independent causal evidence"
+  },
+  "retrieved_at_utc": "2026-11-29T18:40:34.874366+00:00",
+  "n_noaa_hour_zone": 465930,
+  "n_era_hour_zone": 437760,
+  "n_overlap_hour_zone": 436943,
+  "aggregate": {
+    "temperature_c": {
+      "n": 436768,
+      "mae": 1.555575614513884,
+      "pearson_r": 0.9755172400182988
+    },
+    "dewpoint_c": {
+      "n": 436689,
+      "mae": 1.3528384044480168,
+      "pearson_r": 0.9823880844200322
+    },
+    "wind_speed_ms": {
+      "n": 436124,
+      "mae": 1.324138547752474,
+      "pearson_r": 0.7244761104397017
+    },
+    "wetbulb_c": {
+      "n": 436674,
+      "mae": 0.9171298342042009,
+      "pearson_r": 0.9874484169711698
+    },
+    "wetbulb_p90_jaccard": 0.6138993293536739
+  },
+  "by_zone": [
+    {
+      "zone": "COAS",
+      "n_overlap_hours": 54700,
+      "temperature_c": {
+        "n": 54700,
+        "mae": 1.4237851919561244,
+        "pearson_r": 0.9790562993352893
+      },
+      "dewpoint_c": {
+        "n": 54700,
+        "mae": 1.1663034734917734,
+        "pearson_r": 0.9815122347589059
+      },
+      "wind_speed_ms": {
+        "n": 54700,
+        "mae": 1.2447312614259598,
+        "pearson_r": 0.7091789520165388
+      },
+      "wetbulb_c": {
+        "n": 54700,
+        "mae": 0.7557859000547124,
+        "pearson_r": 0.9896297988829608
+      },
+      "wetbulb_p90_jaccard": 0.47715325515568136
+    },
+    {
+      "zone": "EAST",
+      "n_overlap_hours": 54567,
+      "temperature_c": {
+        "n": 54524,
+        "mae": 1.361514195583596,
+        "pearson_r": 0.9821307537755418
+      },
+      "dewpoint_c": {
+        "n": 54487,
+        "mae": 1.3577688255914255,
+        "pearson_r": 0.9785696443140254
+      },
+      "wind_speed_ms": {
+        "n": 54289,
+        "mae": 1.0775092560187147,
+        "pearson_r": 0.7440362421642072
+      },
+      "wetbulb_c": {
+        "n": 54486,
+        "mae": 0.8307190923970635,
+        "pearson_r": 0.9908537406167364
+      },
+      "wetbulb_p90_jaccard": 0.5658045977011494
+    },
+    {
+      "zone": "FWES",
+      "n_overlap_hours": 54698,
+      "temperature_c": {
+        "n": 54698,
+        "mae": 1.7861649420454129,
+        "pearson_r": 0.9777948406220924
+      },
+      "dewpoint_c": {
+        "n": 54677,
+        "mae": 1.6793258591363827,
+        "pearson_r": 0.9677677775613318
+      },
+      "wind_speed_ms": {
+        "n": 54674,
+        "mae": 1.5915660094377584,
+        "pearson_r": 0.6534605928968712
+      },
+      "wetbulb_c": {
+        "n": 54677,
+        "mae": 0.9499935418955924,
+        "pearson_r": 0.9850708456511277
+      },
+      "wetbulb_p90_jaccard": 0.6270406648857227
+    },
+    {
+      "zone": "NCEN",
+      "n_overlap_hours": 54385,
+      "temperature_c": {
+        "n": 54332,
+        "mae": 1.6413347566811456,
+        "pearson_r": 0.9771588890859666
+      },
+      "dewpoint_c": {
+        "n": 54330,
+        "mae": 1.3652291551628932,
+        "pearson_r": 0.9797992148508717
+      },
+      "wind_speed_ms": {
+        "n": 54267,
+        "mae": 1.202552195625334,
+        "pearson_r": 0.7636567243012813
+      },
+      "wetbulb_c": {
+        "n": 54326,
+        "mae": 1.059565743464354,
+        "pearson_r": 0.9849743679828357
+      },
+      "wetbulb_p90_jaccard": 0.5396466431095407
+    },
+    {
+      "zone": "NRTH",
+      "n_overlap_hours": 54689,
+      "temperature_c": {
+        "n": 54687,
+        "mae": 1.2011730392963593,
+        "pearson_r": 0.9863378503727769
+      },
+      "dewpoint_c": {
+        "n": 54684,
+        "mae": 1.3549676322141762,
+        "pearson_r": 0.9810706095331045
+      },
+      "wind_speed_ms": {
+        "n": 54682,
+        "mae": 1.3381959328481035,
+        "pearson_r": 0.7824136609102079
+      },
+      "wetbulb_c": {
+        "n": 54684,
+        "mae": 0.7624279379521227,
+        "pearson_r": 0.9918246288421768
+      },
+      "wetbulb_p90_jaccard": 0.5697142857142857
+    },
+    {
+      "zone": "SCEN",
+      "n_overlap_hours": 54695,
+      "temperature_c": {
+        "n": 54692,
+        "mae": 1.7131143494478167,
+        "pearson_r": 0.9695956290274257
+      },
+      "dewpoint_c": {
+        "n": 54693,
+        "mae": 1.2467070740314117,
+        "pearson_r": 0.9807218374338763
+      },
+      "wind_speed_ms": {
+        "n": 54673,
+        "mae": 1.3186464982715418,
+        "pearson_r": 0.732273544788704
+      },
+      "wetbulb_c": {
+        "n": 54690,
+        "mae": 0.9538035159281524,
+        "pearson_r": 0.985764002365101
+      },
+      "wetbulb_p90_jaccard": 0.5286073123081216
+    },
+    {
+      "zone": "SOUT",
+      "n_overlap_hours": 54676,
+      "temperature_c": {
+        "n": 54673,
+        "mae": 1.4914308708137471,
+        "pearson_r": 0.9691017479883026
+      },
+      "dewpoint_c": {
+        "n": 54670,
+        "mae": 1.1298847631241997,
+        "pearson_r": 0.979032415669982
+      },
+      "wind_speed_ms": {
+        "n": 54675,
+        "mae": 1.3573940557841793,
+        "pearson_r": 0.8088950655879561
+      },
+      "wetbulb_c": {
+        "n": 54670,
+        "mae": 0.9834880688007582,
+        "pearson_r": 0.9818319580087176
+      },
+      "wetbulb_p90_jaccard": 0.47106109324758844
+    },
+    {
+      "zone": "WEST",
+      "n_overlap_hours": 54533,
+      "temperature_c": {
+        "n": 54462,
+        "mae": 1.8271372700231354,
+        "pearson_r": 0.9741528909628252
+      },
+      "dewpoint_c": {
+        "n": 54448,
+        "mae": 1.5234113282397883,
+        "pearson_r": 0.9712827428428893
+      },
+      "wind_speed_ms": {
+        "n": 54164,
+        "mae": 1.4611847352485046,
+        "pearson_r": 0.6844664758896649
+      },
+      "wetbulb_c": {
+        "n": 54441,
+        "mae": 1.0424959531208882,
+        "pearson_r": 0.983706212932493
+      },
+      "wetbulb_p90_jaccard": 0.6147589470570837
+    }
+  ],
+  "pass_rule": "aggregate wetbulb MAE <= 1.5 C, temperature Pearson r >= 0.90, P90 wetbulb Jaccard >= 0.60",
+  "pass": true
+}

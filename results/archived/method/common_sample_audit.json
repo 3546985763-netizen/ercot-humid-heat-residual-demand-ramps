@@ -1,0 +1,105 @@
+{
+  "predictions": "analysis/results/method_predictions.csv",
+  "n_common_timestamps": 10759,
+  "models": [
+    "ExtraTrees",
+    "HistGradientBoosting",
+    "KNN",
+    "RandomForest",
+    "Ridge",
+    "SeasonalNaive",
+    "WSGRS",
+    "WSGRS_hard_gate",
+    "WSGRS_no_gate",
+    "WSGRS_no_interaction",
+    "WSGRS_no_lag",
+    "WSGRS_no_residual"
+  ],
+  "metrics": [
+    {
+      "model": "ExtraTrees",
+      "n": 10759,
+      "MAE": 2120.9245193402126,
+      "RMSE": 3036.3778188441975,
+      "R2": 0.8144332185470781
+    },
+    {
+      "model": "HistGradientBoosting",
+      "n": 10759,
+      "MAE": 1882.1654551156323,
+      "RMSE": 2672.4268665238187,
+      "R2": 0.8562525089883548
+    },
+    {
+      "model": "KNN",
+      "n": 10759,
+      "MAE": 2800.7254074266075,
+      "RMSE": 3792.460163318363,
+      "R2": 0.7105119305667824
+    },
+    {
+      "model": "RandomForest",
+      "n": 10759,
+      "MAE": 2160.5342497085944,
+      "RMSE": 3091.7520195222464,
+      "R2": 0.80760316602474
+    },
+    {
+      "model": "Ridge",
+      "n": 10759,
+      "MAE": 1556.233731984536,
+      "RMSE": 2264.310202789167,
+      "R2": 0.8968045707725295
+    },
+    {
+      "model": "SeasonalNaive",
+      "n": 10759,
+      "MAE": 4005.4782972395205,
+      "RMSE": 5387.2415135993415,
+      "R2": 0.41585386673410485
+    },
+    {
+      "model": "WSGRS",
+      "n": 10759,
+      "MAE": 1274.505102557957,
+      "RMSE": 1886.5200354560402,
+      "R2": 0.9283672772938671
+    },
+    {
+      "model": "WSGRS_hard_gate",
+      "n": 10759,
+      "MAE": 1275.179971129163,
+      "RMSE": 1887.8506305348037,
+      "R2": 0.9282661940719829
+    },
+    {
+      "model": "WSGRS_no_gate",
+      "n": 10759,
+      "MAE": 1275.1932061907498,
+      "RMSE": 1887.866630332668,
+      "R2": 0.9282649781587746
+    },
+    {
+      "model": "WSGRS_no_interaction",
+      "n": 10759,
+      "MAE": 1275.0360169791197,
+      "RMSE": 1887.456343944292,
+      "R2": 0.9282961548365858
+    },
+    {
+      "model": "WSGRS_no_lag",
+      "n": 10759,
+      "MAE": 4302.720125208868,
+      "RMSE": 5564.804637168579,
+      "R2": 0.37671243961008105
+    },
+    {
+      "model": "WSGRS_no_residual",
+      "n": 10759,
+      "MAE": 1562.7237021694682,
+      "RMSE": 2267.9874344242958,
+      "R2": 0.8964691205958832
+    }
+  ],
+  "rule": "intersection of finite y/prediction timestamps across every model; no refitting"
+}

@@ -1,0 +1,4 @@
+oper_day,hour_ending,COAST,EAST,FAR_WEST,NORTH,NORTH_C,SOUTHERN,SOUTH_C,WEST,TOTAL,source_url
+2024-12-31,0100,10857.49,1368.56,7166.67,1460.02,11055.37,3310.98,6138.60,1195.21,42552.90,https://www.ercot.com/content/cdr/html/20241231_actual_loads_of_weather_zones.html
+2024-12-31,0200,10536.03,1351.39,7092.09,1450.21,10873.35,3353.72,6033.83,1092.77,41783.39,https://www.ercot.com/content/cdr/html/20241231_actual_loads_of_weather_zones.html
+2024-12-31,0300,10522.25,1384.87,7251.01,1428.57,10770.08,3248.24,5867.40,925.99,41398.41,https://www.ercot.com/content/cdr/html/20241231_actual_loads_of_weather_zones.html

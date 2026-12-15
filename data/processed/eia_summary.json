@@ -1,0 +1,45 @@
+{
+  "eia_erco_balance.csv": {
+    "rows": 58343,
+    "first_utc": "2019-01-01T07:00:00",
+    "last_utc": "2025-08-28T05:00:00",
+    "missing": {
+      "demand_mw": 0,
+      "solar_mw": 10152,
+      "wind_mw": 10152
+    },
+    "valid_residual_rows": 48191,
+    "source_rows": {
+      "EIA930_BALANCE_2019_Jan_Jun.csv": 4343,
+      "EIA930_BALANCE_2019_Jul_Dec.csv": 4417,
+      "EIA930_BALANCE_2020_Jan_Jun.csv": 4367,
+      "EIA930_BALANCE_2020_Jul_Dec.csv": 4417,
+      "EIA930_BALANCE_2021_Jan_Jun.csv": 4343,
+      "EIA930_BALANCE_2021_Jul_Dec.csv": 4417,
+      "EIA930_BALANCE_2022_Jan_Jun.csv": 4343,
+      "EIA930_BALANCE_2022_Jul_Dec.csv": 4417,
+      "EIA930_BALANCE_2023_Jan_Jun.csv": 4343,
+      "EIA930_BALANCE_2023_Jul_Dec.csv": 4417,
+      "EIA930_BALANCE_2024_Jan_Jun.csv": 4367,
+      "EIA930_BALANCE_2024_Jul_Dec.csv": 4417,
+      "EIA930_BALANCE_2025_Jan_Jun.csv": 4343,
+      "EIA930_BALANCE_2025_Jul_Dec.csv": 1392
+    }
+  },
+  "eia_erco_subregion.csv": {
+    "rows": 466744,
+    "first_utc": "2019-01-01T07:00:00",
+    "last_utc": "2025-08-28T05:00:00",
+    "zones": {
+      "COAS": 58343,
+      "EAST": 58343,
+      "FWES": 58343,
+      "NCEN": 58343,
+      "NRTH": 58343,
+      "SCEN": 58343,
+      "SOUT": 58343,
+      "WEST": 58343
+    },
+    "missing_demand": 28055
+  }
+}

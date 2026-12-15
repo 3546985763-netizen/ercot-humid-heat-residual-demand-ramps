@@ -1,0 +1,2 @@
+row_id,estimate,ci_low,ci_high,cluster_low,cluster_high,p_text
+noaa_median,-407.244,-545.727,-268.760,-614.103,-200.384,<0.001

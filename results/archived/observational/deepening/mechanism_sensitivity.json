@@ -1,0 +1,327 @@
+{
+  "definition": "P90/P20, month×hour + calendar-year FE sensitivity; primary panel unchanged",
+  "event_info": {
+    "wetbulb_quantile": 0.9,
+    "wind_quantile": 0.2,
+    "wetbulb_cut_c": 24.25162413239937,
+    "wind_cut_default_mw": 5038.0,
+    "weather_lag_hours": 0,
+    "threshold_rule": "training-period month x local-hour wind quantile; warm months 5-9, local hours 18-20"
+  },
+  "components": [
+    {
+      "horizon": 1,
+      "path": "delta_demand",
+      "hc3_year_fe": {
+        "n": 3009,
+        "n_dates": 1006,
+        "coef": -155.63729614243772,
+        "se": 113.23420560508296,
+        "ci_low": -377.57226094640384,
+        "ci_high": 66.2976686615284,
+        "p": 0.16929505708474002,
+        "covariance": "HC3"
+      },
+      "date_cluster_year_fe": {
+        "n": 3009,
+        "n_dates": 1006,
+        "coef": -155.63729614243772,
+        "se": 136.59728532308475,
+        "ci_low": -423.36305576162556,
+        "ci_high": 112.08846347675012,
+        "p": 0.25454139417395716,
+        "covariance": "date_cluster"
+      }
+    },
+    {
+      "horizon": 1,
+      "path": "delta_wind",
+      "hc3_year_fe": {
+        "n": 3009,
+        "n_dates": 1006,
+        "coef": 49.985617910436154,
+        "se": 117.99950571404362,
+        "ci_low": -181.28916348261765,
+        "ci_high": 281.26039930349,
+        "p": 0.6718512051168988,
+        "covariance": "HC3"
+      },
+      "date_cluster_year_fe": {
+        "n": 3009,
+        "n_dates": 1006,
+        "coef": 49.985617910436154,
+        "se": 125.07821479154374,
+        "ci_low": -195.16317833155463,
+        "ci_high": 295.1344141524269,
+        "p": 0.6894254587509426,
+        "covariance": "date_cluster"
+      }
+    },
+    {
+      "horizon": 1,
+      "path": "delta_solar",
+      "hc3_year_fe": {
+        "n": 3009,
+        "n_dates": 1006,
+        "coef": 97.39691758513645,
+        "se": 151.49920854560074,
+        "ci_low": -199.53607485056375,
+        "ci_high": 394.3299100208367,
+        "p": 0.5202972287644121,
+        "covariance": "HC3"
+      },
+      "date_cluster_year_fe": {
+        "n": 3009,
+        "n_dates": 1006,
+        "coef": 97.39691758513645,
+        "se": 97.04938013031806,
+        "ci_low": -92.81637219222408,
+        "ci_high": 287.61020736249696,
+        "p": 0.31558059844424746,
+        "covariance": "date_cluster"
+      }
+    },
+    {
+      "horizon": 1,
+      "path": "stress",
+      "hc3_year_fe": {
+        "n": 3009,
+        "n_dates": 1006,
+        "coef": 303.0198316380105,
+        "se": 181.6984454024497,
+        "ci_low": -53.102577397708274,
+        "ci_high": 659.1422406737292,
+        "p": 0.09537383699719393,
+        "covariance": "HC3"
+      },
+      "date_cluster_year_fe": {
+        "n": 3009,
+        "n_dates": 1006,
+        "coef": 303.0198316380105,
+        "se": 144.19444266253902,
+        "ci_low": 20.40391724860814,
+        "ci_high": 585.6357460274128,
+        "p": 0.03560001085184901,
+        "covariance": "date_cluster"
+      }
+    },
+    {
+      "horizon": 3,
+      "path": "delta_demand",
+      "hc3_year_fe": {
+        "n": 2998,
+        "n_dates": 1000,
+        "coef": -555.8200127610432,
+        "se": 214.88469616669303,
+        "ci_low": -976.9862780765939,
+        "ci_high": -134.65374744549268,
+        "p": 0.009692901187492173,
+        "covariance": "HC3"
+      },
+      "date_cluster_year_fe": {
+        "n": 2998,
+        "n_dates": 1000,
+        "coef": -555.8200127610432,
+        "se": 281.45999350274866,
+        "ci_low": -1107.4714631153083,
+        "ci_high": -4.168562406778278,
+        "p": 0.048293746172435204,
+        "covariance": "date_cluster"
+      }
+    },
+    {
+      "horizon": 3,
+      "path": "delta_wind",
+      "hc3_year_fe": {
+        "n": 2998,
+        "n_dates": 1000,
+        "coef": 182.4162455638705,
+        "se": 300.78518033142427,
+        "ci_low": -407.11187496910657,
+        "ci_high": 771.9443660968475,
+        "p": 0.5442047784827064,
+        "covariance": "HC3"
+      },
+      "date_cluster_year_fe": {
+        "n": 2998,
+        "n_dates": 1000,
+        "coef": 182.4162455638705,
+        "se": 404.61143120231606,
+        "ci_low": -610.6075873258749,
+        "ci_high": 975.4400784536158,
+        "p": 0.6521026823746164,
+        "covariance": "date_cluster"
+      }
+    },
+    {
+      "horizon": 3,
+      "path": "delta_solar",
+      "hc3_year_fe": {
+        "n": 2998,
+        "n_dates": 1000,
+        "coef": -32.086931097707094,
+        "se": 348.99836791201835,
+        "ci_low": -716.1111628685223,
+        "ci_high": 651.9373006731082,
+        "p": 0.9267456624736001,
+        "covariance": "HC3"
+      },
+      "date_cluster_year_fe": {
+        "n": 2998,
+        "n_dates": 1000,
+        "coef": -32.086931097707094,
+        "se": 362.26990585874995,
+        "ci_low": -742.1228992635729,
+        "ci_high": 677.9490370681588,
+        "p": 0.9294221469350751,
+        "covariance": "date_cluster"
+      }
+    },
+    {
+      "horizon": 3,
+      "path": "stress",
+      "hc3_year_fe": {
+        "n": 2998,
+        "n_dates": 1000,
+        "coef": 706.1493272272071,
+        "se": 438.732693813158,
+        "ci_low": -153.75095148682158,
+        "ci_high": 1566.0496059412358,
+        "p": 0.10750254499833038,
+        "covariance": "HC3"
+      },
+      "date_cluster_year_fe": {
+        "n": 2998,
+        "n_dates": 1000,
+        "coef": 706.1493272272071,
+        "se": 482.7803771817631,
+        "ci_low": -240.08282449171145,
+        "ci_high": 1652.3814789461258,
+        "p": 0.14355715851741768,
+        "covariance": "date_cluster"
+      }
+    },
+    {
+      "horizon": 4,
+      "path": "delta_demand",
+      "hc3_year_fe": {
+        "n": 2992,
+        "n_dates": 1000,
+        "coef": -740.9779642641093,
+        "se": 278.1254156031952,
+        "ci_low": -1286.0937620316063,
+        "ci_high": -195.8621664966123,
+        "p": 0.007717477407069601,
+        "covariance": "HC3"
+      },
+      "date_cluster_year_fe": {
+        "n": 2992,
+        "n_dates": 1000,
+        "coef": -740.9779642641093,
+        "se": 381.35360643858377,
+        "ci_low": -1488.4172982581956,
+        "ci_high": 6.461369729976923,
+        "p": 0.052013653200725034,
+        "covariance": "date_cluster"
+      }
+    },
+    {
+      "horizon": 4,
+      "path": "delta_wind",
+      "hc3_year_fe": {
+        "n": 2992,
+        "n_dates": 1000,
+        "coef": 203.11663563967915,
+        "se": 407.04137782641715,
+        "ci_low": -594.669805117659,
+        "ci_high": 1000.9030763970172,
+        "p": 0.6177742124304435,
+        "covariance": "HC3"
+      },
+      "date_cluster_year_fe": {
+        "n": 2992,
+        "n_dates": 1000,
+        "coef": 203.11663563967915,
+        "se": 565.6537390826251,
+        "ci_low": -905.5443206826828,
+        "ci_high": 1311.777591962041,
+        "p": 0.7195330065913637,
+        "covariance": "date_cluster"
+      }
+    },
+    {
+      "horizon": 4,
+      "path": "delta_solar",
+      "hc3_year_fe": {
+        "n": 2992,
+        "n_dates": 1000,
+        "coef": -63.67303900325862,
+        "se": 352.6168281785822,
+        "ci_low": -754.7893225760282,
+        "ci_high": 627.443244569511,
+        "p": 0.8567028382994789,
+        "covariance": "HC3"
+      },
+      "date_cluster_year_fe": {
+        "n": 2992,
+        "n_dates": 1000,
+        "coef": -63.67303900325862,
+        "se": 368.2876170749049,
+        "ci_low": -785.5035044221509,
+        "ci_high": 658.1574264156336,
+        "p": 0.8627383341791011,
+        "covariance": "date_cluster"
+      }
+    },
+    {
+      "horizon": 4,
+      "path": "stress",
+      "hc3_year_fe": {
+        "n": 2992,
+        "n_dates": 1000,
+        "coef": 880.4215609005312,
+        "se": 469.5938022861264,
+        "ci_low": -39.965378943499445,
+        "ci_high": 1800.8085007445618,
+        "p": 0.0608123013062912,
+        "covariance": "HC3"
+      },
+      "date_cluster_year_fe": {
+        "n": 2992,
+        "n_dates": 1000,
+        "coef": 880.4215609005312,
+        "se": 551.1882211832417,
+        "ci_low": -199.88750132131986,
+        "ci_high": 1960.7306231223822,
+        "p": 0.11019536842769588,
+        "covariance": "date_cluster"
+      }
+    }
+  ],
+  "moderation": [
+    {
+      "hc3_year_fe": {
+        "n": 24093,
+        "n_dates": 1007,
+        "n_high_wetbulb": 1893,
+        "interaction_coef_mw_per_sd": -348.2713068728613,
+        "se": 79.5776630354568,
+        "ci_low": -504.24066039622096,
+        "ci_high": -192.30195334950164,
+        "p": 1.2060252239507066e-05,
+        "covariance": "HC3"
+      },
+      "date_cluster_year_fe": {
+        "n": 24093,
+        "n_dates": 1007,
+        "n_high_wetbulb": 1893,
+        "interaction_coef_mw_per_sd": -348.2713068728613,
+        "se": 146.95258511123998,
+        "ci_low": -636.2930811259487,
+        "ci_high": -60.24953261977396,
+        "p": 0.01779015443348305,
+        "covariance": "date_cluster"
+      }
+    }
+  ]
+}

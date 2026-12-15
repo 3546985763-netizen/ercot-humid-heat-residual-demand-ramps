@@ -1,0 +1,189 @@
+{
+  "definition": "P90/P20 h=3 stress after removing each zone's demand contribution; not a causal regional intervention",
+  "event_info": {
+    "wetbulb_quantile": 0.9,
+    "wind_quantile": 0.2,
+    "wetbulb_cut_c": 24.25162413239937,
+    "wind_cut_default_mw": 5038.0,
+    "weather_lag_hours": 0,
+    "threshold_rule": "training-period month x local-hour wind quantile; warm months 5-9, local hours 18-20"
+  },
+  "rows": [
+    {
+      "zone_removed": "COAS",
+      "n": 2998,
+      "n_event": 33,
+      "hc3": {
+        "coefficient": 2409.6125083998177,
+        "se_hc3": 647.0310782802683,
+        "ci_low": 1141.4548980923755,
+        "ci_high": 3677.77011870726,
+        "p_two_sided": 0.000196008338219099,
+        "n": 2998
+      },
+      "cell_date_block": {
+        "n_boot": 3000,
+        "requested_n_boot": 3000,
+        "estimate": 2389.6511986162886,
+        "ci_low": 676.5830840275911,
+        "ci_high": 4072.0043979949255,
+        "p_two_sided": 0.004666666666666667,
+        "pass": true
+      }
+    },
+    {
+      "zone_removed": "EAST",
+      "n": 2998,
+      "n_event": 33,
+      "hc3": {
+        "coefficient": 2527.0768794769538,
+        "se_hc3": 647.3632203079145,
+        "ci_low": 1258.2682827575727,
+        "ci_high": 3795.885476196335,
+        "p_two_sided": 9.475432539440548e-05,
+        "n": 2998
+      },
+      "cell_date_block": {
+        "n_boot": 3000,
+        "requested_n_boot": 3000,
+        "estimate": 2506.142490955069,
+        "ci_low": 774.3464124174985,
+        "ci_high": 4098.680613870703,
+        "p_two_sided": 0.004,
+        "pass": true
+      }
+    },
+    {
+      "zone_removed": "FWES",
+      "n": 2998,
+      "n_event": 33,
+      "hc3": {
+        "coefficient": 2548.277466760889,
+        "se_hc3": 636.699999707623,
+        "ci_low": 1300.3683983772853,
+        "ci_high": 3796.186535144493,
+        "p_two_sided": 6.272424947282733e-05,
+        "n": 2998
+      },
+      "cell_date_block": {
+        "n_boot": 3000,
+        "requested_n_boot": 3000,
+        "estimate": 2527.1674518721534,
+        "ci_low": 804.034394119599,
+        "ci_high": 4062.8540581679563,
+        "p_two_sided": 0.008666666666666666,
+        "pass": true
+      }
+    },
+    {
+      "zone_removed": "NRTH",
+      "n": 2998,
+      "n_event": 33,
+      "hc3": {
+        "coefficient": 2512.482011788433,
+        "se_hc3": 641.6530202282989,
+        "ci_low": 1254.8652015696161,
+        "ci_high": 3770.0988220072495,
+        "p_two_sided": 9.016483295677009e-05,
+        "n": 2998
+      },
+      "cell_date_block": {
+        "n_boot": 3000,
+        "requested_n_boot": 3000,
+        "estimate": 2491.6685276336025,
+        "ci_low": 877.7821842550308,
+        "ci_high": 4046.7242582593144,
+        "p_two_sided": 0.007333333333333333,
+        "pass": true
+      }
+    },
+    {
+      "zone_removed": "NCEN",
+      "n": 2998,
+      "n_event": 33,
+      "hc3": {
+        "coefficient": 2358.646322036097,
+        "se_hc3": 653.9767534044976,
+        "ci_low": 1076.8754386368496,
+        "ci_high": 3640.4172054353444,
+        "p_two_sided": 0.0003102101837639792,
+        "n": 2998
+      },
+      "cell_date_block": {
+        "n_boot": 3000,
+        "requested_n_boot": 3000,
+        "estimate": 2339.107217827506,
+        "ci_low": 635.367626926587,
+        "ci_high": 3887.306052387287,
+        "p_two_sided": 0.009333333333333334,
+        "pass": true
+      }
+    },
+    {
+      "zone_removed": "SCEN",
+      "n": 2998,
+      "n_event": 33,
+      "hc3": {
+        "coefficient": 2414.131350237818,
+        "se_hc3": 640.5070538911685,
+        "ci_low": 1158.760592767272,
+        "ci_high": 3669.502107708364,
+        "p_two_sided": 0.0001638411226147634,
+        "n": 2998
+      },
+      "cell_date_block": {
+        "n_boot": 3000,
+        "requested_n_boot": 3000,
+        "estimate": 2394.1326062189196,
+        "ci_low": 728.9179421165933,
+        "ci_high": 3948.8847945671005,
+        "p_two_sided": 0.005333333333333333,
+        "pass": true
+      }
+    },
+    {
+      "zone_removed": "SOUT",
+      "n": 2998,
+      "n_event": 33,
+      "hc3": {
+        "coefficient": 2539.0621176403415,
+        "se_hc3": 640.2563043166265,
+        "ci_low": 1284.1828203050368,
+        "ci_high": 3793.9414149756462,
+        "p_two_sided": 7.318196603389955e-05,
+        "n": 2998
+      },
+      "cell_date_block": {
+        "n_boot": 3000,
+        "requested_n_boot": 3000,
+        "estimate": 2518.028443008772,
+        "ci_low": 866.0072101024008,
+        "ci_high": 4105.6791793740795,
+        "p_two_sided": 0.004,
+        "pass": true
+      }
+    },
+    {
+      "zone_removed": "WEST",
+      "n": 2998,
+      "n_event": 33,
+      "hc3": {
+        "coefficient": 2529.832060830422,
+        "se_hc3": 647.6441240084691,
+        "ci_low": 1260.47290297483,
+        "ci_high": 3799.191218686014,
+        "p_two_sided": 9.375617406984324e-05,
+        "n": 2998
+      },
+      "cell_date_block": {
+        "n_boot": 3000,
+        "requested_n_boot": 3000,
+        "estimate": 2508.8748482950023,
+        "ci_low": 788.5363736052972,
+        "ci_high": 4164.310937773112,
+        "p_two_sided": 0.002,
+        "pass": true
+      }
+    }
+  ]
+}

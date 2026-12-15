@@ -1,0 +1,737 @@
+% =========================================================
+% 中文学术论文补充材料 LaTeX 空白模板
+% 编译方式：XeLaTeX
+% 结构：标题、补充内容
+% =========================================================
+
+\documentclass[UTF8,a4paper,zihao=-4]{ctexart}
+
+% =========================================================
+% 页面设置
+% =========================================================
+\usepackage[
+    top=2.5cm,
+    bottom=2.5cm,
+    left=2.5cm,
+    right=2.5cm
+]{geometry}
+
+% =========================================================
+% 字体、段落与行距
+% =========================================================
+\usepackage{setspace}
+\setstretch{1.5}              % 正文 1.5 倍行距
+\setlength{\parindent}{2em}   % 首行缩进 2 个汉字
+\setlength{\parskip}{0pt}     % 段前段后不额外空行
+
+% =========================================================
+% 常用宏包
+% =========================================================
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{longtable}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{float}
+\usepackage{placeins}
+\usepackage{hyperref}
+\usepackage[numbers,sort&compress]{natbib}
+
+% =========================================================
+% 超链接设置
+% =========================================================
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    citecolor=black
+}
+
+% =========================================================
+% 标题格式设置
+% =========================================================
+\ctexset{
+    section = {
+        format = \zihao{-3}\heiti\bfseries,
+        name = {},
+        number = \arabic{section},
+        aftername = \quad,
+        beforeskip = 18pt,
+        afterskip = 12pt
+    },
+    subsection = {
+        format = \zihao{4}\heiti\bfseries,
+        name = {},
+        number = \arabic{section}.\arabic{subsection},
+        aftername = \quad,
+        beforeskip = 14pt,
+        afterskip = 8pt
+    },
+    subsubsection = {
+        format = \zihao{-4}\heiti\bfseries,
+        name = {},
+        number = \arabic{section}.\arabic{subsection}.\arabic{subsubsection},
+        aftername = \quad,
+        beforeskip = 10pt,
+        afterskip = 6pt
+    }
+}
+
+% =========================================================
+% 图表格式
+% =========================================================
+\captionsetup{
+    font=small,
+    labelfont=bf,
+    labelsep=quad
+}
+
+\renewcommand{\tablename}{表}
+\renewcommand{\figurename}{图}
+
+% =========================================================
+% 摘要标题设置
+% =========================================================
+\renewcommand{\abstractname}{摘要}
+
+% =========================================================
+% 页眉页脚
+% =========================================================
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+
+% =========================================================
+% 补充材料标题
+% =========================================================
+\title{
+    \zihao{2}\heiti 补充材料
+}
+
+\author{}
+\date{}
+
+% =========================================================
+% 补充材料图表编号
+% =========================================================
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+
+% =========================================================
+% 正文开始
+% =========================================================
+\begin{document}
+
+\maketitle
+
+本材料按正文顺序报告完整结果。CI 为 95\% 置信区间，SE 为标准误。表内长横线表示相应结果未报告或统计量不适用。除另有说明外，所列 $p$ 值为双侧检验结果，未作多重比较校正。
+
+\section{预测比较与时间外审计}
+
+表~\ref{stab:temporal} 分列时间外配对、复合小时误差与门控对照，图~\ref{sfig:temporal} 展示时间外配对区间。独立审计复算了测试日期、目标和误差，使用既有预测。测试期为 2024 年 5 月 29 日至 2025 年 8 月 27 日（UTC）。先在日期内计算平均绝对误差差，再对日期等权汇总。因此配对点估计与正文按小时计算的测试 MAE 之差略有不同。已有特征包含预测起点后的数据。
+
+\begingroup\footnotesize
+\setlength{\tabcolsep}{3.2pt}
+\renewcommand{\arraystretch}{1.13}
+\setlength{\LTcapwidth}{\linewidth}
+\begin{longtable}{@{}lllrll@{}}
+\caption{时间外配对审计、复合小时诊断和门控对照}\label{stab:temporal}\\
+\toprule
+\endfirsthead
+\multicolumn{6}{l}{表~\thetable\ （续）}\\
+\toprule
+\endhead
+\midrule
+\multicolumn{6}{r}{接下页}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\multicolumn{6}{l}{\textbf{A. 时间外配对绝对误差差}}\\*
+比较对象 & 共同小时 & 日期 & 差值（MW） & 95\% CI & 置换 $p$ \\*
+\midrule
+SeasonalNaive & 10,759 & 456 & 2,744.316 & [2,612.624, 2,884.226] & 0.000833 \\
+Ridge & 10,759 & 456 & 283.179 & [265.147, 300.580] & 0.000833 \\
+RandomForest & 10,759 & 456 & 886.029 & [853.944, 917.249] & 0.000833 \\
+ExtraTrees & 10,759 & 456 & 846.692 & [815.647, 877.297] & 0.000833 \\
+HistGradientBoosting & 10,759 & 456 & 607.161 & [578.887, 635.022] & 0.000833 \\
+KNN & 10,759 & 456 & 1,527.439 & [1,473.731, 1,578.199] & 0.000833 \\
+改用单一残差模型 & 10,759 & 456 & 0.696 & [0.264, 1.144] & 0.0025 \\
+移除湿球与低风交互 & 10,759 & 456 & 0.535 & [−1.271, 2.405] & 0.5545 \\
+\pagebreak[0]
+仅保留岭回归基线 & 10,759 & 456 & 289.613 & [271.297, 307.058] & 0.000833 \\
+移除两类滞后项 & 10,759 & 456 & 3,025.042 & [2,899.620, 3,147.643] & 0.000833 \\
+改用硬门控 & 10,759 & 456 & 0.687 & [0.246, 1.128] & 0.0033 \\
+\midrule
+\multicolumn{6}{l}{\textbf{B. 复合小时误差}}\\*
+模型 & 比较类型 & 验证集 MAE & 测试集 MAE & 验证集 RMSE & 测试集 RMSE \\*
+\midrule
+WSGRS & 经典比较 & 426.027 & 1,369.908 & 523.645 & 1,714.636 \\
+SeasonalNaive & 经典比较 & 2,813.750 & 3,542.333 & 3,936.045 & 4,140.155 \\
+Ridge & 经典比较 & 1,109.244 & 1,572.748 & 1,204.978 & 2,346.194 \\
+RandomForest & 经典比较 & 742.335 & 1,252.426 & 793.447 & 1,559.019 \\
+ExtraTrees & 经典比较 & 596.317 & 1,746.729 & 766.372 & 2,123.967 \\
+HistGradientBoosting & 经典比较 & 379.827 & 905.675 & 513.607 & 1,194.744 \\
+KNN & 经典比较 & 4,969.281 & 7,631.431 & 5,217.820 & 7,995.879 \\
+WSGRS & 消融复核 & 425.771 & 1,376.870 & 514.419 & 1,721.128 \\
+\pagebreak[0]
+改用单一残差模型 & 消融复核 & 421.640 & 1,408.778 & 519.142 & 1,764.768 \\
+移除湿球与低风交互 & 消融复核 & 201.065 & 1,196.578 & 244.886 & 1,410.384 \\
+仅保留岭回归基线 & 消融复核 & 1,100.639 & 1,557.273 & 1,196.163 & 2,326.801 \\
+移除两类滞后项 & 消融复核 & 669.534 & 2,972.800 & 847.909 & 3,005.942 \\
+改用硬门控 & 消融复核 & 427.225 & 1,370.778 & 513.652 & 1,711.224 \\
+\midrule
+\multicolumn{6}{l}{\textbf{C. 门控替换的模型压力诊断}}\\*
+对照 & 事件小时 & 对照小时 & 压力差（MW） & 日期区块 95\% CI & 有效重复 \\*
+\midrule
+混合校正与普通专家 & 3 & 718 & 144.734 & [133.080, 164.131] & 862 \\
+\end{longtable}
+\noindent A 的正值表示对比模型绝对误差较大。B 面板报告复合小时的误差，单位为 MW。验证集和测试集分别有 4 个和 3 个复合小时，各模型均使用这些小时计算误差。C 先计算完整模型与替换校正的压力预测之差，再比较事件与对照小时的均值。\par
+\endgroup
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics{build/supplementary/sup_temporal_audit.pdf}
+  \caption{时间外审计的配对绝对误差差。正值为对比模型误差大于 WSGRS。横线为 456 个 UTC 日期的配对区块自助 95\% CI，共 10,759 个配对小时。两面板使用各自的横轴尺度。空心菱形表示区间跨零。}
+  \label{sfig:temporal}
+\end{figure}
+
+\FloatBarrier
+\section{系统关联及测量核查}
+
+表~\ref{stab:system} 同时保留原始比较、月--小时固定效应及两种日期区块推断。图~\ref{sfig:system} 使用条件日期区块点估计及相应区间。预设支持要求事件数至少为 20、原始 Welch $p<0.10$、压力差为正且条件区块区间下界大于零。按原分析代码，前一小时测量对应 $t-1$，后一小时测量对应 $t+1$，两者均保留结果起点的月份与小时条件。
+
+\begingroup\footnotesize
+\setlength{\tabcolsep}{3.2pt}
+\renewcommand{\arraystretch}{1.13}
+\setlength{\LTcapwidth}{\linewidth}
+\begin{longtable}{@{}lllll@{}}
+\caption{系统主分析及稳健性估计}\label{stab:system}\\
+\toprule
+\endfirsthead
+\multicolumn{5}{l}{表~\thetable\ （续）}\\
+\toprule
+\endhead
+\midrule
+\multicolumn{5}{r}{接下页}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\multicolumn{5}{l}{\textbf{A1. 下降压力的均值差与回归}}\\*
+规格 & \shortstack[l]{{事件}\\{对照}} & 原始差 & 月--小时 HC3 & 压力判定 \\*
+\midrule
+主规格 & \shortstack[l]{{33}\\{2,965}} & \shortstack[l]{{1,534.705}\\{\ensuremath{p}=0.0438}} & \shortstack[l]{{2,520.330\ (SE 647.784)}\\{[1,250.698, 3,789.963]}\\{\ensuremath{p}=0.000100}} & 通过 \\
+湿球 P80 & \shortstack[l]{{62}\\{2,936}} & \shortstack[l]{{2,411.625}\\{\ensuremath{p}=0.000012}} & \shortstack[l]{{3,284.981\ (SE 451.255)}\\{[2,400.538, 4,169.424]}\\{\ensuremath{p}=$<0.000001$}} & 通过 \\
+湿球 P95 & \shortstack[l]{{16}\\{2,982}} & \shortstack[l]{{2,300.411}\\{\ensuremath{p}=0.0311}} & \shortstack[l]{{2,986.986\ (SE 772.923)}\\{[1,472.084, 4,501.888]}\\{\ensuremath{p}=0.000111}} & 事件不足 \\
+1 小时窗口 & \shortstack[l]{{33}\\{2,976}} & \shortstack[l]{{1,229.463}\\{\ensuremath{p}=0.000069}} & \shortstack[l]{{1,242.230\ (SE 287.774)}\\{[678.203, 1,806.258]}\\{\ensuremath{p}=0.000016}} & 通过 \\
+4 小时窗口 & \shortstack[l]{{33}\\{2,959}} & \shortstack[l]{{1,638.280}\\{\ensuremath{p}=0.0473}} & \shortstack[l]{{2,633.991\ (SE 653.630)}\\{[1,352.900, 3,915.083]}\\{\ensuremath{p}=0.000056}} & 通过 \\
+仅扣除风电 & \shortstack[l]{{33}\\{2,965}} & \shortstack[l]{{510.583}\\{\ensuremath{p}=0.1043}} & \shortstack[l]{{431.533\ (SE 324.765)}\\{[−204.994, 1,068.061]}\\{\ensuremath{p}=0.1839}} & 区间跨零 \\
+后一小时测量 & \shortstack[l]{{16}\\{2,982}} & \shortstack[l]{{2,129.876}\\{\ensuremath{p}=0.0056}} & \shortstack[l]{{3,115.531\ (SE 535.024)}\\{[2,066.904, 4,164.159]}\\{\ensuremath{p}=$<0.000001$}} & 事件不足 \\
+前一小时测量 & \shortstack[l]{{60}\\{2,938}} & \shortstack[l]{{1,998.982}\\{\ensuremath{p}=0.000351}} & \shortstack[l]{{3,000.362\ (SE 475.856)}\\{[2,067.702, 3,933.023]}\\{\ensuremath{p}=$<0.000001$}} & 通过 \\
+剔除极端降水日 & \shortstack[l]{{33}\\{2,935}} & \shortstack[l]{{1,462.276}\\{\ensuremath{p}=0.0540}} & \shortstack[l]{{2,472.473\ (SE 648.487)}\\{[1,201.462, 3,743.484]}\\{\ensuremath{p}=0.000137}} & 通过 \\
+\midrule
+\multicolumn{5}{l}{\textbf{A2. 下降压力的日期区块估计}}\\*
+规格 & \shortstack[l]{{事件}\\{对照}} & 原始区块 & 条件调整区块 & 压力判定 \\*
+\midrule
+主规格 & \shortstack[l]{{33}\\{2,965}} & \shortstack[l]{{1,534.705，\ensuremath{p}=0.1140}\\{[−367.520, 3,252.819]}} & \shortstack[l]{{2,499.452，\ensuremath{p}=0.0080}\\{[694.324, 4,061.856]}} & 通过 \\
+湿球 P80 & \shortstack[l]{{62}\\{2,936}} & \shortstack[l]{{2,411.625，\ensuremath{p}=0}\\{[1,117.245, 3,731.508]}} & \shortstack[l]{{3,230.829，\ensuremath{p}=0}\\{[2,140.894, 4,383.884]}} & 通过 \\
+湿球 P95 & \shortstack[l]{{16}\\{2,982}} & \shortstack[l]{{2,300.411，\ensuremath{p}=0.0540}\\{[−18.109, 4,497.051]}} & \shortstack[l]{{2,967.531，\ensuremath{p}=0}\\{[1,313.070, 4,922.306]}} & 事件不足 \\
+1 小时窗口 & \shortstack[l]{{33}\\{2,976}} & \shortstack[l]{{1,229.463，\ensuremath{p}=0}\\{[474.127, 1,904.734]}} & \shortstack[l]{{1,231.948，\ensuremath{p}=0.0080}\\{[424.974, 1,921.072]}} & 通过 \\
+4 小时窗口 & \shortstack[l]{{33}\\{2,959}} & \shortstack[l]{{1,638.280，\ensuremath{p}=0.1000}\\{[−292.804, 3,595.701]}} & \shortstack[l]{{2,612.115，\ensuremath{p}=0.0060}\\{[1,058.230, 4,226.183]}} & 通过 \\
+仅扣除风电 & \shortstack[l]{{33}\\{2,965}} & \shortstack[l]{{510.583，\ensuremath{p}=0.1460}\\{[−196.106, 1,234.558]}} & \shortstack[l]{{427.958，\ensuremath{p}=0.2880}\\{[−341.482, 1,319.811]}} & 区间跨零 \\
+后一小时测量 & \shortstack[l]{{16}\\{2,982}} & \shortstack[l]{{2,129.876，\ensuremath{p}=0.0160}\\{[331.238, 3,821.560]}} & \shortstack[l]{{3,099.259，\ensuremath{p}=0}\\{[2,059.722, 4,305.518]}} & 事件不足 \\
+前一小时测量 & \shortstack[l]{{60}\\{2,938}} & \shortstack[l]{{1,998.982，\ensuremath{p}=0}\\{[596.409, 3,317.857]}} & \shortstack[l]{{2,955.533，\ensuremath{p}=0}\\{[1,617.976, 4,113.178]}} & 通过 \\
+剔除极端降水日 & \shortstack[l]{{33}\\{2,935}} & \shortstack[l]{{1,462.276，\ensuremath{p}=0.1260}\\{[−478.564, 3,231.347]}} & \shortstack[l]{{2,451.982，\ensuremath{p}=0.0040}\\{[799.182, 4,122.959]}} & 通过 \\
+\midrule
+\multicolumn{5}{l}{\textbf{B1. 有符号爬坡的均值差与回归}}\\*
+规格 & \shortstack[l]{{事件}\\{对照}} & 原始差 & 月--小时 HC3 & 压力判定 \\*
+\midrule
+主规格 & \shortstack[l]{{33}\\{2,965}} & \shortstack[l]{{−1,534.705}\\{\ensuremath{p}=0.0438}} & \shortstack[l]{{−2,520.330\ (SE 647.784)}\\{[−3,789.963, −1,250.698]}\\{\ensuremath{p}=0.000100}} & 通过 \\
+湿球 P80 & \shortstack[l]{{62}\\{2,936}} & \shortstack[l]{{−2,411.625}\\{\ensuremath{p}=0.000012}} & \shortstack[l]{{−3,284.981\ (SE 451.255)}\\{[−4,169.424, −2,400.538]}\\{\ensuremath{p}=$<0.000001$}} & 通过 \\
+湿球 P95 & \shortstack[l]{{16}\\{2,982}} & \shortstack[l]{{−2,300.411}\\{\ensuremath{p}=0.0311}} & \shortstack[l]{{−2,986.986\ (SE 772.923)}\\{[−4,501.888, −1,472.084]}\\{\ensuremath{p}=0.000111}} & 事件不足 \\
+1 小时窗口 & \shortstack[l]{{33}\\{2,976}} & \shortstack[l]{{−1,229.463}\\{\ensuremath{p}=0.000069}} & \shortstack[l]{{−1,242.230\ (SE 287.774)}\\{[−1,806.258, −678.203]}\\{\ensuremath{p}=0.000016}} & 通过 \\
+4 小时窗口 & \shortstack[l]{{33}\\{2,959}} & \shortstack[l]{{−1,638.280}\\{\ensuremath{p}=0.0473}} & \shortstack[l]{{−2,633.991\ (SE 653.630)}\\{[−3,915.083, −1,352.900]}\\{\ensuremath{p}=0.000056}} & 通过 \\
+仅扣除风电 & \shortstack[l]{{33}\\{2,965}} & \shortstack[l]{{−510.583}\\{\ensuremath{p}=0.1043}} & \shortstack[l]{{−431.533\ (SE 324.765)}\\{[−1,068.061, 204.994]}\\{\ensuremath{p}=0.1839}} & 区间跨零 \\
+后一小时测量 & \shortstack[l]{{16}\\{2,982}} & \shortstack[l]{{−2,129.876}\\{\ensuremath{p}=0.0056}} & \shortstack[l]{{−3,115.531\ (SE 535.024)}\\{[−4,164.159, −2,066.904]}\\{\ensuremath{p}=$<0.000001$}} & 事件不足 \\
+前一小时测量 & \shortstack[l]{{60}\\{2,938}} & \shortstack[l]{{−1,998.982}\\{\ensuremath{p}=0.000351}} & \shortstack[l]{{−3,000.362\ (SE 475.856)}\\{[−3,933.023, −2,067.702]}\\{\ensuremath{p}=$<0.000001$}} & 通过 \\
+剔除极端降水日 & \shortstack[l]{{33}\\{2,935}} & \shortstack[l]{{−1,462.276}\\{\ensuremath{p}=0.0540}} & \shortstack[l]{{−2,472.473\ (SE 648.487)}\\{[−3,743.484, −1,201.462]}\\{\ensuremath{p}=0.000137}} & 通过 \\
+\midrule
+\multicolumn{5}{l}{\textbf{B2. 有符号爬坡的日期区块估计}}\\*
+规格 & \shortstack[l]{{事件}\\{对照}} & 原始区块 & 条件调整区块 & 压力判定 \\*
+\midrule
+主规格 & \shortstack[l]{{33}\\{2,965}} & \shortstack[l]{{−1,534.705，\ensuremath{p}=0.1140}\\{[−3,252.819, 367.520]}} & \shortstack[l]{{−2,499.452，\ensuremath{p}=0.0080}\\{[−4,061.856, −694.324]}} & 通过 \\
+湿球 P80 & \shortstack[l]{{62}\\{2,936}} & \shortstack[l]{{−2,411.625，\ensuremath{p}=0}\\{[−3,731.508, −1,117.245]}} & \shortstack[l]{{−3,230.829，\ensuremath{p}=0}\\{[−4,383.884, −2,140.894]}} & 通过 \\
+湿球 P95 & \shortstack[l]{{16}\\{2,982}} & \shortstack[l]{{−2,300.411，\ensuremath{p}=0.0540}\\{[−4,497.051, 18.109]}} & \shortstack[l]{{−2,967.531，\ensuremath{p}=0}\\{[−4,922.306, −1,313.070]}} & 事件不足 \\
+1 小时窗口 & \shortstack[l]{{33}\\{2,976}} & \shortstack[l]{{−1,229.463，\ensuremath{p}=0}\\{[−1,904.734, −474.127]}} & \shortstack[l]{{−1,231.948，\ensuremath{p}=0.0080}\\{[−1,921.072, −424.974]}} & 通过 \\
+4 小时窗口 & \shortstack[l]{{33}\\{2,959}} & \shortstack[l]{{−1,638.280，\ensuremath{p}=0.1000}\\{[−3,595.701, 292.804]}} & \shortstack[l]{{−2,612.115，\ensuremath{p}=0.0060}\\{[−4,226.183, −1,058.230]}} & 通过 \\
+仅扣除风电 & \shortstack[l]{{33}\\{2,965}} & \shortstack[l]{{−510.583，\ensuremath{p}=0.1460}\\{[−1,234.558, 196.106]}} & \shortstack[l]{{−427.958，\ensuremath{p}=0.2880}\\{[−1,319.811, 341.482]}} & 区间跨零 \\
+后一小时测量 & \shortstack[l]{{16}\\{2,982}} & \shortstack[l]{{−2,129.876，\ensuremath{p}=0.0160}\\{[−3,821.560, −331.238]}} & \shortstack[l]{{−3,099.259，\ensuremath{p}=0}\\{[−4,305.518, −2,059.722]}} & 事件不足 \\
+前一小时测量 & \shortstack[l]{{60}\\{2,938}} & \shortstack[l]{{−1,998.982，\ensuremath{p}=0}\\{[−3,317.857, −596.409]}} & \shortstack[l]{{−2,955.533，\ensuremath{p}=0}\\{[−4,113.178, −1,617.976]}} & 通过 \\
+剔除极端降水日 & \shortstack[l]{{33}\\{2,935}} & \shortstack[l]{{−1,462.276，\ensuremath{p}=0.1260}\\{[−3,231.347, 478.564]}} & \shortstack[l]{{−2,451.982，\ensuremath{p}=0.0040}\\{[−4,122.959, −799.182]}} & 通过 \\
+\end{longtable}
+\noindent 单位为 MW。原始差报告 Welch 检验。压力判定与符号变换前的预设压力检验相同。各规格均请求 1,000 次当地日期重抽样。区块 $p$ 值为 0 表示有限重抽样中相应尾部次数为零。\par
+\endgroup
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics{build/supplementary/sup_system_robustness.pdf}
+  \caption{系统下降压力差的稳健性检查。点为月--小时条件调整日期区块估计，横线为对应的 95\% CI。括号为事件小时数，各行总样本量见表~\ref{stab:system}。事件数低于 20 的规格单独标出。}
+  \label{sfig:system}
+\end{figure}
+
+天气核查使用 NOAA Global Hourly 地面资料（NOAA NCEI, 2001）和 Open-Meteo 历史天气资料（Open-Meteo, n.d.）。分区核查使用 ERCOT 官方实际负荷表（ERCOT, 2024）及 EIA-930 子区数据（U.S. EIA, n.d.）。完整数据集引文见正文参考文献。表~\ref{stab:measurement} 给出分区和全体天气测量指标，以及官方负荷和 EIA 的小时配对。图~\ref{sfig:weather} 汇总天气一致性指标。全体湿球温度有 436,674 个有效配对小时。总体验证达到预设标准。湿球事件的 Jaccard 重叠率因天气区而异。
+
+\begingroup\footnotesize
+\setlength{\tabcolsep}{3.2pt}
+\renewcommand{\arraystretch}{1.13}
+\setlength{\LTcapwidth}{\linewidth}
+\begin{longtable}{@{}llrrrr@{}}
+\caption{天气测量一致性及分区负荷核查}\label{stab:measurement}\\
+\toprule
+\endfirsthead
+\multicolumn{6}{l}{表~\thetable\ （续）}\\
+\toprule
+\endhead
+\midrule
+\multicolumn{6}{r}{接下页}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\multicolumn{6}{l}{\textbf{A. NOAA 与 Open-Meteo 成对测量}}\\*
+区 & 变量 & 有效配对数 & MAE & Pearson $r$ & Jaccard \\*
+\midrule
+全体 & 湿球温度 & 436,674 & 0.917 & 0.987 & 0.614 \\
+全体 & 气温 & 436,768 & 1.556 & 0.976 & — \\
+全体 & 露点 & 436,689 & 1.353 & 0.982 & — \\
+全体 & 风速 & 436,124 & 1.324 & 0.724 & — \\
+COAST & 湿球温度 & 54,700 & 0.756 & 0.990 & 0.477 \\
+COAST & 气温 & 54,700 & 1.424 & 0.979 & — \\
+COAST & 露点 & 54,700 & 1.166 & 0.982 & — \\
+COAST & 风速 & 54,700 & 1.245 & 0.709 & — \\
+\pagebreak[0]
+EAST & 湿球温度 & 54,486 & 0.831 & 0.991 & 0.566 \\
+EAST & 气温 & 54,524 & 1.362 & 0.982 & — \\
+EAST & 露点 & 54,487 & 1.358 & 0.979 & — \\
+EAST & 风速 & 54,289 & 1.078 & 0.744 & — \\
+FAR\_WEST & 湿球温度 & 54,677 & 0.950 & 0.985 & 0.627 \\
+FAR\_WEST & 气温 & 54,698 & 1.786 & 0.978 & — \\
+FAR\_WEST & 露点 & 54,677 & 1.679 & 0.968 & — \\
+FAR\_WEST & 风速 & 54,674 & 1.592 & 0.653 & — \\
+\pagebreak[0]
+NORTH\_C & 湿球温度 & 54,326 & 1.060 & 0.985 & 0.540 \\
+NORTH\_C & 气温 & 54,332 & 1.641 & 0.977 & — \\
+NORTH\_C & 露点 & 54,330 & 1.365 & 0.980 & — \\
+NORTH\_C & 风速 & 54,267 & 1.203 & 0.764 & — \\
+NORTH & 湿球温度 & 54,684 & 0.762 & 0.992 & 0.570 \\
+NORTH & 气温 & 54,687 & 1.201 & 0.986 & — \\
+NORTH & 露点 & 54,684 & 1.355 & 0.981 & — \\
+NORTH & 风速 & 54,682 & 1.338 & 0.782 & — \\
+\pagebreak[0]
+SOUTH\_C & 湿球温度 & 54,690 & 0.954 & 0.986 & 0.529 \\
+SOUTH\_C & 气温 & 54,692 & 1.713 & 0.970 & — \\
+SOUTH\_C & 露点 & 54,693 & 1.247 & 0.981 & — \\
+SOUTH\_C & 风速 & 54,673 & 1.319 & 0.732 & — \\
+SOUTHERN & 湿球温度 & 54,670 & 0.983 & 0.982 & 0.471 \\
+SOUTHERN & 气温 & 54,673 & 1.491 & 0.969 & — \\
+SOUTHERN & 露点 & 54,670 & 1.130 & 0.979 & — \\
+SOUTHERN & 风速 & 54,675 & 1.357 & 0.809 & — \\
+\pagebreak[0]
+WEST & 湿球温度 & 54,441 & 1.042 & 0.984 & 0.615 \\
+WEST & 气温 & 54,462 & 1.827 & 0.974 & — \\
+WEST & 露点 & 54,448 & 1.523 & 0.971 & — \\
+WEST & 风速 & 54,164 & 1.461 & 0.684 & — \\
+\midrule
+\multicolumn{6}{l}{\textbf{B. ERCOT 与 EIA 的分区实际负荷}}\\*
+区 & UTC 时刻 & 当地小时结束标签 & ERCOT & EIA & EIA 减 ERCOT \\*
+\midrule
+COAST & 07:00 & 01:00 & 10,857.49 & 10,857.00 & −0.49 \\
+EAST & 07:00 & 01:00 & 1,368.56 & 1,369.00 & 0.44 \\
+FAR\_WEST & 07:00 & 01:00 & 7,166.67 & 7,167.00 & 0.33 \\
+NORTH & 07:00 & 01:00 & 1,460.02 & 1,460.00 & −0.02 \\
+NORTH\_C & 07:00 & 01:00 & 11,055.37 & 11,055.00 & −0.37 \\
+SOUTHERN & 07:00 & 01:00 & 3,310.98 & 3,311.00 & 0.02 \\
+SOUTH\_C & 07:00 & 01:00 & 6,138.60 & 6,139.00 & 0.40 \\
+WEST & 07:00 & 01:00 & 1,195.21 & 1,195.00 & −0.21 \\
+\pagebreak[0]
+COAST & 08:00 & 02:00 & 10,536.03 & 10,536.00 & −0.03 \\
+EAST & 08:00 & 02:00 & 1,351.39 & 1,351.00 & −0.39 \\
+FAR\_WEST & 08:00 & 02:00 & 7,092.09 & 7,092.00 & −0.09 \\
+NORTH & 08:00 & 02:00 & 1,450.21 & 1,450.00 & −0.21 \\
+NORTH\_C & 08:00 & 02:00 & 10,873.35 & 10,873.00 & −0.35 \\
+SOUTHERN & 08:00 & 02:00 & 3,353.72 & 3,354.00 & 0.28 \\
+SOUTH\_C & 08:00 & 02:00 & 6,033.83 & 6,034.00 & 0.17 \\
+WEST & 08:00 & 02:00 & 1,092.77 & 1,093.00 & 0.23 \\
+\pagebreak[0]
+COAST & 09:00 & 03:00 & 10,522.25 & 10,522.00 & −0.25 \\
+EAST & 09:00 & 03:00 & 1,384.87 & 1,385.00 & 0.13 \\
+FAR\_WEST & 09:00 & 03:00 & 7,251.01 & 7,251.00 & −0.01 \\
+NORTH & 09:00 & 03:00 & 1,428.57 & 1,429.00 & 0.43 \\
+NORTH\_C & 09:00 & 03:00 & 10,770.08 & 10,770.00 & −0.08 \\
+SOUTHERN & 09:00 & 03:00 & 3,248.24 & 3,248.00 & −0.24 \\
+SOUTH\_C & 09:00 & 03:00 & 5,867.40 & 5,867.00 & −0.40 \\
+WEST & 09:00 & 03:00 & 925.99 & 926.00 & 0.01 \\
+\end{longtable}
+\noindent A 的 MAE 单位为 ℃（湿球、气温、露点）或 m/s（风速），Jaccard 只针对湿球 P90。B 为 2024 年 12 月 31 日，单位 MWh。平均绝对差为 0.2325 MWh，最大绝对差为 0.49 MWh，相关系数为 0.999999998。\par
+\endgroup
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{build/localized/rq2_validation_weather.pdf}
+  \caption{天气资料的总体测量一致性。四项 Pearson 相关系数衡量连续变量，Jaccard 指数衡量两套测量各自的湿球 P90 事件集合重叠。共有 436,943 个站点小时重叠，各变量有效配对数见表~\ref{stab:measurement}。0.60 是整体 Jaccard 判据。}
+  \label{sfig:weather}
+\end{figure}
+
+\FloatBarrier
+\section{天气区需求贡献}
+
+表~\ref{stab:zones} 的 A 面板比较各区的需求侧变化，B 面板及图~\ref{sfig:zones} 报告逐区移除后的系统结果。各分析使用同一批 2,998 个晚间三小时窗口，其中事件 33 个。八区贡献的百分比以八区需求贡献差之和为分母。
+
+\begingroup\footnotesize
+\setlength{\tabcolsep}{3.2pt}
+\renewcommand{\arraystretch}{1.13}
+\setlength{\LTcapwidth}{\linewidth}
+\begin{longtable}{@{}llllll@{}}
+\caption{各区需求贡献与逐区移除估计}\label{stab:zones}\\
+\toprule
+\endfirsthead
+\multicolumn{6}{l}{表~\thetable\ （续）}\\
+\toprule
+\endhead
+\midrule
+\multicolumn{6}{r}{接下页}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\multicolumn{6}{l}{\textbf{A. 天气区需求侧贡献}}\\*
+天气区 & 事件均值 & 对照均值 & 差值 & 占比（\%） & Welch $p$ \\*
+\midrule
+COAST & 1,804.636 & 1,660.471 & 144.165 & 29.70 & 0.1327 \\
+EAST & 277.121 & 276.035 & 1.086 & 0.22 & 0.9436 \\
+FAR\_WEST & 39.455 & 83.832 & −44.378 & −9.14 & 0.0974 \\
+NORTH\_C & 2,739.545 & 2,416.594 & 322.952 & 66.53 & 0.0581 \\
+NORTH & 196.515 & 181.847 & 14.668 & 3.02 & 0.3051 \\
+SOUTH\_C & 1,250.121 & 1,184.935 & 65.186 & 13.43 & 0.3788 \\
+SOUTHERN & 517.758 & 525.144 & −7.387 & −1.52 & 0.7003 \\
+WEST & 172.273 & 183.173 & −10.901 & −2.25 & 0.4466 \\
+\midrule
+\multicolumn{6}{l}{\textbf{B. 移除单区需求变化后的系统压力}}\\*
+移除区 & 总小时 & 事件 & 月--小时 HC3 & 条件日期区块 & 有效重复 \\*
+\midrule
+COAST & 2,998 & 33 & \shortstack[l]{{2,409.613\ (SE 647.031)}\\{[1,141.455, 3,677.770]}\\{\ensuremath{p}=0.000196}} & \shortstack[l]{{2,389.651，\ensuremath{p}=0.0047}\\{[676.583, 4,072.004]}} & 3,000 \\
+EAST & 2,998 & 33 & \shortstack[l]{{2,527.077\ (SE 647.363)}\\{[1,258.268, 3,795.885]}\\{\ensuremath{p}=0.000095}} & \shortstack[l]{{2,506.142，\ensuremath{p}=0.0040}\\{[774.346, 4,098.681]}} & 3,000 \\
+FAR\_WEST & 2,998 & 33 & \shortstack[l]{{2,548.277\ (SE 636.700)}\\{[1,300.368, 3,796.187]}\\{\ensuremath{p}=0.000063}} & \shortstack[l]{{2,527.167，\ensuremath{p}=0.0087}\\{[804.034, 4,062.854]}} & 3,000 \\
+NORTH & 2,998 & 33 & \shortstack[l]{{2,512.482\ (SE 641.653)}\\{[1,254.865, 3,770.099]}\\{\ensuremath{p}=0.000090}} & \shortstack[l]{{2,491.669，\ensuremath{p}=0.0073}\\{[877.782, 4,046.724]}} & 3,000 \\
+NORTH\_C & 2,998 & 33 & \shortstack[l]{{2,358.646\ (SE 653.977)}\\{[1,076.875, 3,640.417]}\\{\ensuremath{p}=0.000310}} & \shortstack[l]{{2,339.107，\ensuremath{p}=0.0093}\\{[635.368, 3,887.306]}} & 3,000 \\
+SOUTH\_C & 2,998 & 33 & \shortstack[l]{{2,414.131\ (SE 640.507)}\\{[1,158.761, 3,669.502]}\\{\ensuremath{p}=0.000164}} & \shortstack[l]{{2,394.133，\ensuremath{p}=0.0053}\\{[728.918, 3,948.885]}} & 3,000 \\
+SOUTHERN & 2,998 & 33 & \shortstack[l]{{2,539.062\ (SE 640.256)}\\{[1,284.183, 3,793.941]}\\{\ensuremath{p}=0.000073}} & \shortstack[l]{{2,518.028，\ensuremath{p}=0.0040}\\{[866.007, 4,105.679]}} & 3,000 \\
+WEST & 2,998 & 33 & \shortstack[l]{{2,529.832\ (SE 647.644)}\\{[1,260.473, 3,799.191]}\\{\ensuremath{p}=0.000094}} & \shortstack[l]{{2,508.875，\ensuremath{p}=0.0020}\\{[788.536, 4,164.311]}} & 3,000 \\
+\end{longtable}
+\noindent 负荷变化与压力差均以 MW 计。A 的事件和对照分别为 33 与 2,965 小时。B 的条件区块以当地日期为抽样单位，各规格请求 3,000 次重抽样。\par
+\endgroup
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{build/localized/rq3_leave_one_out.pdf}
+  \caption{逐一移除天气区需求贡献后的系统压力差。点及横线为条件调整日期区块估计及 95\% CI。每个规格包含 2,998 个小时，其中 33 个事件。各规格保留系统风光出力和其他区域需求贡献。}
+  \label{sfig:zones}
+\end{figure}
+
+\FloatBarrier
+\section{形成路径与反证检查}
+
+表~\ref{stab:formation} 的 A 面板报告各阈值和窗口的代数分解，B 面板报告加入公历年份固定效应的结果，C 面板为湿球重测，D 面板为压力回归的系数衰减。NOAA 湿球重测沿用 EIA 的结果序列。图~\ref{sfig:solar} 对比三小时太阳能路径的阈值、年份和测量敏感性。
+
+\begingroup\footnotesize
+\setlength{\tabcolsep}{3.2pt}
+\renewcommand{\arraystretch}{1.13}
+\setlength{\LTcapwidth}{\linewidth}
+\begin{longtable}{@{}llllll@{}}
+\caption{残余需求变化的分解、年份敏感性和系数衰减}\label{stab:formation}\\
+\toprule
+\endfirsthead
+\multicolumn{6}{l}{表~\thetable\ （续）}\\
+\toprule
+\endhead
+\midrule
+\multicolumn{6}{r}{接下页}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\multicolumn{6}{l}{\textbf{A. 阈值和窗口组合}}\\*
+规格 & 路径 & \shortstack[l]{{事件}\\{总小时}} & 原始差 & 月--小时 HC3 & 条件日期区块 \\*
+\midrule
+P90/P20，1 小时 & 需求变化 & \shortstack[l]{{33}\\{3,009}} & \shortstack[l]{{−83.513}\\{\ensuremath{p}=0.5201}} & \shortstack[l]{{−96.079\ (SE 111.040)}\\{[−313.713, 121.554]}\\{\ensuremath{p}=0.3869}} & \shortstack[l]{{−95.284，\ensuremath{p}=0.4813}\\{[−364.586, 188.495]}} \\
+P90/P20，1 小时 & 风电变化 & \shortstack[l]{{33}\\{3,009}} & \shortstack[l]{{68.400}\\{\ensuremath{p}=0.5721}} & \shortstack[l]{{7.535\ (SE 119.318)}\\{[−226.324, 241.394]}\\{\ensuremath{p}=0.9496}} & \shortstack[l]{{7.472，\ensuremath{p}=0.9593}\\{[−226.831, 269.950]}} \\
+P90/P20，1 小时 & 太阳能变化 & \shortstack[l]{{33}\\{3,009}} & \shortstack[l]{{1,077.550}\\{\ensuremath{p}=0.000383}} & \shortstack[l]{{1,138.616\ (SE 281.923)}\\{[586.057, 1,691.175]}\\{\ensuremath{p}=0.000054}} & \shortstack[l]{{1,129.191，\ensuremath{p}=0.0067}\\{[406.785, 1,786.865]}} \\
+P90/P20，1 小时 & 有符号爬坡 & \shortstack[l]{{33}\\{3,009}} & \shortstack[l]{{−1,229.463}\\{\ensuremath{p}=0.000069}} & \shortstack[l]{{−1,242.230\ (SE 287.774)}\\{[−1,806.258, −678.203]}\\{\ensuremath{p}=0.000016}} & \shortstack[l]{{−1,231.948，\ensuremath{p}=0.0013}\\{[−1,893.846, −500.589]}} \\
+P90/P20，1 小时 & 下降压力 & \shortstack[l]{{33}\\{3,009}} & \shortstack[l]{{1,229.463}\\{\ensuremath{p}=0.000069}} & \shortstack[l]{{1,242.230\ (SE 287.774)}\\{[678.203, 1,806.258]}\\{\ensuremath{p}=0.000016}} & \shortstack[l]{{1,231.948，\ensuremath{p}=0.0013}\\{[500.589, 1,893.846]}} \\
+P90/P20，3 小时 & 需求变化 & \shortstack[l]{{33}\\{2,998}} & \shortstack[l]{{−475.448}\\{\ensuremath{p}=0.0615}} & \shortstack[l]{{−322.515\ (SE 207.778)}\\{[−729.752, 84.722]}\\{\ensuremath{p}=0.1206}} & \shortstack[l]{{−319.843，\ensuremath{p}=0.2660}\\{[−858.843, 250.436]}} \\
+P90/P20，3 小时 & 风电变化 & \shortstack[l]{{33}\\{2,998}} & \shortstack[l]{{35.135}\\{\ensuremath{p}=0.9067}} & \shortstack[l]{{109.019\ (SE 311.425)}\\{[−501.364, 719.401]}\\{\ensuremath{p}=0.7263}} & \shortstack[l]{{108.115，\ensuremath{p}=0.8013}\\{[−659.496, 951.809]}} \\
+P90/P20，3 小时 & 太阳能变化 & \shortstack[l]{{33}\\{2,998}} & \shortstack[l]{{1,024.122}\\{\ensuremath{p}=0.1756}} & \shortstack[l]{{2,088.797\ (SE 698.524)}\\{[719.715, 3,457.879]}\\{\ensuremath{p}=0.0028}} & \shortstack[l]{{2,071.494，\ensuremath{p}=0.0407}\\{[109.423, 3,663.788]}} \\
+\pagebreak[0]
+P90/P20，3 小时 & 有符号爬坡 & \shortstack[l]{{33}\\{2,998}} & \shortstack[l]{{−1,534.705}\\{\ensuremath{p}=0.0438}} & \shortstack[l]{{−2,520.330\ (SE 647.784)}\\{[−3,789.963, −1,250.698]}\\{\ensuremath{p}=0.000100}} & \shortstack[l]{{−2,499.452，\ensuremath{p}=0.0067}\\{[−4,109.215, −758.091]}} \\
+P90/P20，3 小时 & 下降压力 & \shortstack[l]{{33}\\{2,998}} & \shortstack[l]{{1,534.705}\\{\ensuremath{p}=0.0438}} & \shortstack[l]{{2,520.330\ (SE 647.784)}\\{[1,250.698, 3,789.963]}\\{\ensuremath{p}=0.000100}} & \shortstack[l]{{2,499.452，\ensuremath{p}=0.0067}\\{[758.091, 4,109.215]}} \\
+P90/P20，4 小时 & 需求变化 & \shortstack[l]{{33}\\{2,992}} & \shortstack[l]{{−556.733}\\{\ensuremath{p}=0.1530}} & \shortstack[l]{{−471.440\ (SE 259.681)}\\{[−980.406, 37.527]}\\{\ensuremath{p}=0.0695}} & \shortstack[l]{{−467.524，\ensuremath{p}=0.2087}\\{[−1,164.219, 244.227]}} \\
+P90/P20，4 小时 & 风电变化 & \shortstack[l]{{33}\\{2,992}} & \shortstack[l]{{121.492}\\{\ensuremath{p}=0.7787}} & \shortstack[l]{{90.627\ (SE 432.199)}\\{[−756.467, 937.721]}\\{\ensuremath{p}=0.8339}} & \shortstack[l]{{89.874，\ensuremath{p}=0.8847}\\{[−973.337, 1,360.526]}} \\
+P90/P20，4 小时 & 太阳能变化 & \shortstack[l]{{33}\\{2,992}} & \shortstack[l]{{960.055}\\{\ensuremath{p}=0.2173}} & \shortstack[l]{{2,071.925\ (SE 711.263)}\\{[677.875, 3,465.975]}\\{\ensuremath{p}=0.0036}} & \shortstack[l]{{2,054.717，\ensuremath{p}=0.0433}\\{[112.822, 3,659.220]}} \\
+P90/P20，4 小时 & 有符号爬坡 & \shortstack[l]{{33}\\{2,992}} & \shortstack[l]{{−1,638.280}\\{\ensuremath{p}=0.0473}} & \shortstack[l]{{−2,633.991\ (SE 653.630)}\\{[−3,915.083, −1,352.900]}\\{\ensuremath{p}=0.000056}} & \shortstack[l]{{−2,612.115，\ensuremath{p}=0.0040}\\{[−4,298.596, −894.951]}} \\
+P90/P20，4 小时 & 下降压力 & \shortstack[l]{{33}\\{2,992}} & \shortstack[l]{{1,638.280}\\{\ensuremath{p}=0.0473}} & \shortstack[l]{{2,633.991\ (SE 653.630)}\\{[1,352.900, 3,915.083]}\\{\ensuremath{p}=0.000056}} & \shortstack[l]{{2,612.115，\ensuremath{p}=0.0040}\\{[894.951, 4,298.596]}} \\
+P80/P20，3 小时 & 需求变化 & \shortstack[l]{{62}\\{2,998}} & \shortstack[l]{{−265.427}\\{\ensuremath{p}=0.1398}} & \shortstack[l]{{−38.443\ (SE 144.469)}\\{[−321.597, 244.711]}\\{\ensuremath{p}=0.7902}} & \shortstack[l]{{−37.809，\ensuremath{p}=0.8327}\\{[−432.821, 345.612]}} \\
+\pagebreak[0]
+P80/P20，3 小时 & 风电变化 & \shortstack[l]{{62}\\{2,998}} & \shortstack[l]{{63.188}\\{\ensuremath{p}=0.7984}} & \shortstack[l]{{127.572\ (SE 251.289)}\\{[−364.946, 620.089]}\\{\ensuremath{p}=0.6117}} & \shortstack[l]{{125.469，\ensuremath{p}=0.7067}\\{[−587.886, 908.426]}} \\
+P80/P20，3 小时 & 太阳能变化 & \shortstack[l]{{62}\\{2,998}} & \shortstack[l]{{2,083.009}\\{\ensuremath{p}=0.000023}} & \shortstack[l]{{3,118.966\ (SE 457.235)}\\{[2,222.801, 4,015.131]}\\{\ensuremath{p}=$<0.000001$}} & \shortstack[l]{{3,067.551，\ensuremath{p}=0.000667}\\{[1,796.043, 4,112.533]}} \\
+P80/P20，3 小时 & 有符号爬坡 & \shortstack[l]{{62}\\{2,998}} & \shortstack[l]{{−2,411.625}\\{\ensuremath{p}=0.000012}} & \shortstack[l]{{−3,284.981\ (SE 451.255)}\\{[−4,169.424, −2,400.538]}\\{\ensuremath{p}=$<0.000001$}} & \shortstack[l]{{−3,230.829，\ensuremath{p}=0}\\{[−4,375.868, −2,058.632]}} \\
+P80/P20，3 小时 & 下降压力 & \shortstack[l]{{62}\\{2,998}} & \shortstack[l]{{2,411.625}\\{\ensuremath{p}=0.000012}} & \shortstack[l]{{3,284.981\ (SE 451.255)}\\{[2,400.538, 4,169.424]}\\{\ensuremath{p}=$<0.000001$}} & \shortstack[l]{{3,230.829，\ensuremath{p}=0}\\{[2,058.632, 4,375.868]}} \\
+P90/P30，3 小时 & 需求变化 & \shortstack[l]{{52}\\{2,998}} & \shortstack[l]{{−351.151}\\{\ensuremath{p}=0.0967}} & \shortstack[l]{{−161.004\ (SE 165.054)}\\{[−484.504, 162.496]}\\{\ensuremath{p}=0.3293}} & \shortstack[l]{{−159.023，\ensuremath{p}=0.4933}\\{[−596.715, 277.718]}} \\
+P90/P30，3 小时 & 风电变化 & \shortstack[l]{{52}\\{2,998}} & \shortstack[l]{{396.508}\\{\ensuremath{p}=0.1280}} & \shortstack[l]{{469.430\ (SE 261.633)}\\{[−43.361, 982.220]}\\{\ensuremath{p}=0.0728}} & \shortstack[l]{{463.653，\ensuremath{p}=0.2093}\\{[−257.735, 1,205.596]}} \\
+P90/P30，3 小时 & 太阳能变化 & \shortstack[l]{{52}\\{2,998}} & \shortstack[l]{{1,435.526}\\{\ensuremath{p}=0.0156}} & \shortstack[l]{{2,432.920\ (SE 575.495)}\\{[1,304.970, 3,560.870]}\\{\ensuremath{p}=0.000024}} & \shortstack[l]{{2,402.982，\ensuremath{p}=0.0033}\\{[808.810, 3,853.324]}} \\
+P90/P30，3 小时 & 有符号爬坡 & \shortstack[l]{{52}\\{2,998}} & \shortstack[l]{{−2,183.184}\\{\ensuremath{p}=0.000389}} & \shortstack[l]{{−3,063.353\ (SE 514.433)}\\{[−4,071.624, −2,055.083]}\\{\ensuremath{p}=$<0.000001$}} & \shortstack[l]{{−3,025.658，\ensuremath{p}=0}\\{[−4,300.231, −1,677.376]}} \\
+\pagebreak[0]
+P90/P30，3 小时 & 下降压力 & \shortstack[l]{{52}\\{2,998}} & \shortstack[l]{{2,183.184}\\{\ensuremath{p}=0.000389}} & \shortstack[l]{{3,063.353\ (SE 514.433)}\\{[2,055.083, 4,071.624]}\\{\ensuremath{p}=$<0.000001$}} & \shortstack[l]{{3,025.658，\ensuremath{p}=0}\\{[1,677.376, 4,300.231]}} \\
+P95/P20，3 小时 & 需求变化 & \shortstack[l]{{16}\\{2,998}} & \shortstack[l]{{−372.239}\\{\ensuremath{p}=0.2626}} & \shortstack[l]{{−163.637\ (SE 312.798)}\\{[−776.709, 449.435]}\\{\ensuremath{p}=0.6009}} & \shortstack[l]{{−162.571，\ensuremath{p}=0.6413}\\{[−943.405, 523.776]}} \\
+P95/P20，3 小时 & 风电变化 & \shortstack[l]{{16}\\{2,998}} & \shortstack[l]{{290.991}\\{\ensuremath{p}=0.4932}} & \shortstack[l]{{321.693\ (SE 439.082)}\\{[−538.892, 1,182.278]}\\{\ensuremath{p}=0.4638}} & \shortstack[l]{{319.598，\ensuremath{p}=0.5560}\\{[−635.273, 1,395.072]}} \\
+P95/P20，3 小时 & 太阳能变化 & \shortstack[l]{{16}\\{2,998}} & \shortstack[l]{{1,637.181}\\{\ensuremath{p}=0.0991}} & \shortstack[l]{{2,501.656\ (SE 866.139)}\\{[804.054, 4,199.258]}\\{\ensuremath{p}=0.0039}} & \shortstack[l]{{2,485.362，\ensuremath{p}=0.0173}\\{[456.788, 4,170.026]}} \\
+P95/P20，3 小时 & 有符号爬坡 & \shortstack[l]{{16}\\{2,998}} & \shortstack[l]{{−2,300.411}\\{\ensuremath{p}=0.0311}} & \shortstack[l]{{−2,986.986\ (SE 772.923)}\\{[−4,501.888, −1,472.084]}\\{\ensuremath{p}=0.000111}} & \shortstack[l]{{−2,967.531，\ensuremath{p}=0}\\{[−4,760.174, −1,365.729]}} \\
+P95/P20，3 小时 & 下降压力 & \shortstack[l]{{16}\\{2,998}} & \shortstack[l]{{2,300.411}\\{\ensuremath{p}=0.0311}} & \shortstack[l]{{2,986.986\ (SE 772.923)}\\{[1,472.084, 4,501.888]}\\{\ensuremath{p}=0.000111}} & \shortstack[l]{{2,967.531，\ensuremath{p}=0}\\{[1,365.729, 4,760.174]}} \\
+\midrule
+\multicolumn{6}{l}{\textbf{B. 加入年份固定效应}}\\*
+窗口 & 路径 & 总小时 & 日期 & HC3 & 日期聚类 \\*
+\midrule
+1 小时 & 需求变化 & 3,009 & 1,006 & \shortstack[l]{{−155.637\ (SE 113.234)}\\{[−377.572, 66.298]}\\{\ensuremath{p}=0.1693}} & \shortstack[l]{{−155.637\ (SE 136.597)}\\{[−423.363, 112.088]}\\{\ensuremath{p}=0.2545}} \\
+1 小时 & 风电变化 & 3,009 & 1,006 & \shortstack[l]{{49.986\ (SE 118.000)}\\{[−181.289, 281.260]}\\{\ensuremath{p}=0.6719}} & \shortstack[l]{{49.986\ (SE 125.078)}\\{[−195.163, 295.134]}\\{\ensuremath{p}=0.6894}} \\
+1 小时 & 太阳能变化 & 3,009 & 1,006 & \shortstack[l]{{97.397\ (SE 151.499)}\\{[−199.536, 394.330]}\\{\ensuremath{p}=0.5203}} & \shortstack[l]{{97.397\ (SE 97.049)}\\{[−92.816, 287.610]}\\{\ensuremath{p}=0.3156}} \\
+1 小时 & 下降压力 & 3,009 & 1,006 & \shortstack[l]{{303.020\ (SE 181.698)}\\{[−53.103, 659.142]}\\{\ensuremath{p}=0.0954}} & \shortstack[l]{{303.020\ (SE 144.194)}\\{[20.404, 585.636]}\\{\ensuremath{p}=0.0356}} \\
+3 小时 & 需求变化 & 2,998 & 1,000 & \shortstack[l]{{−555.820\ (SE 214.885)}\\{[−976.986, −134.654]}\\{\ensuremath{p}=0.0097}} & \shortstack[l]{{−555.820\ (SE 281.460)}\\{[−1,107.471, −4.169]}\\{\ensuremath{p}=0.0483}} \\
+3 小时 & 风电变化 & 2,998 & 1,000 & \shortstack[l]{{182.416\ (SE 300.785)}\\{[−407.112, 771.944]}\\{\ensuremath{p}=0.5442}} & \shortstack[l]{{182.416\ (SE 404.611)}\\{[−610.608, 975.440]}\\{\ensuremath{p}=0.6521}} \\
+3 小时 & 太阳能变化 & 2,998 & 1,000 & \shortstack[l]{{−32.087\ (SE 348.998)}\\{[−716.111, 651.937]}\\{\ensuremath{p}=0.9267}} & \shortstack[l]{{−32.087\ (SE 362.270)}\\{[−742.123, 677.949]}\\{\ensuremath{p}=0.9294}} \\
+3 小时 & 下降压力 & 2,998 & 1,000 & \shortstack[l]{{706.149\ (SE 438.733)}\\{[−153.751, 1,566.050]}\\{\ensuremath{p}=0.1075}} & \shortstack[l]{{706.149\ (SE 482.780)}\\{[−240.083, 1,652.381]}\\{\ensuremath{p}=0.1436}} \\
+\pagebreak[0]
+4 小时 & 需求变化 & 2,992 & 1,000 & \shortstack[l]{{−740.978\ (SE 278.125)}\\{[−1,286.094, −195.862]}\\{\ensuremath{p}=0.0077}} & \shortstack[l]{{−740.978\ (SE 381.354)}\\{[−1,488.417, 6.461]}\\{\ensuremath{p}=0.0520}} \\
+4 小时 & 风电变化 & 2,992 & 1,000 & \shortstack[l]{{203.117\ (SE 407.041)}\\{[−594.670, 1,000.903]}\\{\ensuremath{p}=0.6178}} & \shortstack[l]{{203.117\ (SE 565.654)}\\{[−905.544, 1,311.778]}\\{\ensuremath{p}=0.7195}} \\
+4 小时 & 太阳能变化 & 2,992 & 1,000 & \shortstack[l]{{−63.673\ (SE 352.617)}\\{[−754.789, 627.443]}\\{\ensuremath{p}=0.8567}} & \shortstack[l]{{−63.673\ (SE 368.288)}\\{[−785.504, 658.157]}\\{\ensuremath{p}=0.8627}} \\
+4 小时 & 下降压力 & 2,992 & 1,000 & \shortstack[l]{{880.422\ (SE 469.594)}\\{[−39.965, 1,800.809]}\\{\ensuremath{p}=0.0608}} & \shortstack[l]{{880.422\ (SE 551.188)}\\{[−199.888, 1,960.731]}\\{\ensuremath{p}=0.1102}} \\
+\midrule
+\multicolumn{6}{l}{\textbf{C. NOAA 湿球重测}}\\*
+测量 & 结果 & 总小时 & 事件 & HC3 & 条件日期区块 \\*
+\midrule
+NOAA 湿球 & 太阳能变化 & 2,998 & 25 & \shortstack[l]{{2,451.991\ (SE 947.438)}\\{[595.046, 4,308.936]}\\{\ensuremath{p}=0.0097}} & \shortstack[l]{{2,425.671，\ensuremath{p}=0.0753}\\{[−219.128, 4,789.745]}} \\
+\midrule
+\multicolumn{6}{l}{\textbf{D. 压力回归的逐项控制}}\\*
+模型 & 系数 & 总小时 & 事件 & HC3 SE 与 95\% CI & $p$ \\*
+\midrule
+事件与时间固定效应 & 2,520.330 & 2,998 & 33 & \shortstack[l]{{SE 647.784}\\{[1,250.698, 3,789.963]}} & 0.000100 \\
+加入需求变化 & 2,233.643 & 2,998 & 33 & \shortstack[l]{{SE 615.558}\\{[1,027.171, 3,440.115]}} & 0.000285 \\
+加入三项变化 & $8.19\times10^{-12}$ & 2,998 & 33 & \shortstack[l]{{SE $3.25\times10^{-12}$}\\{$[1.83,14.55]\times10^{-12}$}} & 0.0116 \\
+\end{longtable}
+\noindent 点估计和区间单位均为 MW。A 的第一、第二分位分别为湿球和风电出力阈值。B 保留月--小时固定效应。D 同时控制三项变化后，接近零的系数和相应推断量反映代数恒等式下的数值精度。\par
+\endgroup
+
+将天气状态与结果起点错开一小时时，太阳能变化差的条件区块估计约为 2,095.9 MW（95\% CI [1,154.5, 3,169.7]）。该规格的时间偏移方向、事件数和 HC3 估计尚未确认。
+
+表~\ref{stab:bounds} 和图~\ref{sfig:bounds} 报告反证检验结果。点估计与表~\ref{stab:formation} 对应，日期重抽样所得区间可有小幅差异。需求路径比较的是未来需求变化的正向上界，需求项进入压力恒等式时带负号。风电路径将同一起点的三种变化速率取等权平均，以预设等效带判定大幅变化范围。
+
+\begingroup\footnotesize
+\setlength{\tabcolsep}{3.2pt}
+\renewcommand{\arraystretch}{1.13}
+\setlength{\LTcapwidth}{\linewidth}
+\begin{longtable}{@{}llllll@{}}
+\caption{热负荷持续与大幅风电恢复的区间判据}\label{stab:bounds}\\
+\toprule
+\endfirsthead
+\multicolumn{6}{l}{表~\thetable\ （续）}\\
+\toprule
+\endhead
+\midrule
+\multicolumn{6}{r}{接下页}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\multicolumn{6}{l}{\textbf{A. 热负荷持续（MW）}}\\*
+规格 & \shortstack[l]{{事件}\\{总小时}} & 月--小时 HC3 & 条件日期区块 & 区块区间上界 & HC3 上界低于判据 \\*
+\midrule
+P90/P20，1 小时 & \shortstack[l]{{33}\\{3,009}} & \shortstack[l]{{−96.079\ (SE 111.040)}\\{[−313.713, 121.554]}\\{\ensuremath{p}=0.3869}} & \shortstack[l]{{−95.284，\ensuremath{p}=0.5133}\\{[−365.885, 182.141]}} & 低于判据 & 是 \\
+P90/P20，3 小时 & \shortstack[l]{{33}\\{2,998}} & \shortstack[l]{{−322.515\ (SE 207.778)}\\{[−729.752, 84.722]}\\{\ensuremath{p}=0.1206}} & \shortstack[l]{{−319.843，\ensuremath{p}=0.2667}\\{[−850.480, 242.224]}} & 低于判据 & 是 \\
+P90/P20，4 小时 & \shortstack[l]{{33}\\{2,992}} & \shortstack[l]{{−471.440\ (SE 259.681)}\\{[−980.406, 37.527]}\\{\ensuremath{p}=0.0695}} & \shortstack[l]{{−467.524，\ensuremath{p}=0.2040}\\{[−1,134.251, 253.957]}} & 低于判据 & 是 \\
+P80/P20，3 小时 & \shortstack[l]{{62}\\{2,998}} & \shortstack[l]{{−38.443\ (SE 144.469)}\\{[−321.597, 244.711]}\\{\ensuremath{p}=0.7902}} & \shortstack[l]{{−37.809，\ensuremath{p}=0.8480}\\{[−424.134, 355.351]}} & 超过判据 & 是 \\
+P90/P30，3 小时 & \shortstack[l]{{52}\\{2,998}} & \shortstack[l]{{−161.004\ (SE 165.054)}\\{[−484.504, 162.496]}\\{\ensuremath{p}=0.3293}} & \shortstack[l]{{−159.023，\ensuremath{p}=0.5187}\\{[−600.584, 302.876]}} & 低于判据 & 是 \\
+P95/P20，3 小时 & \shortstack[l]{{16}\\{2,998}} & \shortstack[l]{{−163.637\ (SE 312.798)}\\{[−776.709, 449.435]}\\{\ensuremath{p}=0.6009}} & \shortstack[l]{{−162.571，\ensuremath{p}=0.6500}\\{[−957.004, 531.587]}} & 超过判据 & 否 \\
+\midrule
+\multicolumn{6}{l}{\textbf{B. 风电变化速率（MW/h）}}\\*
+规格 & \shortstack[l]{{事件}\\{总小时}} & 月--小时 HC3 & 条件日期区块 & 区块区间位置 &  \\*
+\midrule
+P90/P20 & \shortstack[l]{{33}\\{2,992}} & \shortstack[l]{{24.485\ (SE 100.408)}\\{[−172.311, 221.282]}\\{\ensuremath{p}=0.8073}} & \shortstack[l]{{24.282，\ensuremath{p}=0.8307}\\{[−208.011, 321.872]}} & 落入等效带 & — \\
+P80/P20 & \shortstack[l]{{62}\\{2,992}} & \shortstack[l]{{9.112\ (SE 80.271)}\\{[−148.216, 166.440]}\\{\ensuremath{p}=0.9096}} & \shortstack[l]{{8.961，\ensuremath{p}=0.9500}\\{[−215.044, 237.222]}} & 落入等效带 & — \\
+P90/P30 & \shortstack[l]{{52}\\{2,992}} & \shortstack[l]{{143.264\ (SE 81.326)}\\{[−16.133, 302.660]}\\{\ensuremath{p}=0.0781}} & \shortstack[l]{{141.498，\ensuremath{p}=0.2213}\\{[−80.657, 380.033]}} & 落入等效带 & — \\
+P90/P10 & \shortstack[l]{{14}\\{2,992}} & \shortstack[l]{{11.172\ (SE 140.607)}\\{[−264.413, 286.757]}\\{\ensuremath{p}=0.9367}} & \shortstack[l]{{11.112，\ensuremath{p}=0.9580}\\{[−273.731, 336.201]}} & 落入等效带 & — \\
+P95/P20 & \shortstack[l]{{16}\\{2,992}} & \shortstack[l]{{118.274\ (SE 150.084)}\\{[−175.885, 412.432]}\\{\ensuremath{p}=0.4307}} & \shortstack[l]{{117.502，\ensuremath{p}=0.4887}\\{[−227.254, 480.664]}} & 落入等效带 & — \\
+\end{longtable}
+\noindent A 的正向需求变化判据为 +306.94 MW。B 的等效范围为 $\pm500$ MW/h，依据条件日期区块区间是否整体落在范围内。\par
+\endgroup
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics{build/supplementary/sup_formation_bounds.pdf}
+  \caption{热负荷持续和大幅风电恢复的反证范围。点为条件调整日期区块估计，线为 95\% CI。括号为事件小时数。A 的虚线为 +306.94 MW 上界判据，方点表示区间上界超出判据。B 的浅色带为 ±500 MW/h 等效范围。空心点表示少于 20 个事件。各行总样本量见表~\ref{stab:bounds}。}
+  \label{sfig:bounds}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics{build/supplementary/sup_solar_sensitivity.pdf}
+  \caption{三小时太阳能变化差在替代阈值、年份固定效应和 NOAA 湿球重测下的估计。括号为事件小时数，每个规格共 2,998 小时。圆点、方点和三角分别对应条件日期区块、HC3 及当地日期聚类点估计，线为相应的 95\% CI。}
+  \label{sfig:solar}
+\end{figure}
+
+\FloatBarrier
+\section{缓解条件的稳健性和验证}
+
+表~\ref{stab:moderation} 按结果口径、窗口与风速代理报告全部暖季规格，并列出严格晚间、年份效应和 NOAA 重测。图~\ref{sfig:wind-robust} 展示暖季主结果口径的聚类区间。图~\ref{sfig:noaa-wind} 展示替代湿球和风速测量的结果。时点风速的主模型使用暖季全部小时，以高湿球阈值划分暴露。
+
+\begingroup\footnotesize
+\setlength{\tabcolsep}{3.2pt}
+\renewcommand{\arraystretch}{1.13}
+\setlength{\LTcapwidth}{\linewidth}
+\begin{longtable}{@{}llrrrll@{}}
+\caption{时点风速调节效应的稳健性和测量替换}\label{stab:moderation}\\
+\toprule
+\endfirsthead
+\multicolumn{7}{l}{表~\thetable\ （续）}\\
+\toprule
+\endhead
+\midrule
+\multicolumn{7}{r}{接下页}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\multicolumn{7}{l}{\textbf{A. 暖季全部小时}}\\*
+结果口径和窗口 & 风速代理 & 总小时 & 高湿球 & 日期 & HC3 & 日期聚类 \\*
+\midrule
+扣除风光，1 小时 & 中位数 & 24,119 & 1,896 & 1,007 & \shortstack[l]{{−145.416\ (SE 29.657)}\\{[−203.543, −87.288]}\\{\ensuremath{p}=$<0.000001$}} & \shortstack[l]{{−145.416\ (SE 44.579)}\\{[−232.789, −58.042]}\\{\ensuremath{p}=0.0011}} \\
+扣除风光，1 小时 & 均值 & 24,119 & 1,896 & 1,007 & \shortstack[l]{{−104.577\ (SE 30.812)}\\{[−164.968, −44.186]}\\{\ensuremath{p}=0.000689}} & \shortstack[l]{{−104.577\ (SE 47.776)}\\{[−198.216, −10.938]}\\{\ensuremath{p}=0.0286}} \\
+扣除风光，1 小时 & P10 & 24,119 & 1,896 & 1,007 & \shortstack[l]{{−131.150\ (SE 29.752)}\\{[−189.462, −72.838]}\\{\ensuremath{p}=0.000010}} & \shortstack[l]{{−131.150\ (SE 46.510)}\\{[−222.308, −39.992]}\\{\ensuremath{p}=0.0048}} \\
+扣除风光，3 小时 & 中位数 & 24,093 & 1,893 & 1,007 & \shortstack[l]{{−350.353\ (SE 79.387)}\\{[−505.949, −194.757]}\\{\ensuremath{p}=0.000010}} & \shortstack[l]{{−350.353\ (SE 146.400)}\\{[−637.292, −63.414]}\\{\ensuremath{p}=0.0167}} \\
+扣除风光，3 小时 & 均值 & 24,093 & 1,893 & 1,007 & \shortstack[l]{{−231.732\ (SE 83.286)}\\{[−394.969, −68.495]}\\{\ensuremath{p}=0.0054}} & \shortstack[l]{{−231.732\ (SE 156.578)}\\{[−538.619, 75.155]}\\{\ensuremath{p}=0.1389}} \\
+扣除风光，3 小时 & P10 & 24,093 & 1,893 & 1,007 & \shortstack[l]{{−273.820\ (SE 80.724)}\\{[−432.036, −115.605]}\\{\ensuremath{p}=0.000694}} & \shortstack[l]{{−273.820\ (SE 150.708)}\\{[−569.203, 21.563]}\\{\ensuremath{p}=0.0692}} \\
+扣除风光，4 小时 & 中位数 & 24,080 & 1,891 & 1,007 & \shortstack[l]{{−382.929\ (SE 100.842)}\\{[−580.577, −185.282]}\\{\ensuremath{p}=0.000146}} & \shortstack[l]{{−382.929\ (SE 196.250)}\\{[−767.573, 1.715]}\\{\ensuremath{p}=0.0510}} \\
+扣除风光，4 小时 & 均值 & 24,080 & 1,891 & 1,007 & \shortstack[l]{{−236.114\ (SE 105.766)}\\{[−443.412, −28.817]}\\{\ensuremath{p}=0.0256}} & \shortstack[l]{{−236.114\ (SE 207.715)}\\{[−643.227, 170.999]}\\{\ensuremath{p}=0.2557}} \\
+\pagebreak[0]
+扣除风光，4 小时 & P10 & 24,080 & 1,891 & 1,007 & \shortstack[l]{{−261.380\ (SE 102.093)}\\{[−461.478, −61.282]}\\{\ensuremath{p}=0.0105}} & \shortstack[l]{{−261.380\ (SE 198.406)}\\{[−650.248, 127.488]}\\{\ensuremath{p}=0.1877}} \\
+仅扣风电，1 小时 & 中位数 & 24,119 & 1,896 & 1,007 & \shortstack[l]{{−183.140\ (SE 24.491)}\\{[−231.142, −135.139]}\\{\ensuremath{p}=$<0.000001$}} & \shortstack[l]{{−183.140\ (SE 40.674)}\\{[−262.860, −103.421]}\\{\ensuremath{p}=0.000007}} \\
+仅扣风电，1 小时 & 均值 & 24,119 & 1,896 & 1,007 & \shortstack[l]{{−170.417\ (SE 25.878)}\\{[−221.138, −119.696]}\\{\ensuremath{p}=$<0.000001$}} & \shortstack[l]{{−170.417\ (SE 44.052)}\\{[−256.757, −84.076]}\\{\ensuremath{p}=0.000109}} \\
+仅扣风电，1 小时 & P10 & 24,119 & 1,896 & 1,007 & \shortstack[l]{{−163.047\ (SE 25.512)}\\{[−213.050, −113.044]}\\{\ensuremath{p}=$<0.000001$}} & \shortstack[l]{{−163.047\ (SE 44.517)}\\{[−250.300, −75.795]}\\{\ensuremath{p}=0.000250}} \\
+仅扣风电，3 小时 & 中位数 & 24,093 & 1,893 & 1,007 & \shortstack[l]{{−471.169\ (SE 62.056)}\\{[−592.796, −349.541]}\\{\ensuremath{p}=$<0.000001$}} & \shortstack[l]{{−471.169\ (SE 113.852)}\\{[−694.314, −248.023]}\\{\ensuremath{p}=0.000035}} \\
+仅扣风电，3 小时 & 均值 & 24,093 & 1,893 & 1,007 & \shortstack[l]{{−452.857\ (SE 65.201)}\\{[−580.649, −325.065]}\\{\ensuremath{p}=$<0.000001$}} & \shortstack[l]{{−452.857\ (SE 122.514)}\\{[−692.980, −212.734]}\\{\ensuremath{p}=0.000219}} \\
+仅扣风电，3 小时 & P10 & 24,093 & 1,893 & 1,007 & \shortstack[l]{{−402.234\ (SE 63.676)}\\{[−527.038, −277.430]}\\{\ensuremath{p}=$<0.000001$}} & \shortstack[l]{{−402.234\ (SE 120.835)}\\{[−639.065, −165.403]}\\{\ensuremath{p}=0.000872}} \\
+仅扣风电，4 小时 & 中位数 & 24,080 & 1,891 & 1,007 & \shortstack[l]{{−550.385\ (SE 75.898)}\\{[−699.142, −401.629]}\\{\ensuremath{p}=$<0.000001$}} & \shortstack[l]{{−550.385\ (SE 140.136)}\\{[−825.046, −275.724]}\\{\ensuremath{p}=0.000086}} \\
+\pagebreak[0]
+仅扣风电，4 小时 & 均值 & 24,080 & 1,891 & 1,007 & \shortstack[l]{{−536.507\ (SE 79.715)}\\{[−692.746, −380.268]}\\{\ensuremath{p}=$<0.000001$}} & \shortstack[l]{{−536.507\ (SE 150.186)}\\{[−830.867, −242.147]}\\{\ensuremath{p}=0.000354}} \\
+仅扣风电，4 小时 & P10 & 24,080 & 1,891 & 1,007 & \shortstack[l]{{−457.555\ (SE 77.428)}\\{[−609.311, −305.798]}\\{\ensuremath{p}=$<0.000001$}} & \shortstack[l]{{−457.555\ (SE 146.540)}\\{[−744.767, −170.342]}\\{\ensuremath{p}=0.0018}} \\
+需求变化压力，1 小时 & 中位数 & 24,119 & 1,896 & 1,007 & \shortstack[l]{{−49.167\ (SE 13.172)}\\{[−74.984, −23.351]}\\{\ensuremath{p}=0.000189}} & \shortstack[l]{{−49.167\ (SE 20.298)}\\{[−88.950, −9.384]}\\{\ensuremath{p}=0.0154}} \\
+需求变化压力，1 小时 & 均值 & 24,119 & 1,896 & 1,007 & \shortstack[l]{{−49.526\ (SE 14.221)}\\{[−77.399, −21.653]}\\{\ensuremath{p}=0.000497}} & \shortstack[l]{{−49.526\ (SE 22.046)}\\{[−92.736, −6.316]}\\{\ensuremath{p}=0.0247}} \\
+需求变化压力，1 小时 & P10 & 24,119 & 1,896 & 1,007 & \shortstack[l]{{−48.892\ (SE 13.391)}\\{[−75.137, −22.647]}\\{\ensuremath{p}=0.000261}} & \shortstack[l]{{−48.892\ (SE 21.317)}\\{[−90.673, −7.111]}\\{\ensuremath{p}=0.0218}} \\
+需求变化压力，3 小时 & 中位数 & 24,093 & 1,893 & 1,007 & \shortstack[l]{{−189.019\ (SE 32.672)}\\{[−253.055, −124.983]}\\{\ensuremath{p}=$<0.000001$}} & \shortstack[l]{{−189.019\ (SE 55.549)}\\{[−297.893, −80.145]}\\{\ensuremath{p}=0.000667}} \\
+需求变化压力，3 小时 & 均值 & 24,093 & 1,893 & 1,007 & \shortstack[l]{{−188.722\ (SE 35.156)}\\{[−257.626, −119.819]}\\{\ensuremath{p}=$<0.000001$}} & \shortstack[l]{{−188.722\ (SE 59.081)}\\{[−304.520, −72.925]}\\{\ensuremath{p}=0.0014}} \\
+需求变化压力，3 小时 & P10 & 24,093 & 1,893 & 1,007 & \shortstack[l]{{−160.643\ (SE 33.638)}\\{[−226.572, −94.714]}\\{\ensuremath{p}=0.000002}} & \shortstack[l]{{−160.643\ (SE 58.309)}\\{[−274.926, −46.360]}\\{\ensuremath{p}=0.0059}} \\
+\pagebreak[0]
+需求变化压力，4 小时 & 中位数 & 24,080 & 1,891 & 1,007 & \shortstack[l]{{−251.504\ (SE 39.436)}\\{[−328.796, −174.211]}\\{\ensuremath{p}=$<0.000001$}} & \shortstack[l]{{−251.504\ (SE 70.372)}\\{[−389.430, −113.578]}\\{\ensuremath{p}=0.000352}} \\
+需求变化压力，4 小时 & 均值 & 24,080 & 1,891 & 1,007 & \shortstack[l]{{−249.976\ (SE 42.383)}\\{[−333.045, −166.908]}\\{\ensuremath{p}=$<0.000001$}} & \shortstack[l]{{−249.976\ (SE 74.507)}\\{[−396.008, −103.945]}\\{\ensuremath{p}=0.000793}} \\
+需求变化压力，4 小时 & P10 & 24,080 & 1,891 & 1,007 & \shortstack[l]{{−201.724\ (SE 40.923)}\\{[−281.931, −121.517]}\\{\ensuremath{p}=$<0.000001$}} & \shortstack[l]{{−201.724\ (SE 73.455)}\\{[−345.694, −57.754]}\\{\ensuremath{p}=0.0060}} \\
+\midrule
+\multicolumn{7}{l}{\textbf{B. 严格晚间、年份效应及替代测量}}\\*
+结果口径和窗口 & 风速代理 & 总小时 & 高湿球 & 日期 & HC3 & 日期聚类 \\*
+\midrule
+严格晚间，1 小时 & 中位数 & 3,009 & 280 & — & \shortstack[l]{{−480.199\ (SE 131.200)}\\{[−737.347, −223.051]}\\{\ensuremath{p}=0.000252}} & — \\
+严格晚间，3 小时 & 中位数 & 2,998 & 277 & — & \shortstack[l]{{−442.792\ (SE 315.814)}\\{[−1,061.776, 176.191]}\\{\ensuremath{p}=0.1609}} & — \\
+严格晚间，4 小时 & 中位数 & 2,992 & 277 & — & \shortstack[l]{{−276.482\ (SE 322.443)}\\{[−908.459, 355.495]}\\{\ensuremath{p}=0.3912}} & — \\
+年份固定效应，3 小时 & 中位数 & 24,093 & 1,893 & 1,007 & \shortstack[l]{{−348.271\ (SE 79.578)}\\{[−504.241, −192.302]}\\{\ensuremath{p}=0.000012}} & \shortstack[l]{{−348.271\ (SE 146.953)}\\{[−636.293, −60.250]}\\{\ensuremath{p}=0.0178}} \\
+NOAA 重测，3 小时 & 中位数 & 24,078 & 3,470 & — & \shortstack[l]{{−407.244\ (SE 70.656)}\\{[−545.727, −268.760]}\\{\ensuremath{p}=$<0.000001$}} & \shortstack[l]{{−407.244\ (SE 105.542)}\\{[−614.103, −200.384]}\\{\ensuremath{p}=0.000114}} \\
+\end{longtable}
+\noindent 系数以 MW/SD 计。日期列的长横线表示该规格的日期数未报告。严格晚间规格只提供 HC3 推断。NOAA 重测沿用 EIA 残余需求结果。\par
+\endgroup
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{build/localized/rq5_wind_robustness.pdf}
+  \caption{暖季时点风速交互在不同窗口和风速代理下的结果。点和横线为交互系数及当地日期聚类 95\% CI，单位 MW/SD。1、3、4 小时窗口分别为 24,119、24,093、24,080 小时，高湿球小时分别为 1,896、1,893、1,891。}
+  \label{sfig:wind-robust}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{build/localized/rq5_noaa_validation.pdf}
+  \caption{NOAA 湿球和风速重测的交互估计。24,078 个暖季小时包括 3,470 个高湿球小时。点为同一个模型系数，横线为 HC3 或当地日期聚类 95\% CI。结果变量沿用 EIA 残余需求压力。}
+  \label{sfig:noaa-wind}
+\end{figure}
+
+表~\ref{stab:buffers} 报告净风光正增量、仅风电正增量及站间风速离散度的完整结果。图~\ref{sfig:buffers} 对比净风光正增量与离散度的日期聚类区间。风光增量发生在结果窗口内，并进入压力恒等式。储能、需求响应和辅助服务未估计，因为缺少与暴露时点匹配的运行记录。
+
+\begingroup\footnotesize
+\setlength{\tabcolsep}{3.2pt}
+\renewcommand{\arraystretch}{1.13}
+\setlength{\LTcapwidth}{\linewidth}
+\begin{longtable}{@{}llrrrll@{}}
+\caption{未来可再生能源正增量及风速离散度的交互}\label{stab:buffers}\\
+\toprule
+\endfirsthead
+\multicolumn{7}{l}{表~\thetable\ （续）}\\
+\toprule
+\endhead
+\midrule
+\multicolumn{7}{r}{接下页}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\multicolumn{7}{l}{\textbf{A. 风光正净增量（MW/GW）}}\\*
+代理量 & 阈值 & 小时 & 总小时 & 事件 & HC3 & 日期聚类 \\*
+\midrule
+合计正增量 & P90/P20 & 1 & 3,009 & 33 & \shortstack[l]{{−304.082\ (SE 838.700)}\\{[−1,947.903, 1,339.740]}\\{\ensuremath{p}=0.7169}} & \shortstack[l]{{−304.082\ (SE 521.748)}\\{[−1,326.689, 718.526]}\\{\ensuremath{p}=0.5600}} \\
+合计正增量 & P90/P20 & 3 & 2,998 & 33 & \shortstack[l]{{306.203\ (SE 454.769)}\\{[−585.128, 1,197.534]}\\{\ensuremath{p}=0.5007}} & \shortstack[l]{{306.203\ (SE 470.515)}\\{[−615.989, 1,228.395]}\\{\ensuremath{p}=0.5152}} \\
+合计正增量 & P90/P20 & 4 & 2,992 & 33 & \shortstack[l]{{−213.686\ (SE 264.560)}\\{[−732.215, 304.842]}\\{\ensuremath{p}=0.4193}} & \shortstack[l]{{−213.686\ (SE 292.025)}\\{[−786.046, 358.673]}\\{\ensuremath{p}=0.4643}} \\
+合计正增量 & P80/P20 & 1 & 3,009 & 62 & \shortstack[l]{{−186.702\ (SE 458.786)}\\{[−1,085.906, 712.503]}\\{\ensuremath{p}=0.6840}} & \shortstack[l]{{−186.702\ (SE 364.765)}\\{[−901.627, 528.224]}\\{\ensuremath{p}=0.6088}} \\
+合计正增量 & P80/P20 & 3 & 2,998 & 62 & \shortstack[l]{{−366.363\ (SE 222.220)}\\{[−801.907, 69.180]}\\{\ensuremath{p}=0.0992}} & \shortstack[l]{{−366.363\ (SE 224.002)}\\{[−805.400, 72.673]}\\{\ensuremath{p}=0.1019}} \\
+合计正增量 & P80/P20 & 4 & 2,992 & 62 & \shortstack[l]{{−408.520\ (SE 144.546)}\\{[−691.825, −125.215]}\\{\ensuremath{p}=0.0047}} & \shortstack[l]{{−408.520\ (SE 159.858)}\\{[−721.835, −95.204]}\\{\ensuremath{p}=0.0106}} \\
+合计正增量 & P95/P20 & 1 & 3,009 & 16 & \shortstack[l]{{−509.951\ (SE 1,866.469)}\\{[−4,168.164, 3,148.262]}\\{\ensuremath{p}=0.7847}} & \shortstack[l]{{−509.951\ (SE 518.668)}\\{[−1,526.521, 506.620]}\\{\ensuremath{p}=0.3255}} \\
+合计正增量 & P95/P20 & 3 & 2,998 & 16 & \shortstack[l]{{−342.473\ (SE 445.917)}\\{[−1,216.454, 531.508]}\\{\ensuremath{p}=0.4425}} & \shortstack[l]{{−342.473\ (SE 404.607)}\\{[−1,135.487, 450.542]}\\{\ensuremath{p}=0.3973}} \\
+\pagebreak[0]
+合计正增量 & P95/P20 & 4 & 2,992 & 16 & \shortstack[l]{{−635.485\ (SE 266.831)}\\{[−1,158.463, −112.506]}\\{\ensuremath{p}=0.0172}} & \shortstack[l]{{−635.485\ (SE 270.546)}\\{[−1,165.744, −105.225]}\\{\ensuremath{p}=0.0188}} \\
+\midrule
+\multicolumn{7}{l}{\textbf{B. 风电正增量（MW/GW）}}\\*
+代理量 & 阈值 & 小时 & 总小时 & 事件 & HC3 & 日期聚类 \\*
+\midrule
+风电正增量 & P90/P20 & 1 & 3,009 & 33 & \shortstack[l]{{−816.410\ (SE 622.692)}\\{[−2,036.864, 404.045]}\\{\ensuremath{p}=0.1898}} & \shortstack[l]{{−816.410\ (SE 647.447)}\\{[−2,085.382, 452.563]}\\{\ensuremath{p}=0.2073}} \\
+风电正增量 & P90/P20 & 3 & 2,998 & 33 & \shortstack[l]{{−1,223.147\ (SE 453.103)}\\{[−2,111.213, −335.080]}\\{\ensuremath{p}=0.0069}} & \shortstack[l]{{−1,223.147\ (SE 545.447)}\\{[−2,292.204, −154.089]}\\{\ensuremath{p}=0.0249}} \\
+风电正增量 & P90/P20 & 4 & 2,992 & 33 & \shortstack[l]{{−1,015.660\ (SE 307.684)}\\{[−1,618.709, −412.611]}\\{\ensuremath{p}=0.000963}} & \shortstack[l]{{−1,015.660\ (SE 380.511)}\\{[−1,761.448, −269.872]}\\{\ensuremath{p}=0.0076}} \\
+风电正增量 & P80/P20 & 1 & 3,009 & 62 & \shortstack[l]{{−207.456\ (SE 405.818)}\\{[−1,002.844, 587.933]}\\{\ensuremath{p}=0.6092}} & \shortstack[l]{{−207.456\ (SE 451.075)}\\{[−1,091.547, 676.635]}\\{\ensuremath{p}=0.6456}} \\
+风电正增量 & P80/P20 & 3 & 2,998 & 62 & \shortstack[l]{{−559.140\ (SE 270.610)}\\{[−1,089.526, −28.754]}\\{\ensuremath{p}=0.0388}} & \shortstack[l]{{−559.140\ (SE 349.686)}\\{[−1,244.511, 126.232]}\\{\ensuremath{p}=0.1098}} \\
+风电正增量 & P80/P20 & 4 & 2,992 & 62 & \shortstack[l]{{−498.831\ (SE 202.287)}\\{[−895.306, −102.355]}\\{\ensuremath{p}=0.0137}} & \shortstack[l]{{−498.831\ (SE 260.680)}\\{[−1,009.755, 12.093]}\\{\ensuremath{p}=0.0557}} \\
+风电正增量 & P95/P20 & 1 & 3,009 & 16 & \shortstack[l]{{−182.709\ (SE 376.557)}\\{[−920.747, 555.328]}\\{\ensuremath{p}=0.6275}} & \shortstack[l]{{−182.709\ (SE 323.493)}\\{[−816.744, 451.325]}\\{\ensuremath{p}=0.5722}} \\
+风电正增量 & P95/P20 & 3 & 2,998 & 16 & \shortstack[l]{{−969.602\ (SE 501.260)}\\{[−1,952.055, 12.850]}\\{\ensuremath{p}=0.0531}} & \shortstack[l]{{−969.602\ (SE 499.173)}\\{[−1,947.963, 8.758]}\\{\ensuremath{p}=0.0521}} \\
+\pagebreak[0]
+风电正增量 & P95/P20 & 4 & 2,992 & 16 & \shortstack[l]{{−820.786\ (SE 363.761)}\\{[−1,533.745, −107.828]}\\{\ensuremath{p}=0.0240}} & \shortstack[l]{{−820.786\ (SE 378.599)}\\{[−1,562.826, −78.747]}\\{\ensuremath{p}=0.0302}} \\
+\midrule
+\multicolumn{7}{l}{\textbf{C. 站点风速离散程度（MW 每 1 m/s）}}\\*
+代理量 & 阈值 & 小时 & 总小时 & 事件 & HC3 & 日期聚类 \\*
+\midrule
+标准差 & P90/P20 & 3 & 2,998 & 33 & \shortstack[l]{{−130.384\ (SE 904.463)}\\{[−1,903.098, 1,642.330]}\\{\ensuremath{p}=0.8854}} & \shortstack[l]{{−130.384\ (SE 842.535)}\\{[−1,781.723, 1,520.955]}\\{\ensuremath{p}=0.8770}} \\
+四分位距 & P90/P20 & 3 & 2,998 & 33 & \shortstack[l]{{−696.178\ (SE 1,035.232)}\\{[−2,725.195, 1,332.839]}\\{\ensuremath{p}=0.5013}} & \shortstack[l]{{−696.178\ (SE 866.919)}\\{[−2,395.307, 1,002.951]}\\{\ensuremath{p}=0.4219}} \\
+标准差 & P80/P20 & 3 & 2,998 & 62 & \shortstack[l]{{−375.772\ (SE 788.432)}\\{[−1,921.069, 1,169.526]}\\{\ensuremath{p}=0.6336}} & \shortstack[l]{{−375.772\ (SE 856.756)}\\{[−2,054.983, 1,303.440]}\\{\ensuremath{p}=0.6610}} \\
+四分位距 & P80/P20 & 3 & 2,998 & 62 & \shortstack[l]{{−556.984\ (SE 669.324)}\\{[−1,868.835, 754.866]}\\{\ensuremath{p}=0.4053}} & \shortstack[l]{{−556.984\ (SE 640.270)}\\{[−1,811.891, 697.922]}\\{\ensuremath{p}=0.3843}} \\
+标准差 & P95/P20 & 3 & 2,998 & 16 & \shortstack[l]{{−1,023.601\ (SE 1,395.837)}\\{[−3,759.391, 1,712.189]}\\{\ensuremath{p}=0.4634}} & \shortstack[l]{{−1,023.601\ (SE 1,169.773)}\\{[−3,316.314, 1,269.112]}\\{\ensuremath{p}=0.3816}} \\
+四分位距 & P95/P20 & 3 & 2,998 & 16 & \shortstack[l]{{−799.677\ (SE 1,514.113)}\\{[−3,767.285, 2,167.930]}\\{\ensuremath{p}=0.5974}} & \shortstack[l]{{−799.677\ (SE 1,210.606)}\\{[−3,172.421, 1,573.067]}\\{\ensuremath{p}=0.5089}} \\
+\end{longtable}
+\noindent A、B 的增量以 GW 计。C 的交互系数表示风速离散度每增加 1 m/s 时，事件与对照组压力差的变化（MW）。储能、需求响应及辅助服务缺少实际运行记录，未估计。\par
+\endgroup
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics{build/supplementary/sup_mitigation_candidates.pdf}
+  \caption{未来风光净增量与风速空间离散度的交互结果。点为交互系数，线为当地日期聚类 95\% CI。P90、P80、P95 湿球阈值分别对应 33、62、16 个复合事件，各规格均使用 P20 低风电阈值。面板 A 的 1、3、4 小时窗口分别有 3,009、2,998、2,992 个小时。面板 B 使用 2,998 个三小时窗口。}
+  \label{sfig:buffers}
+\end{figure}
+
+\FloatBarrier
+
+\end{document}

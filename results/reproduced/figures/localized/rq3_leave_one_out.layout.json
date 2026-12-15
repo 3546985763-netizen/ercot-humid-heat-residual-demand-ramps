@@ -1,0 +1,10 @@
+{
+  "text_pairs_checked": 105,
+  "potential_collisions": [],
+  "text_outside_page": [
+    "5000"
+  ],
+  "arrow_text_intersections": [],
+  "anchored_connections": [],
+  "scope": "Rendered text bounds, arrow paths and page bounds. Candidate intersections need inspection; no aesthetic, chemical or 3D-occlusion certification."
+}
